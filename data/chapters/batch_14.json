@@ -1,0 +1,522 @@
+[
+  {
+    "id": "q521",
+    "chapter": 7,
+    "question": "Trong một quan hệ dân sự giữa CQNN và cá nhân công dân:",
+    "options": {
+      "A": "Luôn thể hiện sự bất bình đẳng về địa vị pháp lý",
+      "B": "Luôn thể hiện sự bình đẳng về địa vị pháp lý",
+      "C": "Tùy từng trường hợp, có thể là bình đẳng hoặc không bình đẳng về địa vị pháp lý",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "B",
+    "explanation": "Khi tham gia quan hệ dân sự, mọi chủ thể kể cả cơ quan nhà nước và công dân đều bình đẳng về địa vị pháp lý."
+  },
+  {
+    "id": "q522",
+    "chapter": 8,
+    "question": "Trong quan hệ hình sự:",
+    "options": {
+      "A": "CQNN và người phạm tội có sự bình đẳng về địa vị pháp lý",
+      "B": "CQNN và người phạm tội có sự bất bình đẳng về địa vị pháp lý",
+      "C": "Tùy từng trường hợp mà các bên có thể bình đẳng hoặc không bình đẳng về địa vị pháp lý",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "B",
+    "explanation": "Luật hình sự sử dụng phương pháp điều chỉnh quyền uy nên cơ quan nhà nước và người phạm tội bất bình đẳng về địa vị pháp lý."
+  },
+  {
+    "id": "q523",
+    "chapter": 8,
+    "question": "Trong một quan hệ hình sự:",
+    "options": {
+      "A": "Luôn thể hiện sự bất bình đẳng về địa vị pháp lý",
+      "B": "Luôn thể hiện sự bình đẳng về địa vị pháp lý",
+      "C": "Tùy từng trường hợp, có thể là bình đẳng hoặc không bình đẳng về địa vị pháp lý",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Quan hệ pháp luật hình sự là quan hệ quyền uy giữa Nhà nước và người phạm tội nên luôn thể hiện sự bất bình đẳng về địa vị pháp lý."
+  },
+  {
+    "id": "q524",
+    "chapter": 6,
+    "question": "Trong các quan hệ hành chính:",
+    "options": {
+      "A": "Các bên có sự bình đẳng về địa vị pháp lý",
+      "B": "Các bên không có sự bình đẳng về địa vị pháp lý",
+      "C": "Tùy từng trường hợp mà các bên có thể bình đẳng hoặc không bình đẳng về địa vị pháp lý",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "B",
+    "explanation": "Luật hành chính điều chỉnh chủ yếu bằng phương pháp mệnh lệnh – phục tùng nên các bên trong quan hệ hành chính không bình đẳng về địa vị pháp lý."
+  },
+  {
+    "id": "q525",
+    "chapter": 6,
+    "question": "Trong các quan hệ hành chính:",
+    "options": {
+      "A": "Luôn thể hiện sự bất bình đẳng về địa vị pháp lý",
+      "B": "Luôn thể hiện sự bình đẳng về địa vị pháp lý",
+      "C": "Tùy từng trường hợp, có thể là bình đẳng hoặc không bình đẳng về địa vị pháp lý",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Quan hệ hành chính mang tính chất chấp hành – điều hành (một bên nhân danh quyền lực nhà nước ra mệnh lệnh) nên luôn thể hiện sự bất bình đẳng về địa vị pháp lý."
+  },
+  {
+    "id": "q526",
+    "chapter": 7,
+    "question": "Cá nhân trong ngành luật dân sự gồm:",
+    "options": {
+      "A": "Người VN",
+      "B": "Người nước ngoài",
+      "C": "Người không quốc tịch",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Chủ thể là cá nhân trong ngành luật dân sự bao gồm công dân Việt Nam, người nước ngoài và người không quốc tịch."
+  },
+  {
+    "id": "q527",
+    "chapter": 7,
+    "question": "Điều kiện để một tổ chức được coi là pháp nhân:",
+    "options": {
+      "A": "Được thành lập hợp pháp; Có cơ cấu tổ chức chặt chẽ",
+      "B": "Có tài sản độc lập với tài sản của tổ chức, cá nhân khác và tự chịu trách nhiệm bằng tài sản đó; Nhân danh mình tham gia vào các QHPL một cách độc lập",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Theo Bộ luật Dân sự (Điều 84 BLDS 2005 / Điều 74 BLDS 2015), tổ chức được công nhận là pháp nhân khi đáp ứng đủ 4 điều kiện nêu ở cả A và B."
+  },
+  {
+    "id": "q528",
+    "chapter": 7,
+    "question": "Trong một phiên tòa dân sự, theo quy định chung:",
+    "options": {
+      "A": "Người thắng kiện phải chịu án phí",
+      "B": "Người thua kiện phải chịu án phí",
+      "C": "Án phí được chia đôi cho người thắng kiện và người thua kiện",
+      "D": "Nhà nước trả án phí"
+    },
+    "answer": "B",
+    "explanation": "Theo quy định chung của pháp luật tố tụng dân sự, bên thua kiện (đương sự có yêu cầu không được Tòa án chấp nhận) phải chịu án phí."
+  },
+  {
+    "id": "q529",
+    "chapter": 7,
+    "question": "Trong trường hợp người phải thi hành án không tự nguyện thi hành án và phải chịu sự cưỡng chế của cơ quan thi hành án, thì:",
+    "options": {
+      "A": "Chi phí cưỡng chế thi hành án do nhà nước chịu",
+      "B": "Chi phí cưỡng chế do người bị cưỡng chế thi hành án chịu",
+      "C": "Chi phí cưỡng chế do người được thi hành án chịu",
+      "D": "Chi phí cưỡng chế được chia đôi cho người được thi hành án và người phải thi hành án cùng chịu"
+    },
+    "answer": "B",
+    "explanation": "Theo pháp luật thi hành án dân sự, người phải thi hành án không tự nguyện thi hành mà bị cưỡng chế thì phải chịu chi phí cưỡng chế thi hành án."
+  },
+  {
+    "id": "q530",
+    "chapter": 7,
+    "question": "Trong trường hợp người được thi hành án không tự nguyện thi hành, đối với người được thi hành án là cá nhân, thì người được thi hành án có quyền yêu cầu cơ quan thi hành án thi hành bản án, quyết định trong thời hạn nào sau đây kể từ khi bản án, quyết định có hiệu lực:",
+    "options": {
+      "A": "1 năm",
+      "B": "2 năm",
+      "C": "3 năm",
+      "D": "4 năm"
+    },
+    "answer": "C",
+    "explanation": "Theo Điều 21 Pháp lệnh Thi hành án dân sự 1993 (bối cảnh câu hỏi), thời hạn yêu cầu thi hành án đối với cá nhân là 3 năm kể từ ngày bản án, quyết định có hiệu lực (Luật THADS hiện hành là 5 năm)."
+  },
+  {
+    "id": "q531",
+    "chapter": 7,
+    "question": "Trong trường hợp người được thi hành án không tự nguyện thi hành, đối với người được thi hành án là tổ chức, thì người được thi hành án có quyền yêu cầu cơ quan thi hành án thi hành bản án, quyết định trong thời hạn nào sau đây kể từ khi bản án, quyết định có hiệu lực:",
+    "options": {
+      "A": "1 năm",
+      "B": "2 năm",
+      "C": "3 năm",
+      "D": "4 năm"
+    },
+    "answer": "A",
+    "explanation": "Theo Điều 21 Pháp lệnh Thi hành án dân sự 1993 (bối cảnh câu hỏi), thời hạn yêu cầu thi hành án đối với cơ quan, tổ chức là 1 năm kể từ ngày bản án, quyết định có hiệu lực (Luật THADS hiện hành là 5 năm)."
+  },
+  {
+    "id": "q532",
+    "chapter": 7,
+    "question": "Trong vụ án dân sự, tòa án đã tuyên bản án hoặc quyết định đã có hiệu lực pháp luật:",
+    "options": {
+      "A": "Tòa án không có nghĩa vụ cấp cho người được thi hành và người phải thi hành bản sao bản án hoặc quyết định.",
+      "B": "Tòa án có nghĩa vụ cấp cho người được thi hành và người phải thi hành bản sao bản án hoặc quyết định.",
+      "C": "Tòa án chỉ có nghĩa vụ cấp cho người được thi hành bản sao bản án hoặc quyết định.",
+      "D": "Tóa án chỉ có nghĩa vụ cấp cho người phải thi hành bản sao bản án hoặc quyết định."
+    },
+    "answer": "B",
+    "explanation": "Tòa án đã ra bản án, quyết định có hiệu lực pháp luật có nghĩa vụ cấp bản sao bản án, quyết định cho cả người được thi hành án và người phải thi hành án."
+  },
+  {
+    "id": "q533",
+    "chapter": 7,
+    "question": "Trong tố tụng dân sự, thời hạn để chấp hành viên định cho người phải thi hành án tự nguyện thi hành bản án, quyết định đã có hiệu lực pháp luật:",
+    "options": {
+      "A": "Không quá 10 ngày",
+      "B": "Không quá 20 ngày",
+      "C": "Không quá 30 ngày",
+      "D": "Không quá 40 ngày"
+    },
+    "answer": "C",
+    "explanation": "Theo Pháp lệnh Thi hành án dân sự 1993 và 2004 (bối cảnh câu hỏi), chấp hành viên ấn định thời hạn tự nguyện thi hành án không quá 30 ngày (Luật THADS sửa đổi 2014 rút xuống 10 ngày)."
+  },
+  {
+    "id": "q534",
+    "chapter": 7,
+    "question": "Trong tố tụng dân sự, căn cứ pháp lý để kháng nghị bản án, quyết định đã có hiệu lực pháp luật theo thủ tục giám đốc thẩm:",
+    "options": {
+      "A": "Việc điều tra không đầy đủ; Kết luận trong bản án, quyết định không phù hợp với tình tiết khách quan của vụ án",
+      "B": "Có vi phạm nghiêm trọng thủ tục tố tụng; Có sai lầm nghiêm trọng trong việc ADPL",
+      "C": "",
+      "D": ""
+    },
+    "answer": "B",
+    "explanation": "Vi phạm nghiêm trọng thủ tục tố tụng hoặc sai lầm nghiêm trọng trong áp dụng pháp luật là căn cứ kháng nghị giám đốc thẩm (lưu ý phương án A cũng là căn cứ giám đốc thẩm nhưng đề gốc bị thiếu phương án C)."
+  },
+  {
+    "id": "q535",
+    "chapter": 7,
+    "question": "Trong tố tụng dân sự, căn cứ pháp lý để kháng nghị bản án, quyết định đã có hiệu lực pháp luật theo thủ tục tái thẩm:",
+    "options": {
+      "A": "Mới phát hiện được tình tiết quan trọng của vụ án mà đương sự không thể biết được; Đã xác định được lời khai của người làm chứng, kết luận giám định hoặc lời dịch rõ ràng không đúng sự thật hoặc đã có sự giả mạo bằng chứng",
+      "B": "Thẩm phán, hội thẩm, kiểm sát viên cố tình làm sai lệch hồ sơ vụ án hoặc cố tình kết luận trái pháp luật; Bản án hình sự, dân sự hoặc quyết định của cơ quan, tổ chức mà tòa án đã dựa vào để giải quyết vụ án đã bị hủy.",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Cả A và B đều liệt kê đầy đủ các căn cứ kháng nghị bản án, quyết định đã có hiệu lực pháp luật theo thủ tục tái thẩm trong tố tụng dân sự."
+  },
+  {
+    "id": "q536",
+    "chapter": 7,
+    "question": "Trong tố tụng dân sự, ai có thẩm quyền kháng nghị bản án, quyết định đã có hiệu lực pháp luật theo thủ tục giám đốc thẩm:",
+    "options": {
+      "A": "Chánh án tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao",
+      "B": "Phó Chánh án Tòa án nhân dân tối cao, Phó Viện trưởng Viện kiểm sát nhân dân tối cao",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Theo Điều 72 Pháp lệnh Thủ tục giải quyết các vụ án dân sự 1989 (bối cảnh câu hỏi), Chánh án, Phó Chánh án TAND tối cao và Viện trưởng, Phó Viện trưởng VKSND tối cao đều có quyền kháng nghị giám đốc thẩm."
+  },
+  {
+    "id": "q537",
+    "chapter": 7,
+    "question": "Trong tố tụng dân sự, ai có thẩm quyền kháng nghị bản án, quyết định đã có hiệu lực pháp luật theo thủ tục giám đốc thẩm:",
+    "options": {
+      "A": "Chánh án tòa án cấp tỉnh, Viện trưởng Viện kiểm sát cấp tỉnh",
+      "B": "Chánh án tòa án cấp huyện, Viện trưởng Viện kiểm sát cấp huyện",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Chánh án TAND cấp tỉnh và Viện trưởng VKSND cấp tỉnh có quyền kháng nghị giám đốc thẩm đối với bản án, quyết định đã có hiệu lực của TAND cấp huyện; cấp huyện không có thẩm quyền này."
+  },
+  {
+    "id": "q538",
+    "chapter": 7,
+    "question": "Trong tố tụng dân sự, ai có thẩm quyền kháng nghị bản án, quyết định đã có hiệu lực pháp luật theo thủ tục tái thẩm:",
+    "options": {
+      "A": "Chánh án Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao",
+      "B": "Chánh án tòa án cấp huyện, Viện trưởng Viện kiểm sát cấp huyện",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Chánh án TAND tối cao và Viện trưởng VKSND tối cao có thẩm quyền kháng nghị theo thủ tục tái thẩm; cấp huyện không có thẩm quyền này."
+  },
+  {
+    "id": "q539",
+    "chapter": 7,
+    "question": "Trong tố tụng dân sự, ai có thẩm quyền kháng nghị bản án, quyết định đã có hiệu lực pháp luật theo thủ tục tái thẩm:",
+    "options": {
+      "A": "Chánh án tòa án cấp tỉnh, viện trưởng viện kiểm sát cấp tỉnh.",
+      "B": "Chánh án tòa án cấp huyện, Viện trưởng Viện kiểm sát cấp huyện",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Theo Pháp lệnh TTGP các vụ án dân sự 1989 và BLTTDS 2004 (bối cảnh câu hỏi), Chánh án TAND cấp tỉnh và Viện trưởng VKSND cấp tỉnh có quyền kháng nghị tái thẩm, còn cấp huyện không có quyền này."
+  },
+  {
+    "id": "q540",
+    "chapter": 7,
+    "question": "Trong tố tụng dân sự, ai có thẩm quyền kháng nghị bản án, quyết định đã có hiệu lực pháp luật theo thủ tục tái thẩm:",
+    "options": {
+      "A": "Chánh án Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao",
+      "B": "Chánh án tòa án cấp tỉnh, viện trưởng viện kiểm sát cấp tỉnh.",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Theo Pháp lệnh TTGP các vụ án dân sự 1989 và BLTTDS 2004 (bối cảnh câu hỏi), cả Chánh án/Viện trưởng cấp tối cao và Chánh án/Viện trưởng cấp tỉnh đều có thẩm quyền kháng nghị tái thẩm."
+  },
+  {
+    "id": "q541",
+    "chapter": 7,
+    "question": "Trong tố tụng dân sự, phiên tòa giám đốc thẩm:",
+    "options": {
+      "A": "Phiên tòa giám đốc thẩm không mở công khai",
+      "B": "Phiên tòa giám đốc thẩm được mở công khai",
+      "C": "Phiên tòa giám đốc thẩm có thể được mở công khai hoặc không được mở công khai tùy theo từng trường hợp cụ thể",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Trong tố tụng dân sự, phiên tòa giám đốc thẩm không mở công khai."
+  },
+  {
+    "id": "q542",
+    "chapter": 7,
+    "question": "Trong tố tụng dân sự, phiên tòa tái thẩm:",
+    "options": {
+      "A": "Phiên tòa tái thẩm không mở công khai",
+      "B": "Phiên tòa tái thẩm được mở công khai",
+      "C": "Phiên tòa tái thẩm có thể được mở công khai hoặc không được mở công khai tùy theo từng trường hợp cụ thể",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Trong tố tụng dân sự, phiên tòa tái thẩm không mở công khai."
+  },
+  {
+    "id": "q543",
+    "chapter": 7,
+    "question": "Trong tố tụng dân sự, tại phiên tòa giám đốc thẩm:",
+    "options": {
+      "A": "Hội đồng xét xử chỉ có thẩm phán",
+      "B": "Hội đồng xét xử chỉ có hội thẩm nhân dân",
+      "C": "Hội đồng xét xử vừa có thẩm phán, vừa có hội thẩm nhân dân",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Tại phiên tòa giám đốc thẩm, Hội đồng xét xử chỉ gồm các Thẩm phán, không có Hội thẩm nhân dân."
+  },
+  {
+    "id": "q544",
+    "chapter": 7,
+    "question": "Trong tố tụng dân sự, tại phiên tòa tái thẩm:",
+    "options": {
+      "A": "Hội đồng xét xử chỉ có thẩm phán",
+      "B": "Hội đồng xét xử chỉ có hội thẩm nhân dân",
+      "C": "Hội đồng xét xử vừa có thẩm phán, vừa có hội thẩm nhân dân",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Tại phiên tòa tái thẩm, Hội đồng xét xử chỉ gồm các Thẩm phán, không có Hội thẩm nhân dân."
+  },
+  {
+    "id": "q545",
+    "chapter": 7,
+    "question": "Trong tố tụng dân sự, tại phiên tòa giám đốc thẩm:",
+    "options": {
+      "A": "Việc triệu tập đương sự là thủ tục bắt buộc",
+      "B": "Không phải triệu tập bất cứ một đương sự nào",
+      "C": "Tòa án có thể triệu tập đương sự nếu xét thấy cần thiết",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "C",
+    "explanation": "Tại phiên tòa giám đốc thẩm, việc triệu tập đương sự không bắt buộc; Tòa án chỉ triệu tập đương sự khi xét thấy cần thiết."
+  },
+  {
+    "id": "q546",
+    "chapter": 7,
+    "question": "Trong tố tụng dân sự, tại phiên tòa tái thẩm:",
+    "options": {
+      "A": "Việc triệu tập đương sự là thủ tục bắt buộc",
+      "B": "Không phải triệu tập bất cứ một đương sự nào",
+      "C": "Tòa án có thể triệu tập đương sự nếu xét thấy cần thiết",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "C",
+    "explanation": "Tại phiên tòa tái thẩm, Tòa án không bắt buộc triệu tập đương sự mà chỉ triệu tập nếu xét thấy cần thiết."
+  },
+  {
+    "id": "q547",
+    "chapter": 7,
+    "question": "Hội đồng xét xử phiên tòa giám đốc thẩm trong vụ án dân sự có thẩm quyền:",
+    "options": {
+      "A": "Giữ nguyên bản án, quyết định đã có hiệu lực pháp luật",
+      "B": "Giữ nguyên bản án, quyết định đúng pháp luật của tòa án cấp dưới đã bị hủy hoặc bị sửa",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Hội đồng xét xử giám đốc thẩm có quyền giữ nguyên bản án, quyết định đã có hiệu lực pháp luật hoặc giữ nguyên bản án, quyết định đúng pháp luật của tòa cấp dưới đã bị hủy, sửa."
+  },
+  {
+    "id": "q548",
+    "chapter": 7,
+    "question": "Hội đồng xét xử phiên tòa giám đốc thẩm trong vụ án dân sự có thẩm quyền:",
+    "options": {
+      "A": "Sửa bản án, quyết định đã có hiệu lực pháp luật",
+      "B": "Hủy bản án, quyết định đã có hiệu lực pháp luật để xét xử sơ thẩm hoặc phúc thẩm lại",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Hội đồng xét xử giám đốc thẩm có quyền sửa bản án, quyết định đã có hiệu lực pháp luật hoặc hủy để xét xử sơ thẩm, phúc thẩm lại."
+  },
+  {
+    "id": "q549",
+    "chapter": 7,
+    "question": "Hội đồng xét xử phiên tòa giám đốc thẩm trong vụ án dân sự có thẩm quyền:",
+    "options": {
+      "A": "Hủy bản án, quyết định đã có hiệu lực pháp luật để xét xử sơ thẩm hoặc phúc thẩm lại",
+      "B": "Hủy bản án, quyết định đã có hiệu lực pháp luật và đình chỉ việc giải quyết vụ án",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Hội đồng xét xử giám đốc thẩm có quyền hủy bản án, quyết định đã có hiệu lực pháp luật để xét xử lại hoặc hủy và đình chỉ giải quyết vụ án."
+  },
+  {
+    "id": "q550",
+    "chapter": 7,
+    "question": "Hội đồng xét xử phiên tòa tái thẩm trong vụ án dân sự có thẩm quyền:",
+    "options": {
+      "A": "Giữ nguyên bản án, quyết định đã có hiệu lực pháp luật",
+      "B": "Hủy bản án, quyết định đã có hiệu lực pháp luật để xét xử sơ thẩm lại",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Hội đồng xét xử tái thẩm có quyền giữ nguyên bản án, quyết định đã có hiệu lực pháp luật hoặc hủy bản án, quyết định đó để xét xử sơ thẩm lại."
+  },
+  {
+    "id": "q551",
+    "chapter": 7,
+    "question": "Hội đồng xét xử phiên tòa tái thẩm trong vụ án dân sự có thẩm quyền:",
+    "options": {
+      "A": "Hủy bản án, quyết định đã có hiệu lực pháp luật và đình chỉ việc giải quyết vụ án",
+      "B": "Giữ nguyên bản án, quyết định đúng pháp luật của tòa án cấp dưới đã bị hủy hoặc bị sửa",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Hội đồng xét xử tái thẩm có quyền hủy bản án, quyết định đã có hiệu lực pháp luật và đình chỉ việc giải quyết vụ án; còn quyền giữ nguyên bản án đúng pháp luật của tòa cấp dưới đã bị hủy/sửa thuộc thẩm quyền giám đốc thẩm."
+  },
+  {
+    "id": "q552",
+    "chapter": 7,
+    "question": "Đối tượng điều chỉnh của ngành luật dân sự:",
+    "options": {
+      "A": "Chỉ bao gồm các quan hệ tài sản",
+      "B": "Chỉ bao gồm các quan hệ nhân thân",
+      "C": "Cả các quan hệ tài sản và các quan hệ nhân thân",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "C",
+    "explanation": "Đối tượng điều chỉnh của ngành luật dân sự bao gồm cả các quan hệ tài sản và các quan hệ nhân thân."
+  },
+  {
+    "id": "q553",
+    "chapter": 7,
+    "question": "Đâu là nguồn của ngành luật dân sự:",
+    "options": {
+      "A": "Chỉ có Bộ luật dân sự là nguồn duy nhất của ngành luật dân sự",
+      "B": "Các QPPL của Hiến pháp và các đạo luật khác điều chỉnh quan hệ dân sự là nguồn của ngành luật dân sự",
+      "C": "",
+      "D": ""
+    },
+    "answer": "B",
+    "explanation": "Bộ luật Dân sự không phải nguồn duy nhất; các quy phạm pháp luật trong Hiến pháp và các đạo luật khác điều chỉnh quan hệ dân sự cũng là nguồn của ngành luật dân sự."
+  },
+  {
+    "id": "q554",
+    "chapter": 7,
+    "question": "Đâu là nguồn của ngành luật dân sự:",
+    "options": {
+      "A": "Các văn bản dưới luật có các QPPL dân sự là nguồn của ngành luật dân sự",
+      "B": "Điều ước quốc tế mà Việt Nam ký kết hoặc tham gia có các QPPL dân sự là nguồn của ngành luật dân sự",
+      "C": "",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Các văn bản dưới luật có chứa quy phạm pháp luật dân sự là nguồn của ngành luật dân sự (lưu ý phương án B về điều ước quốc tế cũng đúng nhưng đề gốc bị thiếu phương án C)."
+  },
+  {
+    "id": "q555",
+    "chapter": 7,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Khi xét xử, tòa án có quyền hủy quyết định có liên quan đến vụ án của CQNN, tổ chức kinh tế, TCXH rõ ràng là trái pháp luật",
+      "B": "Khi xét xử, tòa án không có quyền hủy quyết định có liên quan đến vụ án của CQNN, tổ chức kinh tế, TCXH rõ ràng là trái pháp luật",
+      "C": "Khi xét xử, tùy từng trường hợp cụ thể, tòa án có quyền hủy hoặc không có quyền hủy quyết định có liên quan đến vụ án của CQNN, tổ chức kinh tế, TCXH rõ ràng là trái pháp luật",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Khi xét xử vụ án dân sự, Tòa án có quyền hủy quyết định cá biệt rõ ràng trái pháp luật của cơ quan, tổ chức liên quan đến vụ án."
+  },
+  {
+    "id": "q556",
+    "chapter": 7,
+    "question": "Nguyên tắc của Ngành luật tố tụng dân sự:",
+    "options": {
+      "A": "Hòa giải là nguyên tắc bắt buộc trong tố tụng dân sự đối với mọi vụ án dân sự",
+      "B": "Hòa giải không là nguyên tắc bắt buộc trong tố tụng dân sự đối với mọi vụ án dân sự",
+      "C": "Hòa giải là nguyên tắc bắt buộc, trừ một số trường hợp pháp luật không cho phép hòa giải",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "C",
+    "explanation": "Trong tố tụng dân sự, hòa giải là nguyên tắc bắt buộc trước khi xét xử, trừ một số trường hợp pháp luật quy định không được hòa giải."
+  },
+  {
+    "id": "q557",
+    "chapter": 7,
+    "question": "Nguyên tắc của ngành luật tố tụng dân sự:",
+    "options": {
+      "A": "Trong vụ án dân sự, các đương sự có quyền quyết định và tự định đoạt nhưng không được trái pháp luật và đạo đức xã hội.",
+      "B": "Trong vụ án dân sự, các đương sự không có quyền quyết định và tự định đoạt.",
+      "C": "Trong vụ án dân sự, việc đương sự có quyền quyết định và tự định đoạt hay không là tùy thuộc vào từng vụ án cụ thể.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Nguyên tắc quyền quyết định và tự định đoạt của đương sự trong tố tụng dân sự cho phép họ tự quyết định các quyền tố tụng nhưng không được trái pháp luật và đạo đức xã hội."
+  },
+  {
+    "id": "q558",
+    "chapter": 7,
+    "question": "Nguyên tắc của ngành luật tố tụng dân sự:",
+    "options": {
+      "A": "Tất cả các vụ án dân sự đều xét xử công khai",
+      "B": "Tất cả các vụ án dân sự đều phải được xử kín",
+      "C": "Tất cả các vụ án dân sự đều xét xử công khai trừ một số trường hợp tòa án xử kín",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "C",
+    "explanation": "Tòa án xét xử công khai các vụ án dân sự, trừ trường hợp đặc biệt cần giữ bí mật nhà nước, thuần phong mỹ tục hoặc bí mật của đương sự thì xét xử kín."
+  },
+  {
+    "id": "q559",
+    "chapter": 7,
+    "question": "Nguyên tắc của ngành luật tố tụng dân sự:",
+    "options": {
+      "A": "Trong quá trình giải quyết vụ án dân sự, các đương sự không có quyền khiếu nại, tố cáo",
+      "B": "Trong quá trình giải quyết vụ án dân sự, các đương sự có quyền khiếu nại, tố cáo",
+      "C": "Các đương sự chỉ được quyền khiếu nại, tố cáo khi tòa án cho phép",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "B",
+    "explanation": "Trong quá trình giải quyết vụ án dân sự, đương sự có quyền khiếu nại, tố cáo các hành vi, quyết định trái pháp luật của cơ quan, người tiến hành tố tụng."
+  },
+  {
+    "id": "q560",
+    "chapter": 7,
+    "question": "Nguyên tắc của ngành luật tố tụng dân sự:",
+    "options": {
+      "A": "Trong quá trình giải quyết vụ án dân sự, nghĩa vụ cung cấp chứng cứ và chứng minh thuộc về tòa án.",
+      "B": "Trong quá trình giải quyết vụ án dân sự, nghĩa vụ cung cấp chứng cứ và chứng minh thuộc về đương sự.",
+      "C": "Trong quá trình giải quyết vụ án dân sự, nghĩa vụ cung cấp chứng cứ và chứng minh thuộc về tòa án và đương sự.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "B",
+    "explanation": "Theo nguyên tắc tố tụng dân sự, nghĩa vụ cung cấp chứng cứ và chứng minh để bảo vệ quyền, lợi ích hợp pháp thuộc về đương sự."
+  }
+]

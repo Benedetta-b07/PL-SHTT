@@ -1,0 +1,522 @@
+[
+  {
+    "id": "q081",
+    "chapter": 2,
+    "question": "Đâu không phải là ngành luật trong HTPL Việt Nam:",
+    "options": {
+      "A": "Ngành luật đất đai",
+      "B": "Ngành luật lao động",
+      "C": "Ngành luật quốc tế",
+      "D": "Ngành luật đầu tư"
+    },
+    "answer": "D",
+    "explanation": "Trong phân chia các ngành luật cơ bản của hệ thống pháp luật Việt Nam có ngành luật đất đai, lao động, quốc tế..., nhưng không có \"ngành luật đầu tư\" (pháp luật đầu tư chỉ là một chế định/bộ phận thuộc ngành luật kinh tế)."
+  },
+  {
+    "id": "q082",
+    "chapter": 2,
+    "question": "Đâu không phải là ngành luật trong HTPL Việt Nam:",
+    "options": {
+      "A": "Ngành luật kinh tế",
+      "B": "Ngành luật hành chính",
+      "C": "Ngành luật quốc tế",
+      "D": "Ngành luật cạnh tranh"
+    },
+    "answer": "D",
+    "explanation": "Hệ thống pháp luật Việt Nam có ngành luật kinh tế, hành chính, quốc tế..., không có \"ngành luật cạnh tranh\" (pháp luật cạnh tranh chỉ là một chế định/đạo luật thuộc ngành luật kinh tế)."
+  },
+  {
+    "id": "q083",
+    "chapter": 2,
+    "question": "Chế định \"Văn hóa, giáo dục, khoa học, công nghệ\" thuộc ngành luật nào:",
+    "options": {
+      "A": "Ngành luật hành chính",
+      "B": "Ngành luật dân sự",
+      "C": "Ngành luật quốc tế",
+      "D": "Ngành luật nhà nước (ngành luật hiến pháp)"
+    },
+    "answer": "D",
+    "explanation": "Chế định \"Văn hóa, giáo dục, khoa học, công nghệ\" được quy định trực tiếp trong Hiến pháp (Chương III Hiến pháp năm 1992), thuộc ngành luật nhà nước (ngành luật hiến pháp)."
+  },
+  {
+    "id": "q084",
+    "chapter": 2,
+    "question": "Chế định \"Giao dịch dân sự\" thuộc ngành luật nào:",
+    "options": {
+      "A": "Ngành luật kinh tế",
+      "B": "Ngành luật tài chính",
+      "C": "Ngành luật đất đai",
+      "D": "Ngành luật dân sự"
+    },
+    "answer": "D",
+    "explanation": "Chế định \"Giao dịch dân sự\" là một trong những chế định trung tâm được quy định trong Bộ luật Dân sự, thuộc ngành luật dân sự."
+  },
+  {
+    "id": "q085",
+    "chapter": 2,
+    "question": "Chế định \"Khởi tố bị can và hỏi cung bị can\" thuộc ngành luật nào:",
+    "options": {
+      "A": "Ngành luật dân sự",
+      "B": "Ngành luật tố tụng dân sự",
+      "C": "Ngành luật tố tụng hình sự",
+      "D": "Ngành luật hành chính"
+    },
+    "answer": "C",
+    "explanation": "Khởi tố bị can và hỏi cung bị can là các hoạt động thuộc trình tự, thủ tục giải quyết vụ án hình sự, do đó thuộc ngành luật tố tụng hình sự."
+  },
+  {
+    "id": "q086",
+    "chapter": 2,
+    "question": "Chế định \"Điều tra\" thuộc ngành luật nào:",
+    "options": {
+      "A": "Ngành luật tố tụng hình sự",
+      "B": "Ngành luật tố tụng dân sự",
+      "C": "Ngành luật hình sự",
+      "D": "Ngành luật dân sự"
+    },
+    "answer": "A",
+    "explanation": "\"Điều tra\" là một giai đoạn cơ bản trong quá trình giải quyết vụ án hình sự, thuộc ngành luật tố tụng hình sự."
+  },
+  {
+    "id": "q087",
+    "chapter": 2,
+    "question": "Chế định \"Cơ quan tiến hành tố tụng, người tiến hành tố tụng và việc thay đổi người tiến hành tố tụng\" thuộc ngành luật nào:",
+    "options": {
+      "A": "Ngành luật hình sự",
+      "B": "Ngành luật tố tụng hình sự",
+      "C": "Ngành luật dân sự",
+      "D": "Ngành luật kinh tế"
+    },
+    "answer": "B",
+    "explanation": "Quy định về cơ quan tiến hành tố tụng, người tiến hành tố tụng và việc thay đổi người tiến hành tố tụng là chế định thuộc ngành luật tố tụng hình sự (cũng có trong tố tụng dân sự, ở đây chỉ có tố tụng hình sự)."
+  },
+  {
+    "id": "q088",
+    "chapter": 2,
+    "question": "Chế định \"Xét xử phúc thẩm\" thuộc ngành luật nào:",
+    "options": {
+      "A": "Ngành luật hôn nhân và gia đinh",
+      "B": "Ngành luật tài chính",
+      "C": "Ngành luật nhà nước",
+      "D": "Ngành luật tố tụng dân sự"
+    },
+    "answer": "D",
+    "explanation": "Trong 4 phương án đã cho, \"Xét xử phúc thẩm\" là chế định thuộc ngành luật tố tụng dân sự (là một cấp xét xử trong tố tụng)."
+  },
+  {
+    "id": "q089",
+    "chapter": 5,
+    "question": "Theo quy định của Luật tổ chức Quốc hội Việt Nam năm 2001:",
+    "options": {
+      "A": "Quốc hội Việt Nam hoạt động theo hình thức chuyên trách.",
+      "B": "Quốc hội Việt Nam hoạt động theo hình thức kiêm nhiệm.",
+      "C": "Quốc hội Việt Nam hoạt động theo hình thức vừa có các đại biểu kiêm nhiệm, vừa có các đại biểu chuyên trách.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "C",
+    "explanation": "Theo Luật Tổ chức Quốc hội năm 2001, Quốc hội Việt Nam có cả đại biểu Quốc hội hoạt động chuyên trách và đại biểu Quốc hội hoạt động không chuyên trách (kiêm nhiệm)."
+  },
+  {
+    "id": "q090",
+    "chapter": 5,
+    "question": "Theo quy định của Hiến pháp Việt Nam 1992:",
+    "options": {
+      "A": "Quốc hội là cơ quan quyền lực nhà nước cao nhất, đại diện cho quyền lợi của nhân dân Thủ đô Hà Nội.",
+      "B": "Quốc hội là cơ quan quyền lực nhà nước cao nhất, đại diện cho quyền lợi của nhân dân cả nước.",
+      "C": "Quốc hội là cơ quan quyền lực nhà nước cao nhất, đại diện cho quyền lợi của nhân dân địa phương nơi đại biểu được bầu ra.",
+      "D": "Cả A và C"
+    },
+    "answer": "B",
+    "explanation": "Theo Điều 83 Hiến pháp năm 1992, Quốc hội là cơ quan đại biểu cao nhất của nhân dân, cơ quan quyền lực nhà nước cao nhất của nước CHXHCN Việt Nam, đại diện cho ý chí và quyền lợi của nhân dân cả nước."
+  },
+  {
+    "id": "q091",
+    "chapter": 3,
+    "question": "Sử dụng pháp luật:",
+    "options": {
+      "A": "Không được làm những điều mà pháp luật cấm bằng hành vi thụ động",
+      "B": "Phải làm những điều mà pháp luật bắt buộc bằng hành vi tích cực",
+      "C": "Có quyền thực hiện hay không thực hiện những điều mà pháp luật cho phép",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "C",
+    "explanation": "Sử dụng pháp luật là hình thức thực hiện pháp luật trong đó các chủ thể có quyền chủ động, tự mình quyết định việc thực hiện hay không thực hiện những điều mà pháp luật cho phép."
+  },
+  {
+    "id": "q092",
+    "chapter": 3,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "SKPL là sự cụ thể hoá phần giả định của QPPL trong thực tiễn.",
+      "B": "SKPL là sự cụ thể hoá phần giả định và quy định của QPPL trong thực tiễn.",
+      "C": "SKPL là sự cụ thể hoá phần giả định, quy định và chế tài của QPPL trong thực tiễn.",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "A",
+    "explanation": "Sự kiện pháp lý (SKPL) là những sự việc xảy ra trong thực tế đời sống phù hợp với các điều kiện, hoàn cảnh đã được dự liệu trong phần giả định của quy phạm pháp luật."
+  },
+  {
+    "id": "q093",
+    "chapter": 5,
+    "question": "Toà án có thẩm quyền xét xử sơ thẩm:",
+    "options": {
+      "A": "Toà án nhân dân cấp huyện xét xử theo thẩm quyền do luật định",
+      "B": "Toà án nhân dân cấp tỉnh xét xử theo thẩm quyền do luật định",
+      "C": "Các toà chuyên trách thuộc toà án nhân dân tối cao xét xử theo thẩm quyền do luật định.",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Theo Luật Tổ chức Tòa án nhân dân năm 2002 (ngữ cảnh bộ đề), TAND cấp huyện, TAND cấp tỉnh và các tòa chuyên trách thuộc TAND tối cao đều có thẩm quyền xét xử sơ thẩm các vụ án theo quy định của pháp luật."
+  },
+  {
+    "id": "q094",
+    "chapter": 2,
+    "question": "Các đặc điểm, thuộc tính của chế định pháp luật:",
+    "options": {
+      "A": "Là hệ thống nhỏ trong ngành luật hoặc phân ngành luật",
+      "B": "Là một nhóm những các QPPL có quan hệ chặt chẽ với nhau điều chỉnh một nhóm các QHXH cùng loại - những QHXH có cùng nội dung, tính chất có quan hệ mật thiết với nhau.",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Chế định pháp luật là một hệ thống nhỏ trong ngành luật (hoặc phân ngành luật), bao gồm một nhóm các quy phạm pháp luật có mối liên hệ chặt chẽ với nhau điều chỉnh một nhóm quan hệ xã hội cùng loại."
+  },
+  {
+    "id": "q095",
+    "chapter": 2,
+    "question": "Sự thay đổi hệ thống QPPL có thể được thực hiện bằng cách:",
+    "options": {
+      "A": "Ban hành mới; Sửa đổi, bổ sung",
+      "B": "Đình chỉ; Bãi bỏ",
+      "C": "Thay đổi phạm vi hiệu lực",
+      "D": "Cả A, B và C"
+    },
+    "answer": "D",
+    "explanation": "Hệ thống quy phạm pháp luật có thể được thay đổi thông qua việc ban hành mới, sửa đổi, bổ sung, đình chỉ, bãi bỏ hoặc thay đổi phạm vi hiệu lực của các văn bản quy phạm pháp luật."
+  },
+  {
+    "id": "q096",
+    "chapter": 1,
+    "question": "Theo chủ nghĩa Mác - Lênin, khái niệm \"cộng sản\" dùng để chỉ:",
+    "options": {
+      "A": "Một hình thức nhà nước",
+      "B": "Một chế độ xã hội",
+      "C": "Cả hình thức nhà nước và chế độ xã hội",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "B",
+    "explanation": "Theo chủ nghĩa Mác - Lênin, \"cộng sản\" dùng để chỉ một chế độ xã hội (hình thái kinh tế - xã hội cộng sản chủ nghĩa), không phải là một hình thức nhà nước vì trong xã hội cộng sản phát triển, nhà nước sẽ tự tiêu vong."
+  },
+  {
+    "id": "q097",
+    "chapter": 1,
+    "question": "Cơ sở kinh tế của nhà nước chủ nô là:",
+    "options": {
+      "A": "Chế độ sở hữu của giai cấp thống trị đối với tư liệu sản xuất và nô lệ.",
+      "B": "Chế độ sở hữu của giai cấp thống trị đối với tư liệu sản xuất mà chủ yếu là ruộng đất.",
+      "C": "Quan hệ sản xuất dựa trên chế độ tư hữu về tư liệu sản xuất và bóc lột giá trị thặng dư.",
+      "D": "Quan hệ sản xuất dựa trên chế độ công hữu về tư liệu sản xuất."
+    },
+    "answer": "A",
+    "explanation": "Cơ sở kinh tế của nhà nước chủ nô dựa trên chế độ sở hữu của giai cấp chủ nô đối với cả tư liệu sản xuất và bản thân người nô lệ."
+  },
+  {
+    "id": "q098",
+    "chapter": 1,
+    "question": "Cơ sở xã hội, cơ cấu giai cấp của nhà nước tư sản, bao gồm:",
+    "options": {
+      "A": "Hai giai cấp chính là chủ nô và nô lệ, ngoài ra còn có tầng lớp thợ thủ công và những người lao động tự do khác.",
+      "B": "Kết cấu giai cấp phức tạp, địa chủ và nông dân là hai giai cấp chính, ngoài ra còn có thợ thủ công, thương nhân",
+      "C": "Hai giai cấp chính là tư sản và vô sản, ngoài ra còn có giai cấp nông dân, tầng lớp tiểu tư sản, trí thức…",
+      "D": "Giai cấp công nhân là giai cấp lãnh đạo nhà nước và xã hội, quyền lực nhà nước thuộc về giai cấp công nhân và nhân dân lao động."
+    },
+    "answer": "C",
+    "explanation": "Cơ sở xã hội của nhà nước tư sản gồm hai giai cấp cơ bản đối lập là tư sản và vô sản, bên cạnh đó còn có giai cấp nông dân, tầng lớp tiểu tư sản, trí thức..."
+  },
+  {
+    "id": "q099",
+    "chapter": 5,
+    "question": "Thẩm quyền cho phép gia nhập quốc tịch, thôi quốc tịch, trở lại quốc tịch, tước quốc tịch Việt Nam:",
+    "options": {
+      "A": "Chủ tịch nước",
+      "B": "Thủ tướng Chính phủ",
+      "C": "Chủ tịch Quốc hội",
+      "D": "Chánh án Toà án nhân dân tối cao"
+    },
+    "answer": "A",
+    "explanation": "Theo Hiến pháp và Luật Quốc tịch Việt Nam, Chủ tịch nước có thẩm quyền quyết định cho nhập quốc tịch, cho thôi quốc tịch, trở lại quốc tịch hoặc tước quốc tịch Việt Nam."
+  },
+  {
+    "id": "q100",
+    "chapter": 1,
+    "question": "Cơ quan nào sau đây thực hiện quyền lập hiến và lập pháp:",
+    "options": {
+      "A": "Cơ quan lập pháp",
+      "B": "Quốc hội",
+      "C": "Nghị viện",
+      "D": "Cả A, B và C"
+    },
+    "answer": "D",
+    "explanation": "Quyền lập hiến và lập pháp do cơ quan lập pháp thực hiện; tùy từng quốc gia mà cơ quan này có tên gọi là Quốc hội (như ở Việt Nam) hoặc Nghị viện (ở nhiều nước khác)."
+  },
+  {
+    "id": "q101",
+    "chapter": 1,
+    "question": "Tên gọi chung của cơ quan có chức năng buộc tội hay truy tố ai đó ra trước pháp luật:",
+    "options": {
+      "A": "Viện kiểm sát",
+      "B": "Viện công tố",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Cơ quan có chức năng buộc tội, truy tố người phạm tội ra trước Tòa án được gọi là Viện kiểm sát (ở Việt Nam và một số nước) hoặc Viện công tố (ở nhiều nước khác)."
+  },
+  {
+    "id": "q102",
+    "chapter": 3,
+    "question": "Quyết định ADPL:",
+    "options": {
+      "A": "Nội dung phải đúng thẩm quyền cơ quan và người ký (ban hành) phải là người có thẩm quyền ký.",
+      "B": "Phải phù hợp với văn bản của cấp trên.",
+      "C": "Phải phù hợp với lợi ích của nhà nước và lợi ích hợp pháp của công dân.",
+      "D": "Cả A, B và C"
+    },
+    "answer": "D",
+    "explanation": "Quyết định áp dụng pháp luật phải bảo đảm tính hợp pháp và hợp lý: đúng thẩm quyền ban hành và ký, phù hợp với văn bản của cấp trên, đồng thời phù hợp với lợi ích của Nhà nước và lợi ích hợp pháp của công dân."
+  },
+  {
+    "id": "q103",
+    "chapter": 4,
+    "question": "Nguyên nhân của vi phạm pháp luật:",
+    "options": {
+      "A": "Mâu thuẫn giữa quan hệ sản xuất và lực lượng sản xuất",
+      "B": "Tàn dư, tập tục đã lỗi thời của xã hội cũ còn rơi rớt lại",
+      "C": "Trình độ dân trí và ý thức pháp luật thấp của nhiều tầng lớp dân cư",
+      "D": "Cả A, B và C"
+    },
+    "answer": "D",
+    "explanation": "Vi phạm pháp luật phát sinh từ nhiều nguyên nhân kinh tế - xã hội tổng hợp như mâu thuẫn giữa quan hệ sản xuất và lực lượng sản xuất, tàn dư tập tục lạc hậu và trình độ dân trí, ý thức pháp luật còn hạn chế."
+  },
+  {
+    "id": "q104",
+    "chapter": 6,
+    "question": "Đâu là hình thức xử phạt bổ sung trong các hình thức xử phạt hành chính:",
+    "options": {
+      "A": "Cảnh cáo và tịch thu tang vật, phương tiện vi phạm",
+      "B": "Cảnh cáo và tước quyền sử dụng giấy phép",
+      "C": "Phạt tiền và tước quyền sử dụng giấy phép",
+      "D": "Tước quyền sử dụng giấy phép và tịch thu tang vật, phương tiện vi phạm"
+    },
+    "answer": "D",
+    "explanation": "Theo pháp luật xử lý vi phạm hành chính, cảnh cáo và phạt tiền là hình thức xử phạt chính; còn tước quyền sử dụng giấy phép và tịch thu tang vật, phương tiện vi phạm là các hình thức xử phạt bổ sung."
+  },
+  {
+    "id": "q105",
+    "chapter": 2,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Hình thức bên ngoài của pháp luật là nguồn của pháp luật",
+      "B": "Hình thức bên trong của pháp luật là nguồn của pháp luật",
+      "C": "Cả hình thức bên trong và hình thức bên ngoài của pháp luật đều là nguồn của pháp luật",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Hình thức bên ngoài của pháp luật chính là nguồn của pháp luật (tập quán pháp, tiền lệ pháp, văn bản quy phạm pháp luật); còn hình thức bên trong là cấu trúc hệ thống pháp luật."
+  },
+  {
+    "id": "q106",
+    "chapter": 1,
+    "question": "Nhận định nào sau đây là không đúng:",
+    "options": {
+      "A": "Sự xuất hiện của Nhà nước Giéc - manh, Nhà nước Roma, Nhà nước phương Đông cổ đại là do mâu thuẫn giữa các giai cấp gay gắt đến mức không thể điều hòa được.",
+      "B": "Mâu thuẫn giai cấp không phải là nguyên nhân trực tiếp làm xuất hiện Nhà nước Giéc - manh, Nhà nước Rôma, các Nhà nước phương Đông cổ đại.",
+      "C": "Sự xuất hiện của Nhà nước Aten cổ đại là do mâu thuẫn giữa các giai cấp gay gắt đến mức không thể điều hòa được.",
+      "D": "Sự xuất hiện của các nhà nước cổ đại đều xuất phát từ nguyên nhân trực tiếp hay gián tiếp là mâu thuẫn giữa các giai cấp."
+    },
+    "answer": "A",
+    "explanation": "Nhận định A không đúng vì chỉ có Nhà nước Aten xuất hiện trực tiếp từ mâu thuẫn giai cấp gay gắt không thể điều hòa; còn các nhà nước Giéc-manh, Rôma và phương Đông cổ đại còn xuất phát từ các nguyên nhân trực tiếp khác (như chiến tranh, trị thủy...)."
+  },
+  {
+    "id": "q107",
+    "chapter": 5,
+    "question": "Nhà nước CHXHCN Việt Nam có:",
+    "options": {
+      "A": "Dân tộc Kinh và 54 dân tộc thiểu số",
+      "B": "53 dân tộc",
+      "C": "54 dân tộc",
+      "D": "55 dân tộc"
+    },
+    "answer": "C",
+    "explanation": "Nước CHXHCN Việt Nam là quốc gia đa dân tộc gồm 54 dân tộc anh em (trong đó có dân tộc Kinh và 53 dân tộc thiểu số)."
+  },
+  {
+    "id": "q108",
+    "chapter": 5,
+    "question": "Bộ máy hành chính của Nhà nước CHXHCN Việt Nam được chia thành mấy cấp:",
+    "options": {
+      "A": "2 cấp: cấp TW; cấp địa phương.",
+      "B": "3 cấp: cấp tỉnh; cấp huyện và cấp xã.",
+      "C": "4 cấp: cấp TW; cấp tỉnh; cấp huyện; cấp xã.",
+      "D": "5 cấp: cấp TW; cấp tỉnh; cấp huyện; cấp xã; cấp thôn."
+    },
+    "answer": "C",
+    "explanation": "Theo ngữ cảnh bộ đề (trước cải cách bộ máy năm 2025), bộ máy hành chính nhà nước CHXHCN Việt Nam được tổ chức thành 4 cấp: cấp trung ương, cấp tỉnh, cấp huyện và cấp xã."
+  },
+  {
+    "id": "q109",
+    "chapter": 5,
+    "question": "Theo quy định của Hiến pháp Việt Nam 1992, thì đâu là cấp chính quyền cơ sở:",
+    "options": {
+      "A": "Chính quyền địa phương",
+      "B": "Cấp huyện, quận, thị xã, thành phố trực thuộc tỉnh.",
+      "C": "Cấp xã, phường, thị trấn.",
+      "D": "Buôn, làng, thôn, phum, sóc, bản, mường, ấp."
+    },
+    "answer": "C",
+    "explanation": "Theo Hiến pháp năm 1992 (Điều 118), cấp xã, phường, thị trấn là cấp chính quyền cơ sở ở địa phương."
+  },
+  {
+    "id": "q110",
+    "chapter": 5,
+    "question": "Nhà nước CHXHCN Việt Nam hiện nay có:",
+    "options": {
+      "A": "4 thành phố trực thuộc trung ương",
+      "B": "5 thành phố trực thuộc trung ương",
+      "C": "6 thành phố trực thuộc trung ương",
+      "D": "7 thành phố trực thuộc trung ương"
+    },
+    "answer": "B",
+    "explanation": "Theo ngữ cảnh bộ đề (trước năm 2025), Việt Nam có 5 thành phố trực thuộc trung ương là Hà Nội, TP. Hồ Chí Minh, Hải Phòng, Đà Nẵng và Cần Thơ."
+  },
+  {
+    "id": "q111",
+    "chapter": 5,
+    "question": "Số lượng các tỉnh hiện nay của Nhà nước CHXHCN Việt Nam là:",
+    "options": {
+      "A": "55",
+      "B": "56",
+      "C": "57",
+      "D": "58"
+    },
+    "answer": "D",
+    "explanation": "Theo ngữ cảnh bộ đề (trước năm 2025), Việt Nam có 58 tỉnh (cùng với 5 thành phố trực thuộc trung ương, tổng cộng 63 đơn vị hành chính cấp tỉnh)."
+  },
+  {
+    "id": "q112",
+    "chapter": 1,
+    "question": "Quyền lực và tổ chức thực hiện quyền lực trong xã hội CXNT:",
+    "options": {
+      "A": "Tách khỏi xã hội, đứng trên xã hội để cai trị và quản lý xã hội.",
+      "B": "Cả D và C đều đúng",
+      "C": "Hòa nhập vào xã hội, thuộc về tất cả các thành viên trong xã hội.",
+      "D": "Thực hiện sự cưỡng chế đối với những thành viên không tuân thủ những quy tắc của cộng đồng."
+    },
+    "answer": "B",
+    "explanation": "Trong xã hội cộng sản nguyên thủy, quyền lực hòa nhập vào xã hội, thuộc về mọi thành viên (C) và việc cưỡng chế đối với người vi phạm quy tắc cộng đồng do chính cộng đồng thị tộc thực hiện (D)."
+  },
+  {
+    "id": "q113",
+    "chapter": 1,
+    "question": "Nhà nước và pháp luật là hai hiện tượng xã hội thuộc:",
+    "options": {
+      "A": "Cơ sở hạ tầng",
+      "B": "Kiến trúc thượng tầng",
+      "C": "Quan hệ sản xuất",
+      "D": "Lực lượng sản xuất"
+    },
+    "answer": "B",
+    "explanation": "Theo chủ nghĩa duy vật lịch sử, nhà nước và pháp luật là hai hiện tượng xã hội thuộc kiến trúc thượng tầng, được hình thành trên cơ sở hạ tầng tương ứng."
+  },
+  {
+    "id": "q114",
+    "chapter": 5,
+    "question": "Theo Hiến pháp Việt Nam 1992, Chủ tịch Quốc hội Nước CHXHCN Việt Nam:",
+    "options": {
+      "A": "Do nhân dân bầu ra",
+      "B": "Do Quốc hội bầu ra",
+      "C": "Do Chủ tịch nước chỉ định",
+      "D": "Do ĐCS bầu ra"
+    },
+    "answer": "B",
+    "explanation": "Theo Điều 84 Hiến pháp năm 1992, Chủ tịch Quốc hội do Quốc hội bầu, miễn nhiệm, bãi nhiệm trong số các đại biểu Quốc hội."
+  },
+  {
+    "id": "q115",
+    "chapter": 5,
+    "question": "Nguyên tắc: \"ĐCS Việt Nam lãnh đạo nhà nước và xã hội\" được quy trong bản hiến pháp nào của nước CHXHCN Việt Nam:",
+    "options": {
+      "A": "Hiến pháp 1992",
+      "B": "Hiến pháp 1992 và Hiến pháp 1980",
+      "C": "Hiến pháp 1992, Hiến pháp 1980 và Hiến pháp 1959",
+      "D": "Hiến pháp 1992, Hiến pháp 1980, Hiến pháp 1959 và Hiến pháp 1946"
+    },
+    "answer": "B",
+    "explanation": "Nguyên tắc \"Đảng Cộng sản Việt Nam là lực lượng lãnh đạo Nhà nước và xã hội\" được ghi nhận trực tiếp thành điều khoản (Điều 4) trong Hiến pháp năm 1980 và Hiến pháp năm 1992 (sau này tiếp tục ghi nhận ở Điều 4 Hiến pháp 2013)."
+  },
+  {
+    "id": "q116",
+    "chapter": 1,
+    "question": "Trong lịch sử, các kiểu nhà nước nào không có hình thức cấu trúc nhà nước liên bang:",
+    "options": {
+      "A": "Nhà nước phong kiến, nhà nước tư sản.",
+      "B": "Nhà nước chủ nô, nhà nước phong kiến.",
+      "C": "Nhà nước phong kiến, nhà nước XHCN.",
+      "D": "Nhà nước tư sản, Nhà nước XHCN"
+    },
+    "answer": "B",
+    "explanation": "Trong lịch sử, nhà nước chủ nô và nhà nước phong kiến không có hình thức cấu trúc nhà nước liên bang; mô hình nhà nước liên bang chỉ xuất hiện từ kiểu nhà nước tư sản và sau này có ở một số nhà nước XHCN."
+  },
+  {
+    "id": "q117",
+    "chapter": 1,
+    "question": "Nước nào sau đây có hình thức cấu trúc là nhà nước đơn nhất:",
+    "options": {
+      "A": "Nga",
+      "B": "Ấn Độ",
+      "C": "Trung Quốc",
+      "D": "Cả A, B và C"
+    },
+    "answer": "C",
+    "explanation": "Trung Quốc là nhà nước có hình thức cấu trúc đơn nhất; còn Liên bang Nga và Ấn Độ đều là nhà nước liên bang."
+  },
+  {
+    "id": "q118",
+    "chapter": 1,
+    "question": "Nhà nước Đức có hình thức cấu trúc:",
+    "options": {
+      "A": "Nhà nước liên bang",
+      "B": "Nhà nước đơn nhất",
+      "C": "Nhà nước liên minh",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Cộng hòa Liên bang Đức có hình thức cấu trúc là nhà nước liên bang (gồm 16 bang)."
+  },
+  {
+    "id": "q119",
+    "chapter": 1,
+    "question": "Nhà nước nào sau đây có hình thức chính thể cộng hòa tổng thống:",
+    "options": {
+      "A": "Italia",
+      "B": "Philippin",
+      "C": "Xingapo",
+      "D": "Bồ Đào Nha"
+    },
+    "answer": "B",
+    "explanation": "Philippin có hình thức chính thể cộng hòa tổng thống; trong khi Italia và Xingapo là cộng hòa đại nghị, còn Bồ Đào Nha theo cộng hòa hỗn hợp (bán tổng thống)."
+  },
+  {
+    "id": "q120",
+    "chapter": 1,
+    "question": "Nước nào sau đây có chính thể cộng hòa:",
+    "options": {
+      "A": "Pháp",
+      "B": "Anh",
+      "C": "Tây Ban Nha",
+      "D": "Hà Lan"
+    },
+    "answer": "A",
+    "explanation": "Pháp có hình thức chính thể cộng hòa (cộng hòa hỗn hợp/lưỡng tính); còn Anh, Tây Ban Nha và Hà Lan đều theo chính thể quân chủ lập hiến."
+  }
+]

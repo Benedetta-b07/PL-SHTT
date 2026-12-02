@@ -1,0 +1,262 @@
+[
+  {
+    "id": "q681",
+    "chapter": 5,
+    "question": "Trên một tờ báo có đưa tin: \"Sáng ngày 20 tháng 6 năm 2008, Chủ tịch nước CHXHCN Việt Nam đã tổ chức cuộc họp báo về việc ban hành …………… công bố các luật đã được thông qua tại kỳ họp thứ 3 Quốc hội khóa XII.",
+    "options": {
+      "A": "Nghị quyết",
+      "B": "Quyết định",
+      "C": "Luật",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "D",
+    "explanation": "Chủ tịch nước ban hành Lệnh để công bố các luật đã được Quốc hội thông qua (không phải Nghị quyết, Quyết định hay Luật), nên cả A, B và C đều sai."
+  },
+  {
+    "id": "q682",
+    "chapter": 5,
+    "question": "Trên một tờ báo có đưa tin: \"Sáng ngày 25 tháng 8 năm 2007, Chủ tịch nước CHXHCN Việt Nam đã tổ chức cuộc họp báo về việc ban hành …………… công bố việc đặc xá cho phạm nhân đợt hai năm 2007.",
+    "options": {
+      "A": "",
+      "B": "Chỉ thị",
+      "C": "Quyết định",
+      "D": "Nghị quyết"
+    },
+    "answer": "C",
+    "explanation": "Theo Hiến pháp và Luật Đặc xá, Chủ tịch nước ban hành Quyết định về đặc xá cho phạm nhân."
+  },
+  {
+    "id": "q683",
+    "chapter": 5,
+    "question": "Trên một tờ báo có đưa tin: \"Sáng ngày 25 tháng 8 năm 2007, Chủ tịch nước CHXHCN Việt Nam đã tổ chức cuộc họp báo về việc ban hành …………… công bố việc đặc xá cho phạm nhân đợt hai năm 2007.",
+    "options": {
+      "A": "",
+      "B": "Chỉ thị",
+      "C": "",
+      "D": ""
+    },
+    "answer": "B",
+    "explanation": "Lỗi đề gốc bị khuyết các phương án A, C, D (chỉ còn lại B); thực tế theo quy định pháp luật, Chủ tịch nước ban hành Quyết định (không phải Chỉ thị) để công bố đặc xá."
+  },
+  {
+    "id": "q684",
+    "chapter": 5,
+    "question": "Trên một tờ báo có đưa tin: \"Sáng ngày 25 tháng 8 năm 2007, Chủ tịch nước CHXHCN Việt Nam đã tổ chức cuộc họp báo về việc ban hành QUYẾT ĐỊNH công bố việc ĐẶC XÁ cho phạm nhân đợt hai năm 2007.",
+    "options": {
+      "A": "Lệnh ……………. đại xá",
+      "B": "Chỉ thị………..........đặc xá",
+      "C": "Quyết định……………đặc xá",
+      "D": "Quyết định…….…...đại xá"
+    },
+    "answer": "C",
+    "explanation": "Theo Hiến pháp và Luật Đặc xá, Chủ tịch nước có thẩm quyền ban hành Quyết định về đặc xá (còn đại xá thuộc thẩm quyền của Quốc hội)."
+  },
+  {
+    "id": "q685",
+    "chapter": 5,
+    "question": "Trên một tờ báo có đưa tin: \"Sáng ngày 25 tháng 8 năm 2007, Chủ tịch nước CHXHCN Việt Nam đã tổ chức cuộc họp báo về việc ban hành …………… công bố việc …………….. cho phạm nhân đợt hai năm 2007.",
+    "options": {
+      "A": "Lệnh……………….đặc xá",
+      "B": "Quyết định ………………. đại xá",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "D",
+    "explanation": "Chủ tịch nước ban hành Quyết định về đặc xá (không phải Lệnh đặc xá hay Quyết định đại xá, vì đại xá thuộc thẩm quyền của Quốc hội), nên cả A và B đều sai."
+  },
+  {
+    "id": "q686",
+    "chapter": 7,
+    "question": "Việc khách hàng khiếu nại ngân hàng thương mại là thuộc loại khiếu nại:",
+    "options": {
+      "A": "Dân sự",
+      "B": "Hành chính",
+      "C": "Lao động",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "A",
+    "explanation": "Quan hệ giữa khách hàng và ngân hàng thương mại là quan hệ hợp đồng bình đẳng dân sự, không phải quan hệ quản lý hành chính nhà nước, nên thuộc loại khiếu nại dân sự."
+  },
+  {
+    "id": "q687",
+    "chapter": 7,
+    "question": "Việc khách hàng là cá nhân (vay tiền ngân hàng với mục đích sinh hoạt, tiêu dùng) khởi kiện ngân hàng thương mại lên tòa án. Đây là vụ án………….",
+    "options": {
+      "A": "Dân sự",
+      "B": "Kinh tế",
+      "C": "Hành chính",
+      "D": "Lao động"
+    },
+    "answer": "A",
+    "explanation": "Cá nhân vay tiền ngân hàng để sinh hoạt, tiêu dùng không nhằm mục đích kinh doanh, lợi nhuận nên tranh chấp khởi kiện ra Tòa án là vụ án dân sự theo Bộ luật Tố tụng dân sự."
+  },
+  {
+    "id": "q688",
+    "chapter": 7,
+    "question": "Việc khách hàng là cá nhân có đăng ký kinh doanh (vay tiền ngân hàng với mục đích kinh doanh) khởi kiện ngân hàng thương mại lên tòa án. Đây là vụ án………….",
+    "options": {
+      "A": "Dân sự",
+      "B": "Kinh tế",
+      "C": "Hành chính",
+      "D": "Lao động"
+    },
+    "answer": "B",
+    "explanation": "Tranh chấp phát sinh từ hợp đồng tín dụng giữa cá nhân có đăng ký kinh doanh vay vốn để kinh doanh với ngân hàng thương mại (cả hai bên đều có đăng ký kinh doanh và mục đích lợi nhuận) là vụ án kinh tế (kinh doanh, thương mại)."
+  },
+  {
+    "id": "q689",
+    "chapter": 7,
+    "question": "Việc khách hàng là doanh nghiệp (vay tiền ngân hàng với mục đích kinh doanh) khởi kiện ngân hàng thương mại lên tòa án. Đây là vụ án………….",
+    "options": {
+      "A": "Dân sự",
+      "B": "Kinh tế",
+      "C": "Hành chính",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "B",
+    "explanation": "Tranh chấp giữa doanh nghiệp vay tiền phục vụ kinh doanh với ngân hàng thương mại là tranh chấp kinh doanh, thương mại (vụ án kinh tế) theo Bộ luật Tố tụng dân sự."
+  },
+  {
+    "id": "q690",
+    "chapter": 2,
+    "question": "Ngày 23/02/2008, Thủ tướng Chính phủ ban hành ……… 02/2008/…….-TTg về tăng cường công tác phòng chống bão lũ năm 2008.",
+    "options": {
+      "A": "Quyết định …………… QĐ",
+      "B": "Chỉ thị ………… CT",
+      "C": "Thông tư …………….. TT",
+      "D": "Nghị quyết .……. NQ"
+    },
+    "answer": "B",
+    "explanation": "Theo Luật Ban hành văn bản quy phạm pháp luật có hiệu lực năm 2008, Thủ tướng Chính phủ ban hành Quyết định và Chỉ thị; văn bản số 02/2008/CT-TTg ngày 23/02/2008 là Chỉ thị về tăng cường công tác phòng chống bão lũ."
+  },
+  {
+    "id": "q691",
+    "chapter": 4,
+    "question": "Hành vi vi phạm pháp luật:",
+    "options": {
+      "A": "Không bao giờ vi phạm đạo đức",
+      "B": "Có thể bao gồm cả vi phạm đạo đức",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "B",
+    "explanation": "Pháp luật và đạo đức có mối quan hệ gắn bó, nhiều quy phạm pháp luật phản ánh chuẩn mực đạo đức nên một hành vi vi phạm pháp luật có thể đồng thời vi phạm đạo đức."
+  },
+  {
+    "id": "q692",
+    "chapter": 4,
+    "question": "Hành vi vi phạm đạo đức:",
+    "options": {
+      "A": "Không bao giờ vi phạm pháp luật",
+      "B": "Có thể bao gồm cả vi phạm pháp luật",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "B",
+    "explanation": "Một hành vi vi phạm đạo đức có thể đồng thời vi phạm pháp luật nếu hành vi đó cũng bị pháp luật ngăn cấm (ví dụ: ngược đãi cha mẹ, lừa đảo)."
+  },
+  {
+    "id": "q693",
+    "chapter": 4,
+    "question": "Hành vi vi phạm tôn giáo:",
+    "options": {
+      "A": "Không bao giờ vi phạm pháp luật",
+      "B": "Có thể bao gồm cả vi phạm pháp luật",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "B",
+    "explanation": "Một hành vi vi phạm quy tắc tôn giáo có thể đồng thời vi phạm pháp luật nếu nó xâm phạm đến các quan hệ xã hội được pháp luật bảo vệ (như xâm phạm tính mạng, tài sản)."
+  },
+  {
+    "id": "q694",
+    "chapter": 4,
+    "question": "Hành vi vi phạm pháp luật:",
+    "options": {
+      "A": "Không bao giờ vi phạm tôn giáo",
+      "B": "Có thể bao gồm cả vi phạm tôn giáo",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "B",
+    "explanation": "Một hành vi vi phạm pháp luật có thể đồng thời vi phạm giáo lý, quy tắc tôn giáo (ví dụ: trộm cắp, giết người)."
+  },
+  {
+    "id": "q695",
+    "chapter": 4,
+    "question": "Hành vi vi phạm tập quán:",
+    "options": {
+      "A": "Không bao giờ vi phạm pháp luật",
+      "B": "Có thể bao gồm cả vi phạm pháp luật",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "B",
+    "explanation": "Một hành vi vi phạm tập quán có thể đồng thời vi phạm pháp luật nếu tập quán tốt đẹp đó được pháp luật thừa nhận hoặc hành vi đó xâm phạm quy định pháp luật."
+  },
+  {
+    "id": "q696",
+    "chapter": 4,
+    "question": "Hành vi vi phạm pháp luật :",
+    "options": {
+      "A": "Không bao giờ vi phạm tập quán",
+      "B": "Có thể bao gồm cả vi phạm tập quán",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "B",
+    "explanation": "Một hành vi vi phạm pháp luật có thể đồng thời vi phạm tập quán xã hội ở địa phương hoặc cộng đồng."
+  },
+  {
+    "id": "q697",
+    "chapter": 4,
+    "question": "Hành vi vi phạm pháp luật:",
+    "options": {
+      "A": "Không bao giờ vi phạm quy tắc của các tổ chức xã hội",
+      "B": "Có thể bao gồm cả vi phạm quy tắc của các tổ chức xã hội",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "B",
+    "explanation": "Một hành vi vi phạm pháp luật có thể đồng thời vi phạm điều lệ, quy tắc của các tổ chức xã hội mà cá nhân là thành viên."
+  },
+  {
+    "id": "q698",
+    "chapter": 4,
+    "question": "Hành vi vi phạm quy tắc của các tổ chức xã hội:",
+    "options": {
+      "A": "Không bao giờ vi phạm pháp luật",
+      "B": "Có thể bao gồm cả vi phạm pháp luật",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "B",
+    "explanation": "Một hành vi vi phạm quy tắc của tổ chức xã hội có thể đồng thời là hành vi vi phạm pháp luật nếu hành vi đó trái với quy định của pháp luật nhà nước."
+  },
+  {
+    "id": "q699",
+    "chapter": 7,
+    "question": "Người lập di chúc chưa chết thì có thể hủy bỏ di chúc do mình lập ra hay không, nếu nó đã được trao cho người thừa kế:",
+    "options": {
+      "A": "Có thể hủy bỏ",
+      "B": "Không thể hủy bỏ",
+      "C": "Có thể hủy bỏ nếu những người thừa kế thỏa thuận được với nhau",
+      "D": "Có thể hủy bỏ nếu được cơ quan nhà nước có thẩm quyền cho phép"
+    },
+    "answer": "A",
+    "explanation": "Theo Bộ luật Dân sự, người lập di chúc có toàn quyền sửa đổi, bổ sung, thay thế hoặc hủy bỏ di chúc bất cứ lúc nào khi còn sống, kể cả khi đã trao di chúc cho người thừa kế."
+  },
+  {
+    "id": "q700",
+    "chapter": 8,
+    "question": "Các vụ án hình sự:",
+    "options": {
+      "A": "Không bao giờ liên quan đến phần dân sự",
+      "B": "Có thể liên quan đến phần dân sự",
+      "C": "Đều liên quan đến phần dân sự",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "B",
+    "explanation": "Vụ án hình sự có thể liên quan đến phần dân sự (như giải quyết yêu cầu bồi thường thiệt hại về tài sản, sức khỏe, tính mạng do hành vi phạm tội gây ra), nhưng không phải mọi vụ án đều có."
+  }
+]

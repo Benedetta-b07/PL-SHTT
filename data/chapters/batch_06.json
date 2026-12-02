@@ -1,0 +1,522 @@
+[
+  {
+    "id": "q201",
+    "chapter": 1,
+    "question": "Cơ quan lập pháp của các nước trên thế giới:",
+    "options": {
+      "A": "Chỉ có cơ cấu một viện",
+      "B": "Có cơ cấu hai viện",
+      "C": "Có thể có cơ cấu một viện hoặc hai viện",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "C",
+    "explanation": "Cơ quan lập pháp (Quốc hội/Nghị viện) ở các quốc gia trên thế giới có thể được tổ chức theo cơ cấu một viện (như Việt Nam) hoặc hai viện (như Mỹ, Anh, Nhật Bản)."
+  },
+  {
+    "id": "q202",
+    "chapter": 3,
+    "question": "Các quyết định ADPL được ban hành:",
+    "options": {
+      "A": "Luôn luôn phải theo một thủ tục chặt chẽ với đầy đủ các bước, các giai đoạn rõ ràng, cụ thể.",
+      "B": "Thông thường là phải theo một thủ tục chặt chẽ với đầy đủ các bước, các giai đoạn rõ ràng, cụ thể, nhưng đôi khi cũng được ban hành chớp nhoáng không có đầy đủ các bước để giải quyết công việc khẩn cấp.",
+      "C": "Một cách chớp nhoáng không có đầy đủ các bước, các giai đoạn và không theo một trình tự nhất định.",
+      "D": "Cả A, B và C"
+    },
+    "answer": "A",
+    "explanation": "Một trong những đặc điểm cơ bản của áp dụng pháp luật là phải được tiến hành theo trình tự, thủ tục chặt chẽ do pháp luật quy định (kể cả thủ tục rút gọn cũng phải theo luật định)."
+  },
+  {
+    "id": "q203",
+    "chapter": 3,
+    "question": "Quyết định ADPL:",
+    "options": {
+      "A": "Phải được ban hành kịp thời.",
+      "B": "Phải đúng hình thức pháp lý và đúng mẫu quy định.",
+      "C": "Nội dung phải cụ thể, lời văn phải rõ ràng, chính xác, ngắn gọn.",
+      "D": "Cả A, B và C"
+    },
+    "answer": "D",
+    "explanation": "Quyết định áp dụng pháp luật phải bảo đảm tính hợp pháp và hợp lý: ban hành kịp thời, đúng hình thức và mẫu quy định, nội dung cụ thể, lời văn rõ ràng, chính xác."
+  },
+  {
+    "id": "q204",
+    "chapter": 4,
+    "question": "Nguyên nhân của vi phạm pháp luật:",
+    "options": {
+      "A": "Hoạt động thù địch của các lực lượng phản động",
+      "B": "Những thiếu sót trong hoạt động quản lý của nhà nước",
+      "C": "Tồn tại số ít người bẩm sinh có xu hướng tự do vô tổ chức",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Theo bộ câu hỏi lý luận về nguyên nhân vi phạm pháp luật, các nguyên nhân bao gồm tác động của các thế lực thù địch, thiếu sót trong quản lý nhà nước và yếu tố ý thức tự do vô tổ chức của một số cá nhân."
+  },
+  {
+    "id": "q205",
+    "chapter": 3,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "SKPL là sự cụ thể hoá phần giả định của QPPL trong thực tiễn.",
+      "B": "SKPL là sự cụ thể hoá phần quy định của QPPL trong thực tiễn.",
+      "C": "SKPL là sự cụ thể hoá phần chế tài của QPPL trong thực tiễn.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Sự kiện pháp lý (SKPL) là những sự kiện thực tế xảy ra phù hợp với các điều kiện, hoàn cảnh đã được nêu trong phần giả định của quy phạm pháp luật, làm phát sinh, thay đổi hoặc chấm dứt QHPL."
+  },
+  {
+    "id": "q206",
+    "chapter": 5,
+    "question": "Nhóm thành phố nào sau đây có cùng cấp hành chính với nhau:",
+    "options": {
+      "A": "Thành phố Hồ Chí Minh, Huế, Hà Nội, Đà Nẵng",
+      "B": "Cần Thơ, Hải Phòng, Vũng Tàu, Nha Trang, Đà Nẵng",
+      "C": "Nha Trang, Vinh, Huế, Đà Lạt, Biên Hòa",
+      "D": "Nha Trang, thành phố Hồ Chí Minh, Hà Nội, Đà Nẵng"
+    },
+    "answer": "A",
+    "explanation": "Theo Nghị quyết số 175/2024/QH15 (hiệu lực từ 01/01/2025), Huế trở thành thành phố trực thuộc trung ương nên TP. Hồ Chí Minh, Huế, Hà Nội và Đà Nẵng đều cùng cấp hành chính (trước 2025 Huế là TP thuộc tỉnh như nhóm C)."
+  },
+  {
+    "id": "q207",
+    "chapter": 5,
+    "question": "Cơ quan nào là CQNN:",
+    "options": {
+      "A": "Hội liên hiệp phụ nữ Việt Nam.",
+      "B": "Tổng liên đoàn lao động Việt Nam.",
+      "C": "Hội cựu chiến binh Việt Nam.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "D",
+    "explanation": "Hội Liên hiệp Phụ nữ Việt Nam, Tổng Liên đoàn Lao động Việt Nam và Hội Cựu chiến binh Việt Nam đều là các tổ chức chính trị - xã hội, không phải là cơ quan nhà nước."
+  },
+  {
+    "id": "q208",
+    "chapter": 1,
+    "question": "Các đặc trưng, dấu hiệu cơ bản của nhà nước:",
+    "options": {
+      "A": "Một tổ chức quyền lực chính trị công cộng đặc biệt; có chủ quyền quốc gia; quyền ban hành pháp luật; thực hiện các hoạt động kinh tế.",
+      "B": "Một tổ chức quyền lực chính trị công cộng đặc biệt; quản lý dân cư theo lãnh thổ; có chủ quyền quốc gia; quyền ban hành pháp luật; quy định các loại thuế; quyết định những vấn đề quan trọng của đất nước.",
+      "C": "Một tổ chức quyền lực chính trị công cộng đặc biệt; quản lý dân cư theo lãnh thổ; quyền ban hành pháp luật; quy định các loại thuế; có chủ quyền quốc gia.",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "C",
+    "explanation": "Nhà nước có 5 dấu hiệu đặc trưng cơ bản: tổ chức quyền lực chính trị công cộng đặc biệt; quản lý dân cư theo lãnh thổ; có chủ quyền quốc gia; ban hành pháp luật; quy định và thu các loại thuế."
+  },
+  {
+    "id": "q209",
+    "chapter": 1,
+    "question": "Nhận định nào sau đây là đúng:",
+    "options": {
+      "A": "Xã hội CXNT là xã hội không cần tới quyền lực, hệ thống tổ chức quyền lực và các quy tắc quản lý.",
+      "B": "Xã hội CXNT là xã hội không cần tới quyền lực, hệ thống tổ chức quyền lực, nhưng đã có các quy tắc để quản lý xã hội.",
+      "C": "Xã hội CXNT là xã hội có hệ thống tổ chức và cơ chế thực hiện quyền lực, nhưng chưa cần tới các quy tắc để quản lý xã hội.",
+      "D": "Xã hội CXNT là xã hội đã có hệ thống tổ chức và cơ chế thực hiện quyền lực cũng như đã có các quy tắc để quản lý xã hội."
+    },
+    "answer": "D",
+    "explanation": "Xã hội cộng sản nguyên thủy tuy chưa có nhà nước và pháp luật nhưng đã có hệ thống tổ chức quyền lực xã hội (Hội đồng thị tộc, tù trưởng) và các quy tắc quản lý xã hội (tập quán, đạo đức)."
+  },
+  {
+    "id": "q210",
+    "chapter": 1,
+    "question": "Quyền lực và hệ thống tổ chức quyền lực trong xã hội CXNT:",
+    "options": {
+      "A": "Mang tính bắt buộc và không mang tính cưỡng chế",
+      "B": "Mang tính bắt buộc và mang tính cưỡng chế",
+      "C": "Không mang tính bắt buộc và không mang tính cưỡng chế",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "B",
+    "explanation": "Quyền lực trong xã hội cộng sản nguyên thủy là quyền lực xã hội, vẫn mang tính bắt buộc và có tính cưỡng chế (do toàn thể cộng đồng tự thực hiện, chỉ chưa có bộ máy cưỡng chế chuyên nghiệp)."
+  },
+  {
+    "id": "q211",
+    "chapter": 1,
+    "question": "Nhà nước nào sau đây không phải là nhà nước XHCN:",
+    "options": {
+      "A": "Cuba",
+      "B": "Trung Quốc",
+      "C": "Lào",
+      "D": "Nga"
+    },
+    "answer": "D",
+    "explanation": "Liên bang Nga hiện nay là nhà nước tư sản; còn Cuba, Trung Quốc và Lào đều là các nhà nước xã hội chủ nghĩa."
+  },
+  {
+    "id": "q212",
+    "chapter": 5,
+    "question": "Theo Hiến pháp Việt Nam 1992, người được bầu vào chức danh Chủ tịch nước, Chủ tịch Quốc hội, Thủ tướng Chính phủ, Bộ trưởng, Thủ trưởng cơ quan ngang bộ, có nhiệm kỳ:",
+    "options": {
+      "A": "3 năm",
+      "B": "4 năm",
+      "C": "5 năm",
+      "D": "6 năm"
+    },
+    "answer": "C",
+    "explanation": "Theo Hiến pháp năm 1992 (và Hiến pháp năm 2013), nhiệm kỳ của các chức danh Chủ tịch nước, Chủ tịch Quốc hội, Thủ tướng Chính phủ, Bộ trưởng, Thủ trưởng cơ quan ngang bộ theo nhiệm kỳ Quốc hội là 5 năm."
+  },
+  {
+    "id": "q213",
+    "chapter": 1,
+    "question": "Đặc trưng cơ bản nhất của nhà nước:",
+    "options": {
+      "A": "Một dân tộc",
+      "B": "Lãnh thổ độc lập",
+      "C": "Có chủ quyền quốc gia",
+      "D": "Một HTPL"
+    },
+    "answer": "C",
+    "explanation": "Chủ quyền quốc gia (quyền tối cao về đối nội và độc lập về đối ngoại) là đặc trưng cơ bản và quan trọng nhất của nhà nước, phân biệt nhà nước với mọi tổ chức khác."
+  },
+  {
+    "id": "q214",
+    "chapter": 1,
+    "question": "Kiểu nhà nước nào tồn tại hai giai đoạn lịch sử phát triển của tổ chức bộ máy nhà nước là phân quyền cát cứ và trung ương tập quyền:",
+    "options": {
+      "A": "Nhà nước XHCN",
+      "B": "Nhà nước tư sản",
+      "C": "Nhà nước phong kiến",
+      "D": "Nhà nước chủ nô"
+    },
+    "answer": "C",
+    "explanation": "Tổ chức bộ máy nhà nước phong kiến trong lịch sử phát triển qua hai giai đoạn điển hình là phong kiến phân quyền cát cứ và phong kiến trung ương tập quyền."
+  },
+  {
+    "id": "q215",
+    "chapter": 1,
+    "question": "Nước nào sau đây có hình thức cấu trúc là nhà nước đơn nhất:",
+    "options": {
+      "A": "Australia",
+      "B": "Pháp",
+      "C": "Mianma (Miến Điện)",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "B",
+    "explanation": "Pháp là nhà nước có hình thức cấu trúc đơn nhất; còn Australia (Liên bang Úc) và Myanmar (Cộng hòa Liên bang Myanmar) là các nhà nước liên bang."
+  },
+  {
+    "id": "q216",
+    "chapter": 1,
+    "question": "Nhà nước nào sau đây có hình thức chính thể cộng hòa tổng thống:",
+    "options": {
+      "A": "Xingapo",
+      "B": "Philippin",
+      "C": "Indonesia",
+      "D": "Cả B và C"
+    },
+    "answer": "D",
+    "explanation": "Cả Philippines và Indonesia đều có hình thức chính thể cộng hòa tổng thống; còn Singapore theo chính thể cộng hòa đại nghị."
+  },
+  {
+    "id": "q217",
+    "chapter": 1,
+    "question": "Nhà nước nào sau đây có chính thể cộng hòa:",
+    "options": {
+      "A": "Ả rập Xê út",
+      "B": "Cô-oét",
+      "C": "Xê-ri",
+      "D": "Gióc-đa-ni"
+    },
+    "answer": "C",
+    "explanation": "Syria (Xê-ri) là quốc gia có hình thức chính thể cộng hòa; còn Ả Rập Xê Út, Cô-oét (Kuwait) và Jordan (Gióc-đa-ni) đều theo chính thể quân chủ."
+  },
+  {
+    "id": "q218",
+    "chapter": 1,
+    "question": "Nhà nước nào sau đây có chính thể cộng hòa:",
+    "options": {
+      "A": "Thái Lan",
+      "B": "Brunay",
+      "C": "Campuchia",
+      "D": "Indonesia"
+    },
+    "answer": "D",
+    "explanation": "Indonesia (Cộng hòa Indonesia) có hình thức chính thể cộng hòa; còn Thái Lan, Brunei và Campuchia đều theo chính thể quân chủ."
+  },
+  {
+    "id": "q219",
+    "chapter": 1,
+    "question": "Nhà nước nào sau đây có chính thể quân chủ hạn chế (quân chủ đại nghị, quân chủ lập hiến):",
+    "options": {
+      "A": "Anh quốc",
+      "B": "Nhật Bản",
+      "C": "Nauy",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Anh quốc, Nhật Bản và Na Uy đều là các quốc gia theo chính thể quân chủ hạn chế (quân chủ lập hiến/đại nghị), trong đó quyền lực nhà vua bị giới hạn bởi Hiến pháp và Nghị viện."
+  },
+  {
+    "id": "q220",
+    "chapter": 1,
+    "question": "Nhà nước cộng hòa dân chủ là nhà nước:",
+    "options": {
+      "A": "Quyền lực nhà nước tối cao thuộc về một tập thể và được bầu cử suốt đời.",
+      "B": "Pháp luật quy định quyền bầu cử cho công dân để thành lập cơ quan quyền lực nhà nước tối cao có nhiệm kỳ trong thời hạn nhất định.",
+      "C": "Quyền lực nhà nước tối cao chỉ thuộc về một cá nhân và được hình thành bằng phương thức bầu cử.",
+      "D": "Cả A và C đều đúng"
+    },
+    "answer": "B",
+    "explanation": "Nhà nước cộng hòa dân chủ là nhà nước mà pháp luật quy định quyền bầu cử cho công dân để thành lập cơ quan quyền lực nhà nước tối cao hoạt động theo nhiệm kỳ nhất định."
+  },
+  {
+    "id": "q221",
+    "chapter": 5,
+    "question": "Tên gọi nào là tên gọi bộ của bộ máy quản lý hành chính của Nhà nước CHXHCN Việt Nam hiện nay:",
+    "options": {
+      "A": "Bộ bưu chính viễn thông",
+      "B": "Bộ nông nghiệp",
+      "C": "Bộ tài nguyên và môi trường",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "C",
+    "explanation": "Trong các phương án đưa ra, \"Bộ Tài nguyên và Môi trường\" là tên gọi bộ chính thức trong cơ cấu Chính phủ (đến trước khi hợp nhất năm 2025); Bộ Bưu chính, Viễn thông đã đổi tên từ năm 2007 và không có \"Bộ nông nghiệp\" đứng riêng."
+  },
+  {
+    "id": "q222",
+    "chapter": 5,
+    "question": "Theo quy định pháp luật về bầu cử của Việt Nam, muốn tham gia bầu cử, ngoài các điều kiện khác, về độ tuổi được quy định:",
+    "options": {
+      "A": "Từ đủ 18 tuổi",
+      "B": "Không quy định độ tuổi chung mà quy định theo các dân tộc khác nhau",
+      "C": "Từ đủ 21 tuổi",
+      "D": "Không quy định về độ tuổi cụ thể mà quy định theo giới tính"
+    },
+    "answer": "A",
+    "explanation": "Theo Hiến pháp Việt Nam (Điều 27 Hiến pháp 2013; Điều 54 Hiến pháp 1992) và Luật Bầu cử, công dân Việt Nam từ đủ 18 tuổi trở lên có quyền tham gia bầu cử."
+  },
+  {
+    "id": "q223",
+    "chapter": 8,
+    "question": "Theo quy định của Bộ luật hình sự Việt Nam 1999, độ tuổi nhỏ nhất phải chịu trách nhiệm hình sự là:",
+    "options": {
+      "A": "Từ đủ 6 tuổi",
+      "B": "Từ đủ 14 tuổi",
+      "C": "Từ đủ 16 tuổi",
+      "D": "Từ đủ 18 tuổi"
+    },
+    "answer": "B",
+    "explanation": "Theo Điều 12 Bộ luật Hình sự năm 1999 (và Điều 12 BLHS 2015), độ tuổi nhỏ nhất phải chịu trách nhiệm hình sự là từ đủ 14 tuổi trở lên (đối với tội phạm rất nghiêm trọng do cố ý hoặc đặc biệt nghiêm trọng)."
+  },
+  {
+    "id": "q224",
+    "chapter": 1,
+    "question": "Phương pháp cai trị dân chủ trong chế độ chính trị tồn tại trong:",
+    "options": {
+      "A": "Kiểu nhà nước XHCN; Kiểu nhà nước tư sản",
+      "B": "Kiểu nhà nước phong kiến",
+      "C": "Kiểu nhà nước chủ nô",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Phương pháp cai trị dân chủ (ở các mức độ và phạm vi giai cấp khác nhau) đều từng tồn tại trong lịch sử kiểu nhà nước chủ nô (dân chủ chủ nô Aten), phong kiến (các thành bang cộng hòa), tư sản và XHCN."
+  },
+  {
+    "id": "q225",
+    "chapter": 5,
+    "question": "Ở Nhà nước CHXHCN Việt Nam, hiện tại là Quốc hội khóa:",
+    "options": {
+      "A": "Khóa 10",
+      "B": "Khóa 11",
+      "C": "Khóa 12",
+      "D": "Khóa 13"
+    },
+    "answer": "D",
+    "explanation": "Trong phạm vi 4 phương án của bộ đề (biên soạn giai đoạn 2011–2016), Quốc hội là khóa XIII (khóa 13); lưu ý hiện nay thực tế là Quốc hội khóa XV (nhiệm kỳ 2021–2026)."
+  },
+  {
+    "id": "q226",
+    "chapter": 1,
+    "question": "Lịch sử xã hội loài người đã và đang trải qua 5 hình thái kinh tế - xã hội, tương ứng với mấy kiểu nhà nước:",
+    "options": {
+      "A": "3 kiểu nhà nước",
+      "B": "4 kiểu nhà nước",
+      "C": "5 kiểu nhà nước",
+      "D": "6 kiểu nhà nước"
+    },
+    "answer": "B",
+    "explanation": "Trong 5 hình thái kinh tế - xã hội, hình thái cộng sản nguyên thủy chưa có nhà nước nên lịch sử chỉ có 4 kiểu nhà nước: chủ nô, phong kiến, tư sản và XHCN."
+  },
+  {
+    "id": "q227",
+    "chapter": 5,
+    "question": "Khi đủ số lượng đại biểu Quốc hội có quyền biểu quyết theo quy định, thì để thông qua việc sửa đổi, bổ sung Hiến pháp hay miễn nhiệm đại biểu Quốc hội, cần phải có tỉ lệ bao nhiêu phần trăm đại biểu Quốc hội có mặt biểu quyết thông qua:",
+    "options": {
+      "A": "Trên 30 % số đại biểu có mặt",
+      "B": "Trên 50% số đại biểu có mặt",
+      "C": "Trên hai phần ba số đại biểu có mặt",
+      "D": "Trên 90% số đại biểu có mặt"
+    },
+    "answer": "C",
+    "explanation": "Theo Hiến pháp Việt Nam (Điều 88 Hiến pháp 1992; Điều 85, 120 Hiến pháp 2013), việc sửa đổi Hiến pháp hoặc bãi nhiệm đại biểu Quốc hội cần ít nhất hai phần ba (2/3) tổng số đại biểu Quốc hội biểu quyết tán thành."
+  },
+  {
+    "id": "q228",
+    "chapter": 1,
+    "question": "Nguyên tắc chung của pháp luật trong nhà nước pháp quyền là:",
+    "options": {
+      "A": "Cơ quan, nhân viên nhà nước được làm mọi điều mà pháp luật không cấm",
+      "B": "Cơ quan, nhân viên nhà nước được làm những gì mà pháp luật cho phép",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "B",
+    "explanation": "Theo nguyên tắc kiểm soát quyền lực trong nhà nước pháp quyền, cơ quan và nhân viên nhà nước chỉ được làm những gì mà pháp luật cho phép."
+  },
+  {
+    "id": "q229",
+    "chapter": 1,
+    "question": "Nguyên tắc chung của pháp luật trong nhà nước pháp quyền là:",
+    "options": {
+      "A": "Công dân và các tổ chức khác được làm mọi điều mà pháp luật không cấm",
+      "B": "Công dân và các tổ chức khác được làm những gì mà pháp luật cho phép",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Theo nguyên tắc bảo đảm quyền tự do trong nhà nước pháp quyền, công dân và các tổ chức ngoài nhà nước được làm mọi điều mà pháp luật không cấm."
+  },
+  {
+    "id": "q230",
+    "chapter": 5,
+    "question": "Cơ quan hành chính có tên gọi là \"Sở\" là CQNN thuộc cấp nào:",
+    "options": {
+      "A": "Cấp trung ương",
+      "B": "Cấp tỉnh",
+      "C": "Cấp huyện",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "B",
+    "explanation": "\"Sở\" là tên gọi cơ quan chuyên môn thuộc Ủy ban nhân dân cấp tỉnh (tỉnh, thành phố trực thuộc trung ương); ở cấp huyện gọi là \"Phòng\"."
+  },
+  {
+    "id": "q231",
+    "chapter": 5,
+    "question": "Cơ quan nào không phải là cơ quan ngang bộ của Nhà nước CHXHCN Việt Nam hiện nay:",
+    "options": {
+      "A": "Ngân hàng nhà nước",
+      "B": "Thanh tra chính phủ",
+      "C": "Ủy ban thể dục và thể thao",
+      "D": "Văn phòng chính phủ"
+    },
+    "answer": "C",
+    "explanation": "Ngân hàng Nhà nước, Thanh tra Chính phủ và Văn phòng Chính phủ là các cơ quan ngang bộ; còn Ủy ban Thể dục và Thể thao đã được sáp nhập vào Bộ Văn hóa, Thể thao và Du lịch từ năm 2007."
+  },
+  {
+    "id": "q232",
+    "chapter": 5,
+    "question": "Các tòa án chuyên trách của hệ thống tòa án nước CHXHCN Việt Nam:",
+    "options": {
+      "A": "Tòa hình sự, tòa dân sự, tòa hành chính, tòa lao động.",
+      "B": "Tòa hình sự, tòa dân sự, tòa hành chính, tòa lao động, tòa kinh tế.",
+      "C": "Tòa hình sự, tòa dân sự, tòa hành chính, tòa lao động, tòa kinh tế, tòa hôn nhân gia đình.",
+      "D": "Tòa hình sự, tòa dân sự, tòa hành chính, tòa lao động, tòa kinh tế, hôn nhân gia đình, tòa hiến pháp"
+    },
+    "answer": "B",
+    "explanation": "Theo Luật Tổ chức TAND (năm 2002, bối cảnh bộ đề), hệ thống Tòa án nhân dân có 5 tòa chuyên trách là Tòa hình sự, Tòa dân sự, Tòa hành chính, Tòa lao động và Tòa kinh tế (Việt Nam không có Tòa hiến pháp)."
+  },
+  {
+    "id": "q233",
+    "chapter": 2,
+    "question": "Các con đường hình thành nên pháp luật nói chung:",
+    "options": {
+      "A": "Tập quán pháp",
+      "B": "Tiền lệ pháp",
+      "C": "VBQPPL",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Pháp luật nói chung hình thành qua 3 con đường cơ bản: thừa nhận tập quán (tập quán pháp), thừa nhận tiền lệ (tiền lệ pháp) và ban hành văn bản quy phạm pháp luật (VBQPPL)."
+  },
+  {
+    "id": "q234",
+    "chapter": 5,
+    "question": "Tổ chức bộ máy Nhà nước CHXHCN Việt Nam, theo nguyên tắc nào:",
+    "options": {
+      "A": "Tập trung dân chủ; Pháp chế XHCN; Đảm bảo sự lãnh đạo của ĐCS",
+      "B": "Quyền lực nhà nước là thống nhất những có sự phân công và phối hợp giữa các CQNN trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp.",
+      "C": "Đảm bảo sự tham gia đông đảo của nhân dân vào tổ chức và hoạt động của nhà nước.",
+      "D": "Cả A, B và C"
+    },
+    "answer": "D",
+    "explanation": "Bộ máy Nhà nước CHXHCN Việt Nam được tổ chức theo đầy đủ các nguyên tắc: quyền lực thống nhất có phân công phối hợp, tập trung dân chủ, pháp chế XHCN, Đảng lãnh đạo và nhân dân tham gia quản lý nhà nước."
+  },
+  {
+    "id": "q235",
+    "chapter": 7,
+    "question": "Xét về độ tuổi, cá nhân được tham gia quản lý doanh nghiệp khi:",
+    "options": {
+      "A": "Từ đủ 15 tuổi",
+      "B": "Từ đủ 18 tuổi",
+      "C": "Từ đủ 21 tuổi",
+      "D": "Từ đủ 25 tuổi"
+    },
+    "answer": "B",
+    "explanation": "Theo Luật Doanh nghiệp, người chưa thành niên không có quyền thành lập và quản lý doanh nghiệp; cá nhân phải từ đủ 18 tuổi trở lên và có đầy đủ năng lực hành vi dân sự mới được tham gia quản lý doanh nghiệp."
+  },
+  {
+    "id": "q236",
+    "chapter": 7,
+    "question": "Doanh nghiệp nói chung có thể được kinh doanh:",
+    "options": {
+      "A": "Tất cả những ngành nghề mà pháp luật không cấm.",
+      "B": "Tất cả những ngành nghề pháp luật cho phép trong danh mục ngành, nghề kinh tế quốc dân.",
+      "C": "Tất cả những ngành nghề đã đăng ký kinh doanh với nhà nước.",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "A",
+    "explanation": "Theo Hiến pháp và Luật Doanh nghiệp, về nguyên tắc chung doanh nghiệp được tự do kinh doanh tất cả những ngành, nghề mà pháp luật không cấm."
+  },
+  {
+    "id": "q237",
+    "chapter": 3,
+    "question": "Điều 57 Hiến pháp Việt Nam 1992, quy định: \"Công dân Việt Nam có quyền tự do kinh doanh theo quy định của pháp luật\" được hiểu là:",
+    "options": {
+      "A": "Quy định về NLPL của công dân",
+      "B": "Quy định về NLHV của công dân",
+      "C": "Quy định về NLPL và NLHV của công dân",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Quy định \"Công dân Việt Nam có quyền tự do kinh doanh theo quy định của pháp luật\" tại Điều 57 Hiến pháp 1992 ghi nhận khả năng có quyền của công dân, tức là quy định về năng lực pháp luật (NLPL)."
+  },
+  {
+    "id": "q238",
+    "chapter": 1,
+    "question": "Trong nhà nước pháp quyền, mối quan hệ giữa nhà nước và pháp luật:",
+    "options": {
+      "A": "Nhà nước ban hành pháp luật nên nhà nước đứng trên pháp luật và pháp luật phải phục tùng nhà nước.",
+      "B": "Việc tổ chức và hoạt động của bộ máy nhà nước cũng như các viên chức nhà nước đều phải dựa trên cơ sở và tuân thủ triệt để các quy định của pháp luật.",
+      "C": "Cả A và B đều đúng.",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "B",
+    "explanation": "Trong nhà nước pháp quyền, pháp luật giữ vị trí tối thượng; mọi tổ chức và hoạt động của bộ máy nhà nước cũng như viên chức nhà nước đều phải dựa trên cơ sở và tuân thủ triệt để pháp luật."
+  },
+  {
+    "id": "q239",
+    "chapter": 2,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Tập quán pháp là tập quán được nhà nước thừa nhận",
+      "B": "Tập quán pháp là tập quán có thể được nhà nước thừa nhận hoặc không cần phải được nhà nước thừa nhận",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Tập quán pháp là những tập quán lưu truyền trong xã hội nhưng phải được Nhà nước thừa nhận và nâng lên thành quy tắc xử sự chung có giá trị pháp lý."
+  },
+  {
+    "id": "q240",
+    "chapter": 2,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Tiền lệ pháp là tiền lệ được nhà nước thừa nhận",
+      "B": "Tiền lệ pháp là tiền lệ có thể được nhà nước thừa nhận hoặc không cần phải được nhà nước thừa nhận",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Tiền lệ pháp (án lệ) là các bản án, quyết định giải quyết vụ việc cụ thể của cơ quan nhà nước có thẩm quyền được Nhà nước thừa nhận làm khuôn mẫu cho các vụ việc tương tự về sau."
+  }
+]

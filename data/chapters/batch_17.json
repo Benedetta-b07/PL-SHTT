@@ -1,0 +1,522 @@
+[
+  {
+    "id": "q641",
+    "chapter": 8,
+    "question": "Hình phạt cao nhất đối với người từ đủ 16 tuổi đến dưới 18 tuổi thực hiện hành vi phạm tội:",
+    "options": {
+      "A": "20 năm",
+      "B": "Tù chung thân",
+      "C": "Tử hình",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "D",
+    "explanation": "Theo Bộ luật Hình sự, mức hình phạt cao nhất đối với người từ đủ 16 tuổi đến dưới 18 tuổi phạm tội là 18 năm tù, không áp dụng 20 năm tù, tù chung thân hay tử hình nên cả A, B và C đều sai."
+  },
+  {
+    "id": "q642",
+    "chapter": 8,
+    "question": "Không áp dụng hình phạt tử hình đối với phụ nữ:",
+    "options": {
+      "A": "Có thai hoặc đang nuôi con dưới 12 tháng tuổi khi phạm tội hoặc khi bị xét xử",
+      "B": "Có thai hoặc đang nuôi con dưới 24 tháng tuổi khi phạm tội hoặc khi bị xét xử",
+      "C": "Có thai hoặc đang nuôi con dưới 36 tháng tuổi khi phạm tội hoặc khi bị xét xử",
+      "D": "Có thai hoặc đang nuôi con dưới 48 tháng tuổi khi phạm tội hoặc khi bị xét xử"
+    },
+    "answer": "C",
+    "explanation": "Theo Bộ luật Hình sự (Điều 35 BLHS 1999; Điều 40 BLHS 2015), không áp dụng hình phạt tử hình đối với phụ nữ có thai hoặc phụ nữ đang nuôi con dưới 36 tháng tuổi khi phạm tội hoặc khi bị xét xử."
+  },
+  {
+    "id": "q643",
+    "chapter": 8,
+    "question": "Không thi hành án tử hình đối với phụ nữ:",
+    "options": {
+      "A": "Có thai, phụ nữ đang nuôi con dưới 12 tháng tuổi",
+      "B": "Có thai, phụ nữ đang nuôi con dưới 24 tháng tuổi",
+      "C": "Có thai, phụ nữ đang nuôi con dưới 36 tháng tuổi",
+      "D": "Có thai, phụ nữ đang nuôi con dưới 48 tháng tuổi"
+    },
+    "answer": "C",
+    "explanation": "Theo Bộ luật Hình sự, không thi hành án tử hình đối với phụ nữ có thai hoặc phụ nữ đang nuôi con dưới 36 tháng tuổi (trường hợp này được chuyển thành tù chung thân)."
+  },
+  {
+    "id": "q644",
+    "chapter": 8,
+    "question": "Căn cứ vào nhân thân người phạm tội và các tình tiết giảm nhẹ, án treo có thể được áp dụng đối với người phạm tội bị xử phạt tù:",
+    "options": {
+      "A": "Không quá 1 năm",
+      "B": "Không quá 2 năm",
+      "C": "Không quá 3 năm",
+      "D": "Không quá 4 năm"
+    },
+    "answer": "C",
+    "explanation": "Theo Bộ luật Hình sự (Điều 60 BLHS 1999; Điều 65 BLHS 2015), án treo có thể được áp dụng đối với người bị xử phạt tù không quá 3 năm khi có nhân thân tốt và nhiều tình tiết giảm nhẹ."
+  },
+  {
+    "id": "q645",
+    "chapter": 8,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Trách nhiệm hình sự là dạng trách nhiệm pháp lý nghiêm khắc nhất, bởi phương tiện để thực hiện trách nhiệm hình sự là hình phạt.",
+      "B": "Trách nhiệm hành chính là dạng trách nhiệm pháp lý nghiêm khắc nhất.",
+      "C": "Trách nhiệm dân sự là dạng trách nhiệm pháp lý nghiêm khắc nhất.",
+      "D": "Trách nhiệm kỷ luật và trách nhiệm vật chất là dạng trách nhiệm pháp lý nghiêm khắc nhất."
+    },
+    "answer": "A",
+    "explanation": "Trách nhiệm hình sự là loại trách nhiệm pháp lý nghiêm khắc nhất vì biện pháp cưỡng chế là hình phạt, có thể tước đoạt tự do hoặc thậm chí tính mạng của người phạm tội."
+  },
+  {
+    "id": "q646",
+    "chapter": 8,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Chỉ có tòa án mới có quyền áp dụng hình phạt đối với người phạm tội",
+      "B": "Ngoài tòa án thì Chính phủ cũng có quyền áp dụng hình phạt đối với người phạm tội",
+      "C": "Ngoài tòa án, Chính phủ thì viện kiểm sát cũng có quyền áp dụng hình phạt đối với người phạm tội",
+      "D": "Ngoài tòa án, Chính phủ, viện kiểm sát thì Quốc hội cũng có quyền áp dụng hình phạt đối với người phạm tội"
+    },
+    "answer": "A",
+    "explanation": "Theo Hiến pháp và Bộ luật Hình sự, chỉ có Tòa án mới có quyền nhân danh Nhà nước xét xử và áp dụng hình phạt đối với người phạm tội."
+  },
+  {
+    "id": "q647",
+    "chapter": 8,
+    "question": "Quá trình tố tụng hình sự có thể được chia thành:",
+    "options": {
+      "A": "4 giai đoạn",
+      "B": "5 giai đoạn",
+      "C": "6 giai đoạn",
+      "D": "7 giai đoạn"
+    },
+    "answer": "B",
+    "explanation": "Quá trình tố tụng hình sự cơ bản gồm 5 giai đoạn: khởi tố vụ án, điều tra, truy tố, xét xử và thi hành án hình sự."
+  },
+  {
+    "id": "q648",
+    "chapter": 8,
+    "question": "Đối tượng điều chỉnh của ngành luật tố tụng hình sự:",
+    "options": {
+      "A": "Những QHXH phát sinh trong quá trình giải quyết vụ án hình sự giữa các chủ thể của QHPL tố tụng hình sự.",
+      "B": "Những QHXH phát sinh trong quá trình giải quyết vụ án hình sự giữa các chủ thể của QHPL tố tụng hình sự.",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Đối tượng điều chỉnh của ngành luật tố tụng hình sự là các quan hệ xã hội phát sinh trong quá trình giải quyết vụ án hình sự giữa các chủ thể của quan hệ pháp luật tố tụng hình sự (cả A và B đều nêu đúng định nghĩa này)."
+  },
+  {
+    "id": "q649",
+    "chapter": 8,
+    "question": "Phương pháp điều chỉnh của ngành luật tố tụng hình sự:",
+    "options": {
+      "A": "Phương pháp quyền uy và phối hợp, chế ước lẫn nhau giữa các cơ quan tiến hành tố tụng để điều chỉnh các QHPL tố tụng hình sự.",
+      "B": "Phương pháp bình đẳng thỏa thuận giữa các cơ quan tiến hành tố tụng để điều chỉnh các QHPL tố tụng hình sự",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Phương pháp điều chỉnh của ngành luật tố tụng hình sự là phương pháp quyền uy kết hợp với phương pháp phối hợp, chế ước lẫn nhau giữa các cơ quan tiến hành tố tụng."
+  },
+  {
+    "id": "q650",
+    "chapter": 8,
+    "question": "Nguồn của ngành luật tố tụng hình sự:",
+    "options": {
+      "A": "Bộ luật tố tụng hình sự là nguồn duy nhất của ngành luật tố tụng hình sự",
+      "B": "Ngoài Bộ luật tố tụng hình sự thì các đạo luật khác cũng là nguồn của ngành luật tố tụng hình sự",
+      "C": "Ngoài Bộ luật tố tụng hình sự và các đạo luật thì các văn bản dưới luật cũng là nguồn của ngành luật tố tụng hình sự",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "C",
+    "explanation": "Nguồn của ngành luật tố tụng hình sự gồm Hiến pháp, Bộ luật Tố tụng hình sự, các đạo luật liên quan và các văn bản dưới luật hướng dẫn thi hành (nghị quyết HĐTP TANDTC, thông tư liên tịch...)."
+  },
+  {
+    "id": "q651",
+    "chapter": 8,
+    "question": "Chủ thể của ngành luật tố tụng hình sự:",
+    "options": {
+      "A": "Cơ quan tiến hành tố tụng",
+      "B": "Người tiến hành tố tụng",
+      "C": "Người tham gia tố tụng",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Chủ thể của quan hệ pháp luật tố tụng hình sự bao gồm 3 nhóm: cơ quan tiến hành tố tụng, người tiến hành tố tụng và người tham gia tố tụng."
+  },
+  {
+    "id": "q652",
+    "chapter": 8,
+    "question": "Nguyên tắc của ngành luật tố tụng hình sự:",
+    "options": {
+      "A": "Bảo đảm quyền bất khả xâm phạm về thân thể của công dân",
+      "B": "Cơ quan tiến hành tố tụng có quyền xâm phạm thân thể của công dân",
+      "C": "Cơ quan tiến hành tố tụng có quyền xâm phạm thân thể của công dân trong những trường hợp được pháp luật cho phép",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Bảo đảm quyền bất khả xâm phạm về thân thể của công dân là một trong những nguyên tắc cơ bản của Bộ luật Tố tụng hình sự."
+  },
+  {
+    "id": "q653",
+    "chapter": 8,
+    "question": "Nguyên tắc của ngành luật tố tụng hình sự:",
+    "options": {
+      "A": "Bảo đảm quyền bào chữa của người bị tạm giữ, bị can, bị cáo.",
+      "B": "Cơ quan tiến hành tố tụng không có nghĩa vụ phải bảo đảm quyền bào chữa của người bị tạm giữ, bị can, bị cáo.",
+      "C": "Cơ quan tiến hành tố tụng có nghĩa vụ phải bảo đảm quyền bào chữa của người bị tạm giữ, bị can, bị cáo trong một số trường hợp được pháp luật quy định.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Bảo đảm quyền bào chữa của người bị tạm giữ, bị can, bị cáo là nguyên tắc cơ bản của Bộ luật Tố tụng hình sự."
+  },
+  {
+    "id": "q654",
+    "chapter": 8,
+    "question": "Nguyên tắc của ngành luật tố tụng hình sự:",
+    "options": {
+      "A": "Bảo đảm quyền khiếu nại, tố cáo trong tố tụng hình sự.",
+      "B": "Cơ quan tiến hành tố tụng không có nghĩa vụ phải bảo đảm quyền khiếu nại, tố cáo trong tố tụng hình sự.",
+      "C": "Cơ quan tiến hành tố tụng có nghĩa vụ phải bảo đảm quyền khiếu nại, tố cáo trong tố tụng hình sự chỉ trong một số trường hợp được pháp luật quy định.",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Bảo đảm quyền khiếu nại, tố cáo trong tố tụng hình sự là một trong những nguyên tắc cơ bản được Bộ luật Tố tụng hình sự ghi nhận."
+  },
+  {
+    "id": "q655",
+    "chapter": 8,
+    "question": "Nguyên tắc của ngành luật tố tụng hình sự:",
+    "options": {
+      "A": "Bảo đảm quyền được bồi thường của người bị thiệt hại do cơ quan hoặc người có thẩm quyền tiến hành tố tụng hình sự gây ra.",
+      "B": "Các cơ quan tiến hành tố không có nghĩa vụ phải bồi thường cho người bị thiệt hại do cơ quan hoặc người có thẩm quyền tiến hành tố tụng hình sự gây ra.",
+      "C": "Các cơ quan tiến hành tố có nghĩa vụ phải bồi thường cho người bị thiệt hại do cơ quan hoặc người có thẩm quyền tiến hành tố tụng hình sự gây ra chỉ trong một số trường hợp do pháp luật quy định.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Bảo đảm quyền được bồi thường của người bị thiệt hại do cơ quan hoặc người có thẩm quyền tiến hành tố tụng hình sự gây ra là nguyên tắc cơ bản của tố tụng hình sự."
+  },
+  {
+    "id": "q656",
+    "chapter": 8,
+    "question": "Nguyên tắc của ngành luật tố tụng hình sự:",
+    "options": {
+      "A": "Tòa án xét xử tập thể, có Hội thẩm tham gia",
+      "B": "Tòa án không phải xét xử tập thể và không cần có sự tham gia của Hội thẩm",
+      "C": "Tòa án chỉ xét xử tập thể và có sự tham gia của Hội thẩm trong một số trường hợp được pháp luật quy định.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Theo Hiến pháp và Bộ luật Tố tụng hình sự, Tòa án xét xử tập thể và có sự tham gia của Hội thẩm (trừ trường hợp xét xử theo thủ tục rút gọn)."
+  },
+  {
+    "id": "q657",
+    "chapter": 8,
+    "question": "Các cơ quan tiến hành tố tụng trong tố tụng hình sự:",
+    "options": {
+      "A": "Cơ quan điều tra",
+      "B": "Viện kiểm sát",
+      "C": "Tòa án",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Theo Bộ luật Tố tụng hình sự, các cơ quan tiến hành tố tụng gồm: Cơ quan điều tra, Viện kiểm sát và Tòa án."
+  },
+  {
+    "id": "q658",
+    "chapter": 8,
+    "question": "Người tiến hành tố tụng trong tố tụng hình sự:",
+    "options": {
+      "A": "Thư ký phiên tòa là người tiến hành tố tụng",
+      "B": "Thư ký phiên tòa không phải là người tiến hành tố tụng",
+      "C": "Thư ký phiên tòa có thể là người tiến hành tố tụng, có thể không phải là người tiến hành tố tụng tùy thuộc vào từng trường hợp cụ thể theo quy định của pháp luật",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Theo Bộ luật Tố tụng hình sự (Điều 33 BLTTHS 2003; Điều 34 BLTTHS 2015), Thư ký Tòa án (Thư ký phiên tòa) là người tiến hành tố tụng."
+  },
+  {
+    "id": "q659",
+    "chapter": 8,
+    "question": "Người tiến hành tố tụng trong tố tụng hình sự:",
+    "options": {
+      "A": "Hội thẩm nhân dân là người tiến hành tố tụng",
+      "B": "Hội thẩm nhân dân không phải là người tiến hành tố tụng",
+      "C": "Hội thẩm nhân dân có thể là người tiến hành tố tụng, có thể không phải là người tiến hành tố tụng tùy thuộc vào từng trường hợp cụ thể theo quy định của pháp luật",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Theo Bộ luật Tố tụng hình sự (Điều 33 BLTTHS 2003; Điều 34 BLTTHS 2015), Hội thẩm nhân dân là người tiến hành tố tụng."
+  },
+  {
+    "id": "q660",
+    "chapter": 8,
+    "question": "Bị can:",
+    "options": {
+      "A": "Bị can là người bị bắt trong trường hợp khẩn cấp hoặc phạm tội quả tang và đã có quyết định tạm giữ nhưng chưa bị khởi tố với tư cách bị can.",
+      "B": "Bị can là người đã thực hiện hành vi có dấu hiệu tội phạm và đã có quyết định của người có thẩm quyền khởi tố với tư cách bị can",
+      "C": "Bị can là người đã có quyết định đưa ra xét xử tại tòa án",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "B",
+    "explanation": "Theo Bộ luật Tố tụng hình sự, bị can là người đã bị cơ quan có thẩm quyền ra quyết định khởi tố về hình sự."
+  },
+  {
+    "id": "q661",
+    "chapter": 8,
+    "question": "Bị cáo:",
+    "options": {
+      "A": "Bị cáo là người bị bắt trong trường hợp khẩn cấp hoặc phạm tội quả tang và đã có quyết định tạm giữ nhưng chưa bị khởi tố với tư cách bị can.",
+      "B": "Bị cáo là người đã thực hiện hành vi có dấu hiệu tội phạm và đã có quyết định của người có thẩm quyền khởi tố với tư cách bị can",
+      "C": "Bị cáo là người đã có quyết định đưa ra xét xử tại tòa án",
+      "D": "Cả A , B và C đều đúng"
+    },
+    "answer": "C",
+    "explanation": "Theo Bộ luật Tố tụng hình sự, bị cáo là người đã bị Tòa án ra quyết định đưa ra xét xử."
+  },
+  {
+    "id": "q662",
+    "chapter": 8,
+    "question": "Khi tham gia tố tụng, bị can, bị cáo có quyền:",
+    "options": {
+      "A": "Được biết khởi tố về tội gì",
+      "B": "Nhận bản quyết định khởi tố và được giải thích các quyền và nghĩa vụ",
+      "C": "Nhận bản sao quyết định áp dụng biện pháp ngăn chặn",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Theo Bộ luật Tố tụng hình sự, cả 3 phương án A, B, C đều là quyền của bị can, bị cáo (đề gốc khuyết phương án tổng hợp D nên chọn A)."
+  },
+  {
+    "id": "q663",
+    "chapter": 8,
+    "question": "Khi tham gia tố tụng, bị can, bị cáo có quyền:",
+    "options": {
+      "A": "Đưa ra các chứng cứ và yêu cầu",
+      "B": "Khiếu nại các quyết định của cơ quan điều tra, viện kiểm sát",
+      "C": "Xin thay đổi người tiến hành tố tụng",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Theo Bộ luật Tố tụng hình sự, cả 3 phương án A, B, C đều là quyền của bị can, bị cáo (đề gốc khuyết phương án tổng hợp D nên chọn A)."
+  },
+  {
+    "id": "q664",
+    "chapter": 8,
+    "question": "Khi tham gia tố tụng, bị can, bị cáo có quyền:",
+    "options": {
+      "A": "Tự bào chữa hoặc nhờ người khác bào chữa",
+      "B": "Nhận bản kết luận điều tra, cáo trạng",
+      "C": "Được thông báo về nội dung quyết định giám định",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Theo Bộ luật Tố tụng hình sự, bị can, bị cáo có đầy đủ các quyền tự bào chữa hoặc nhờ bào chữa, nhận kết luận điều tra, cáo trạng và được thông báo nội dung kết luận giám định."
+  },
+  {
+    "id": "q665",
+    "chapter": 8,
+    "question": "Khi tham gia tố tụng, bị can, bị cáo có quyền:",
+    "options": {
+      "A": "Nhận quyết định đưa ra xét xử chậm nhất là mười ngày trước khi xét xử",
+      "B": "Tham gia phiên tòa",
+      "C": "Nói lời sau cùng tại phiên tòa và kháng cáo đối với bản án sơ thẩm của tòa án",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Theo Bộ luật Tố tụng hình sự, cả 3 phương án A, B, C đều là quyền của bị cáo tại giai đoạn xét xử (đề gốc khuyết phương án tổng hợp D nên chọn A)."
+  },
+  {
+    "id": "q666",
+    "chapter": 8,
+    "question": "Khi tham gia tố tụng, bị can, bị cáo có nghĩa vụ:",
+    "options": {
+      "A": "Phải có mặt theo giấy triệu tập của cơ quan tiến hành tố tụng",
+      "B": "Không sử dụng các biện pháp bào chữa trái pháp luật; Tuân thủ kỷ luật tại phiên tòa",
+      "C": "Chấp hành các biện pháp ngăn chặn mà cơ quan tiến hành tố tụng áp dụng",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Theo Bộ luật Tố tụng hình sự, cả 3 phương án A, B, C đều là nghĩa vụ của bị can, bị cáo khi tham gia tố tụng (đề gốc khuyết phương án tổng hợp D nên chọn A)."
+  },
+  {
+    "id": "q667",
+    "chapter": 8,
+    "question": "Người bị tạm giữ:",
+    "options": {
+      "A": "Là người bị bắt trong trường hợp khẩn cấp hoặc phạm tội quả tang và đã có quyết định tạm giữ nhưng chưa bị khởi tố với tư cách bị can.",
+      "B": "Là người đã thực hiện hành vi có dấu hiệu tội phạm và đã có quyết định của người có thẩm quyền khởi tố với tư cách bị can",
+      "C": "Là người đã có quyết định đưa ra xét xử tại tòa án",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Theo Bộ luật Tố tụng hình sự 2003, người bị tạm giữ là người bị bắt trong trường hợp khẩn cấp hoặc phạm tội quả tang (hoặc bị bắt theo quyết định truy nã, người phạm tội tự thú, đầu thú) và đã có quyết định tạm giữ nhưng chưa bị khởi tố bị can."
+  },
+  {
+    "id": "q668",
+    "chapter": 8,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Tất cả các vụ án hình sự đều phải trải qua hai phiên tòa là sơ thẩm và phúc thẩm",
+      "B": "Tất cả các vụ án hình sự chỉ phải trải qua phiên tòa sơ thẩm",
+      "C": "Vụ án hình sự có thể chỉ trải qua phiên tòa sơ thẩm, tùy từng trường hợp mà phải trải qua phiên tòa phúc thẩm",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "C",
+    "explanation": "Không phải mọi vụ án hình sự đều phải qua xét xử phúc thẩm; phiên tòa phúc thẩm chỉ diễn ra khi bản án, quyết định sơ thẩm chưa có hiệu lực pháp luật bị kháng cáo hoặc kháng nghị hợp lệ."
+  },
+  {
+    "id": "q669",
+    "chapter": 8,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Tất cả các vụ án hình sự đều phải trải qua thủ tục giám đốc thẩm",
+      "B": "Tất cả các vụ án hình sự không phải trải qua thủ tục giám đốc thẩm",
+      "C": "Tất cả các vụ án hình sự có thể phải trải qua thủ tục giám đốc thẩm hoặc có thể không phải trải qua thủ tục giám đốc thẩm tùy theo từng trường hợp do pháp luật quy định",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "C",
+    "explanation": "Giám đốc thẩm là thủ tục đặc biệt chỉ áp dụng khi có kháng nghị của người có thẩm quyền đối với bản án, quyết định đã có hiệu lực pháp luật nhưng phát hiện có vi phạm pháp luật nghiêm trọng."
+  },
+  {
+    "id": "q670",
+    "chapter": 8,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Tất cả các vụ án hình sự đều phải trải qua thủ tục tái thẩm",
+      "B": "Tất cả các vụ án hình sự không phải trải qua thủ tục tái thẩm",
+      "C": "Tất cả các vụ án hình sự có thể phải trải qua thủ tục tái thẩm hoặc có thể không phải trải qua thủ tục tái thẩm tùy theo từng trường hợp do pháp luật quy định",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "C",
+    "explanation": "Tái thẩm là thủ tục đặc biệt chỉ áp dụng khi phát hiện tình tiết mới làm thay đổi cơ bản nội dung bản án, quyết định đã có hiệu lực pháp luật mà Tòa án không biết được khi xét xử."
+  },
+  {
+    "id": "q671",
+    "chapter": 8,
+    "question": "Thẩm quyền xét xử sơ thẩm vụ án hình sự thuộc về:",
+    "options": {
+      "A": "Tòa án nhân dân huyện, tòa án quân sự khu vực đối với những vụ án mà Bộ luật hình sự quy định từ 7 năm tù trở xuống trừ các tội phạm thuộc thẩm quyền của tòa án cấp trên.",
+      "B": "Tòa án nhân dân huyện, tòa án quân sự khu vực đối với những vụ án mà Bộ luật hình sự quy định từ 15 năm tù trở xuống trừ các tội phạm thuộc thẩm quyền của tòa án cấp trên.",
+      "C": "Tòa án nhân dân huyện, tòa án quân sự khu vực đối với những vụ án mà Bộ luật hình sự quy định từ 20 năm tù trở xuống trừ các tội phạm thuộc thẩm quyền của tòa án cấp trên.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "B",
+    "explanation": "Theo Bộ luật Tố tụng hình sự (Điều 170 BLTTHS 2003; Điều 268 BLTTHS 2015), TAND cấp huyện và TAQS khu vực xét xử sơ thẩm các tội phạm có mức cao nhất của khung hình phạt đến 15 năm tù, trừ các tội thuộc thẩm quyền Tòa án cấp trên."
+  },
+  {
+    "id": "q672",
+    "chapter": 8,
+    "question": "Thẩm quyền xét xử phúc thẩm vụ án hình sự thuộc về:",
+    "options": {
+      "A": "Tòa án nhân dân cấp huyện",
+      "B": "Tòa án nhân dân cấp tỉnh",
+      "C": "Tòa án nhân dân tối cao",
+      "D": "Cả B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Theo Luật Tổ chức TAND 2002 và BLTTHS 2003 (ngữ cảnh bộ đề), thẩm quyền xét xử phúc thẩm thuộc TAND cấp tỉnh và Tòa phúc thẩm TAND tối cao (hiện nay theo BLTTHS 2015 thuộc TAND cấp tỉnh và TAND cấp cao)."
+  },
+  {
+    "id": "q673",
+    "chapter": 8,
+    "question": "Quyền kháng cáo yêu cầu xét xử phúc thẩm vụ án hình sự thuộc về:",
+    "options": {
+      "A": "Bị cáo, người bào chữa, người bị hại, nguyên đơn dân sự, bị đơn dân sự và người đại diện hợp pháp của họ, người có quyền lợi và nghĩa vụ liên quan đến vụ án.",
+      "B": "Người làm chứng; Người phiên dịch; Người giám định",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Theo Bộ luật Tố tụng hình sự, bị cáo, người bào chữa, người bị hại, nguyên đơn dân sự, bị đơn dân sự, người đại diện hợp pháp và người có quyền lợi, nghĩa vụ liên quan có quyền kháng cáo; người làm chứng, phiên dịch, giám định không có quyền này."
+  },
+  {
+    "id": "q674",
+    "chapter": 8,
+    "question": "Quyền kháng cáo yêu cầu xét xử phúc thẩm vụ án hình sự thuộc về:",
+    "options": {
+      "A": "Bị cáo, người bào chữa, người bị hại, nguyên đơn dân sự, bị đơn dân sự và người đại diện hợp pháp của họ, người có quyền lợi và nghĩa vụ liên quan đến vụ án.",
+      "B": "Người làm chứng;",
+      "C": "Người phiên dịch; Người giám định",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "A",
+    "explanation": "Theo Bộ luật Tố tụng hình sự, quyền kháng cáo thuộc về bị cáo, người bào chữa, bị hại, nguyên đơn dân sự, bị đơn dân sự, người đại diện hợp pháp và người có quyền lợi, nghĩa vụ liên quan."
+  },
+  {
+    "id": "q675",
+    "chapter": 8,
+    "question": "Thời hạn kháng cáo yêu cầu xét xử phúc thẩm vụ án hình sự:",
+    "options": {
+      "A": "15 ngày kể từ ngày tuyên án",
+      "B": "20 ngày kể từ ngày tuyên án",
+      "C": "30 ngày kể từ ngày tuyên án",
+      "D": "45 ngày kể từ ngày tuyên án"
+    },
+    "answer": "A",
+    "explanation": "Theo Bộ luật Tố tụng hình sự, thời hạn kháng cáo đối với bản án sơ thẩm là 15 ngày kể từ ngày tuyên án (đối với bị cáo, đương sự vắng mặt thì tính từ ngày nhận được bản án hoặc niêm yết)."
+  },
+  {
+    "id": "q676",
+    "chapter": 8,
+    "question": "Quyền kháng nghị yêu cầu xét xử phúc thẩm vụ án hình sự thuộc về:",
+    "options": {
+      "A": "Viện kiểm sát cùng cấp với tòa sơ thẩm",
+      "B": "Viện kiểm sát cấp trên",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Theo Bộ luật Tố tụng hình sự, cả Viện kiểm sát cùng cấp với Tòa án sơ thẩm và Viện kiểm sát cấp trên trực tiếp đều có quyền kháng nghị phúc thẩm."
+  },
+  {
+    "id": "q677",
+    "chapter": 8,
+    "question": "Thời hạn kháng nghị yêu cầu xét xử phúc thẩm vụ án hình sự:",
+    "options": {
+      "A": "Của viện kiểm sát cùng cấp là 15 ngày, của viện kiểm sát cấp trên là 30 ngày kể từ ngày tuyên án.",
+      "B": "Của viện kiểm sát cùng cấp là 30 ngày, của viện kiểm sát cấp trên là 45 ngày kể từ ngày tuyên án.",
+      "C": "Của viện kiểm sát cùng cấp là 45 ngày, của viện kiểm sát cấp trên là 60 ngày kể từ ngày tuyên án.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Theo Bộ luật Tố tụng hình sự, thời hạn kháng nghị phúc thẩm đối với bản án sơ thẩm của Viện kiểm sát cùng cấp là 15 ngày, của Viện kiểm sát cấp trên trực tiếp là 30 ngày kể từ ngày tuyên án."
+  },
+  {
+    "id": "q678",
+    "chapter": 8,
+    "question": "Thẩm quyền của tòa án phúc thẩm:",
+    "options": {
+      "A": "Bác kháng cáo, kháng nghị và giữ nguyên bản án, quyết định sơ thẩm; Sửa bản án, quyết định sơ thẩm",
+      "B": "Hủy bản án, quyết định sơ thẩm để điều tra hoặc xét xử lại; Hủy án sơ thẩm và đình chỉ vụ án",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Theo Bộ luật Tố tụng hình sự, Hội đồng xét xử phúc thẩm có quyền giữ nguyên, sửa bản án sơ thẩm, hủy bản án sơ thẩm để điều tra hoặc xét xử lại, hoặc hủy án sơ thẩm và đình chỉ vụ án."
+  },
+  {
+    "id": "q679",
+    "chapter": 5,
+    "question": "Trên một tờ báo có đưa tin: \"Sáng ngày 20 tháng 6 năm 2008, Chủ tịch nước CHXHCN Việt Nam đã tổ chức cuộc họp báo về việc ban hành …………… công bố các luật đã được thông qua tại kỳ họp thứ 3 Quốc hội khóa XII.",
+    "options": {
+      "A": "Lệnh",
+      "B": "Quyết định",
+      "C": "Luật",
+      "D": "Nghị quyết"
+    },
+    "answer": "A",
+    "explanation": "Theo Hiến pháp và Luật Ban hành văn bản quy phạm pháp luật, Chủ tịch nước ban hành Lệnh để công bố Hiến pháp, luật, pháp lệnh."
+  },
+  {
+    "id": "q680",
+    "chapter": 5,
+    "question": "Trên một tờ báo có đưa tin: \"Sáng ngày 20 tháng 6 năm 2008, Chủ tịch nước CHXHCN Việt Nam đã tổ chức cuộc họp báo về việc ban hành …………… công bố các luật đã được thông qua tại kỳ họp thứ 3 Quốc hội khóa XII.",
+    "options": {
+      "A": "",
+      "B": "Quyết định",
+      "C": "",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "D",
+    "explanation": "Chủ tịch nước ban hành Lệnh để công bố luật (không phải Quyết định), nên phương án D (Cả A và B đều sai) là đáp án đúng."
+  }
+]

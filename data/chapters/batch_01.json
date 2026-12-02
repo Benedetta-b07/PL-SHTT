@@ -1,0 +1,522 @@
+[
+  {
+    "id": "q001",
+    "chapter": 1,
+    "question": "Sự xuất hiện của nhà nước cổ đại nào sau đây có nguyên nhân là do mâu thuẫn giai cấp gay gắt đến mức không thể điều hòa được:",
+    "options": {
+      "A": "Nhà nước Giéc - manh.",
+      "B": "Nhà nước Rôma.",
+      "C": "Nhà nước Aten.",
+      "D": "Các Nhà nước phương Đông."
+    },
+    "answer": "C",
+    "explanation": "Theo học thuyết Mác - Lênin (Ph.Ăngghen), Nhà nước Aten là hình thức ra đời thuần túy và cổ điển nhất, xuất hiện trực tiếp từ mâu thuẫn giai cấp gay gắt không thể điều hòa ngay trong lòng xã hội thị tộc."
+  },
+  {
+    "id": "q002",
+    "chapter": 1,
+    "question": "Theo học thuyết Mác - Lênin, nhận định nào sau đây là đúng:",
+    "options": {
+      "A": "Tính chất giai cấp của nhà nước không đổi nhưng bản chất của nhà nước thì thay đổi qua các kiểu nhà nước khác nhau.",
+      "B": "Tính chất giai cấp và bản chất của nhà nước không thay đổi qua các kiểu nhà nước khác nhau.",
+      "C": "Tính chất giai cấp và bản chất của nhà nước luôn luôn thay đổi qua các kiểu nhà nước khác nhau.",
+      "D": "Tính chất giai cấp của nhà nước luôn luôn thay đổi, còn bản chất của nhà nước là không đổi qua các kiểu nhà nước khác nhau."
+    },
+    "answer": "C",
+    "explanation": "Mỗi kiểu nhà nước tương ứng với một hình thái kinh tế - xã hội nhất định; khi chuyển từ kiểu nhà nước này sang kiểu nhà nước khác thì giai cấp thống trị (tính chất giai cấp) và bản chất của nhà nước đều thay đổi tương ứng."
+  },
+  {
+    "id": "q003",
+    "chapter": 5,
+    "question": "Thành phố nào sau đây không phải là thành phố trực thuộc trung ương:",
+    "options": {
+      "A": "Thành phố Huế",
+      "B": "Thành phố Cần Thơ",
+      "C": "Thành phố Đà Nẵng",
+      "D": "Thành phố Hải Phòng"
+    },
+    "answer": "A",
+    "explanation": "Theo ngữ cảnh bộ đề (trước năm 2025, khi cả nước có 63 tỉnh, thành phố gồm 58 tỉnh và 5 thành phố trực thuộc trung ương là Hà Nội, TP.HCM, Hải Phòng, Đà Nẵng, Cần Thơ), Thành phố Huế chưa phải là thành phố trực thuộc trung ương."
+  },
+  {
+    "id": "q004",
+    "chapter": 5,
+    "question": "Câu nào sau đây đúng với quy định được ghi trong Điều 15 Hiến pháp Việt Nam 1992, đã được sửa đổi, bổ sung:",
+    "options": {
+      "A": "\"…Nhà nước thực hiện nhất quán chính sách phát triển nền kinh tế thị trường có sự quản lý của nhà nước theo định hướng XHCN…\".",
+      "B": "\"…Nhà nước thực hiện nhất quán chính sách phát triển nền kinh tế thị trường định hướng XHCN…\".",
+      "C": "\"…Nhà nước thực hiện nhất quán chính sách phát triển nền kinh tế thị trường tự do cạnh tranh theo định hướng XHCN…\".",
+      "D": "\"…Nhà nước thực hiện nhất quán chính sách phát triển nền kinh tế thị trường kết hợp với kế hoạch phát triển kinh tế của nhà nước theo định hướng XHCN…\"."
+    },
+    "answer": "B",
+    "explanation": "Điều 15 Hiến pháp năm 1992 (sửa đổi, bổ sung năm 2001) quy định nguyên văn: \"Nhà nước thực hiện nhất quán chính sách phát triển nền kinh tế thị trường định hướng xã hội chủ nghĩa...\"."
+  },
+  {
+    "id": "q005",
+    "chapter": 1,
+    "question": "Sự tồn tại của nhà nước:",
+    "options": {
+      "A": "Là kết quả tất yếu của xã hội loài người, ở đâu có xã hội ở đó tồn tại nhà nước",
+      "B": "Là kết quả tất yếu của xã hội có giai cấp",
+      "C": "Là do ý chí của các thành viên trong xã hội với mong muốn thành lập nên nhà nước để bảo vệ lợi ích chung.",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "B",
+    "explanation": "Theo chủ nghĩa Mác - Lênin, nhà nước không tồn tại vĩnh viễn cùng xã hội loài người (xã hội cộng sản nguyên thủy chưa có nhà nước) mà chỉ xuất hiện và tồn tại tất yếu trong xã hội có giai cấp."
+  },
+  {
+    "id": "q006",
+    "chapter": 5,
+    "question": "Số lượng tỉnh, thành phố trực thuộc trung ương hiện nay của nước CHXHCN Việt Nam là:",
+    "options": {
+      "A": "62",
+      "B": "63",
+      "C": "64",
+      "D": "65"
+    },
+    "answer": "B",
+    "explanation": "Theo ngữ cảnh bộ đề (giai đoạn từ năm 2008 đến trước khi sắp xếp đơn vị hành chính năm 2025), nước CHXHCN Việt Nam có 63 tỉnh, thành phố trực thuộc trung ương (58 tỉnh và 5 thành phố trực thuộc trung ương)."
+  },
+  {
+    "id": "q007",
+    "chapter": 1,
+    "question": "Quyền lực và hệ thống tổ chức quyền lực trong xã hội CXNT:",
+    "options": {
+      "A": "Hòa nhập vào xã hội và phục vụ lợi ích cho các thành viên trong xã hội.",
+      "B": "Đứng trên xã hội, tách khỏi xã hội và phục vụ lợi ích cho Hội đồng thị tộc, tù trưởng, các thủ lĩnh tôn giáo.",
+      "C": "Đứng trên xã hội, tách khỏi xã hội và phục vụ lợi ích cho các thành viên trong xã hội.",
+      "D": "Hòa nhập vào xã hội và phục vụ cho lợi ích của Hội đồng thị tộc, tù trưởng, các thủ lĩnh tôn giáo."
+    },
+    "answer": "A",
+    "explanation": "Trong xã hội cộng sản nguyên thủy, chưa có giai cấp và nhà nước; quyền lực mang tính xã hội thuần túy, hòa nhập vào xã hội và phục vụ lợi ích chung của các thành viên trong thị tộc, bộ lạc."
+  },
+  {
+    "id": "q008",
+    "chapter": 1,
+    "question": "Ngoài tính chất giai cấp, kiểu nhà nước nào sau đây còn có vai trò xã hội:",
+    "options": {
+      "A": "Nhà nước XHCN",
+      "B": "Nhà nước XHCN; Nhà nước tư sản",
+      "C": "Nhà nước XHCN; Nhà nước tư sản; Nhà nước phong kiến",
+      "D": "Nhà nước XHCN; Nhà nước tư sản; Nhà nước phong kiến; Nhà nước chủ nô"
+    },
+    "answer": "D",
+    "explanation": "Mọi kiểu nhà nước trong lịch sử (chủ nô, phong kiến, tư sản, xã hội chủ nghĩa) ngoài tính giai cấp đều có vai trò xã hội nhất định nhằm duy trì trật tự và quản lý các công việc chung của xã hội."
+  },
+  {
+    "id": "q009",
+    "chapter": 5,
+    "question": "Theo Hiến pháp Việt Nam 1992, Thủ tướng Chính phủ Nước CHXHCN Việt Nam:",
+    "options": {
+      "A": "Do nhân dân bầu",
+      "B": "Do Quốc hội bầu theo sự giới thiệu của Chủ tịch nước",
+      "C": "Do Chủ tịch nước giới thiệu",
+      "D": "Do Chính phủ bầu"
+    },
+    "answer": "B",
+    "explanation": "Theo Điều 84 và Điều 103 Hiến pháp năm 1992, Thủ tướng Chính phủ do Quốc hội bầu, miễn nhiệm, bãi nhiệm theo đề nghị (giới thiệu) của Chủ tịch nước."
+  },
+  {
+    "id": "q010",
+    "chapter": 5,
+    "question": "Theo Điều lệ ĐCS Việt Nam, nếu không có đại hội bất thường, thì mấy năm ĐCS Việt Nam tổ chức Đại hội đại biểu toàn quốc một lần:",
+    "options": {
+      "A": "3 năm",
+      "B": "4 năm",
+      "C": "5 năm",
+      "D": "6 năm"
+    },
+    "answer": "C",
+    "explanation": "Theo Điều lệ Đảng Cộng sản Việt Nam, Đại hội đại biểu toàn quốc của Đảng do Ban Chấp hành Trung ương triệu tập thường lệ 5 năm một lần."
+  },
+  {
+    "id": "q011",
+    "chapter": 1,
+    "question": "Nước nào sau đây có hình thức cấu trúc nhà nước liên bang:",
+    "options": {
+      "A": "Việt Nam",
+      "B": "Pháp",
+      "C": "Ấn Độ",
+      "D": "Cả B và C"
+    },
+    "answer": "C",
+    "explanation": "Ấn Độ có hình thức cấu trúc nhà nước liên bang (gồm nhiều bang và vùng lãnh thổ liên bang), trong khi Việt Nam và Pháp là các nhà nước đơn nhất."
+  },
+  {
+    "id": "q012",
+    "chapter": 1,
+    "question": "Nhà nước nào sau đây có hình thức cấu trúc là nhà nước đơn nhất:",
+    "options": {
+      "A": "Mêxicô",
+      "B": "Thụy Sĩ",
+      "C": "Séc",
+      "D": "Cả A, B và C"
+    },
+    "answer": "C",
+    "explanation": "Cộng hòa Séc là nhà nước đơn nhất; còn Mêxicô và Thụy Sĩ đều có hình thức cấu trúc là nhà nước liên bang."
+  },
+  {
+    "id": "q013",
+    "chapter": 1,
+    "question": "Nhà nước CHXHCN Việt Nam có hình thức cấu trúc là:",
+    "options": {
+      "A": "Nhà nước đơn nhất",
+      "B": "Nhà nước liên bang",
+      "C": "Nhà nước liên minh",
+      "D": "Cả A và C đều đúng"
+    },
+    "answer": "A",
+    "explanation": "Nhà nước CHXHCN Việt Nam có hình thức cấu trúc là nhà nước đơn nhất, thống nhất một hệ thống cơ quan quyền lực, một Hiến pháp và một hệ thống pháp luật trên toàn lãnh thổ."
+  },
+  {
+    "id": "q014",
+    "chapter": 1,
+    "question": "Nhà nước nào sau đây có hình thức chính thể cộng hòa tổng thống:",
+    "options": {
+      "A": "Đức",
+      "B": "Ấn Độ",
+      "C": "Nga",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "D",
+    "explanation": "Đức và Ấn Độ theo chính thể cộng hòa đại nghị, còn Nga theo chính thể cộng hòa hỗn hợp (lưỡng tính); không nước nào trong A, B, C theo cộng hòa tổng thống thuần túy."
+  },
+  {
+    "id": "q015",
+    "chapter": 1,
+    "question": "Nhà nước nào sau đây có chính thể cộng hòa:",
+    "options": {
+      "A": "Ucraina",
+      "B": "Marốc",
+      "C": "Nam Phi",
+      "D": "Cả A và C"
+    },
+    "answer": "D",
+    "explanation": "Ucraina và Nam Phi đều có hình thức chính thể cộng hòa, còn Marốc là nhà nước theo chính thể quân chủ lập hiến."
+  },
+  {
+    "id": "q016",
+    "chapter": 1,
+    "question": "Nhà nước nào sau đây có chính thể cộng hòa đại nghị:",
+    "options": {
+      "A": "Đức",
+      "B": "Bồ Đào Nha( Dan chu nghi vien)",
+      "C": "Hoa Kỳ (CH Tong thong)",
+      "D": "Cả A và B"
+    },
+    "answer": "D",
+    "explanation": "Đức là nước theo chính thể cộng hòa đại nghị và Bồ Đào Nha (theo phân loại ghi chú dân chủ nghị viện trong đề) cũng thuộc nhóm này, còn Hoa Kỳ là cộng hòa tổng thống."
+  },
+  {
+    "id": "q017",
+    "chapter": 1,
+    "question": "Nhà nước quân chủ hạn chế (quân chủ lập hiến) là nhà nước:",
+    "options": {
+      "A": "Quyền lực nhà nước tối cao thuộc về một cơ quan tập thể và được hình thành theo phương thức thừa kế.",
+      "B": "Quyền lực nhà nước tối cao thuộc về một cơ quan tập thể do bầu cử mà ra.",
+      "C": "Quyền lực nhà nước được phân chia cho người đứng đầu nhà nước theo phương thức thừa kế và một CQNN khác.",
+      "D": "Quyền lực nhà nước thuộc về một tập thể gồm những người quý tộc và được hình thành do thừa kế."
+    },
+    "answer": "C",
+    "explanation": "Trong nhà nước quân chủ hạn chế (quân chủ lập hiến), quyền lực nhà nước không tập trung tuyệt đối vào tay vua mà được phân chia giữa người đứng đầu theo nguyên tắc thừa kế với cơ quan đại diện (như Nghị viện/Chính phủ)."
+  },
+  {
+    "id": "q018",
+    "chapter": 1,
+    "question": "Trong nhà nước quân chủ chuyên chế:",
+    "options": {
+      "A": "Quyền lực nhà nước tối cao thuộc về một một cơ quan tập thể và do bầu cử mà ra.",
+      "B": "Quyền lực nhà nước tối cao thuộc về một người và được hình thành do bầu cử.",
+      "C": "Quyền lực nhà nước thuộc về một người và được hình thành theo phương thức thừa kế.",
+      "D": "Quyền lực nhà nước thuộc về một tập thể, được hình thành theo phương thức thừa kế."
+    },
+    "answer": "C",
+    "explanation": "Trong nhà nước quân chủ chuyên chế (quân chủ tuyệt đối), quyền lực nhà nước tối cao tập trung toàn bộ trong tay một người đứng đầu (vua) và được chuyển giao theo phương thức thừa kế."
+  },
+  {
+    "id": "q019",
+    "chapter": 1,
+    "question": "Nhà nước quân chủ là nhà nước:",
+    "options": {
+      "A": "Quyền lực nhà nước tối cao tập trung vào người đứng đầu nhà nước và được hình thành do bầu cử.",
+      "B": "Quyền lực nhà nước tối cao thuộc về người đứng đầu nhà nước hay thuộc về một tập thể, và được hình thành do bầu cử.",
+      "C": "Quyền lực nhà nước tối cao tập trung toàn bộ hay một phần chủ yếu vào tay người đứng đầu nhà nước theo nguyên tắc thừa kế.",
+      "D": ""
+    },
+    "answer": "C",
+    "explanation": "Đặc trưng cơ bản của chính thể quân chủ là quyền lực nhà nước tối cao tập trung toàn bộ hay một phần chủ yếu vào tay người đứng đầu nhà nước (vua, quốc vương) theo nguyên tắc thừa kế."
+  },
+  {
+    "id": "q020",
+    "chapter": 5,
+    "question": "Tên gọi nào không phải là tên gọi bộ của bộ máy quản lý hành chính của Nhà nước CHXHCN Việt Nam hiện nay:",
+    "options": {
+      "A": "Bộ thủy lợi",
+      "B": "Bộ viễn thông",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Cơ cấu Chính phủ Việt Nam hiện nay không có Bộ Thủy lợi (đã sáp nhập vào Bộ NN&PTNT) và cũng không có Bộ Viễn thông."
+  },
+  {
+    "id": "q021",
+    "chapter": 5,
+    "question": "Tên gọi nào không phải là tên gọi bộ của bộ máy quản lý hành chính của Nhà nước CHXHCN Việt Nam hiện nay:",
+    "options": {
+      "A": "Bộ ngoại giao",
+      "B": "Tài nguyên khoáng sản",
+      "C": "Bộ y tế và sức khỏe cộng đồng",
+      "D": "Cả B và C"
+    },
+    "answer": "D",
+    "explanation": "Cơ cấu Chính phủ Việt Nam có Bộ Ngoại giao, nhưng không có tên gọi \"Bộ Tài nguyên khoáng sản\" (mà là Bộ Tài nguyên và Môi trường) hay \"Bộ Y tế và sức khỏe cộng đồng\" (mà là Bộ Y tế)."
+  },
+  {
+    "id": "q022",
+    "chapter": 5,
+    "question": "Quy định pháp luật về bầu cử của Việt Nam, ngoài các điều kiện khác, muốn tham gia ứng cử, phải:",
+    "options": {
+      "A": "Từ đủ 15 tuổi",
+      "B": "Từ đủ 18 tuổi ( tgia bau cu)",
+      "C": "Từ đủ 21 Tuổi",
+      "D": "Từ đủ 25 tuổi"
+    },
+    "answer": "C",
+    "explanation": "Theo Điều 54 Hiến pháp năm 1992 (và Điều 27 Hiến pháp năm 2013), công dân đủ 18 tuổi trở lên có quyền bầu cử và đủ 21 tuổi trở lên có quyền ứng cử vào Quốc hội, Hội đồng nhân dân."
+  },
+  {
+    "id": "q023",
+    "chapter": 1,
+    "question": "Kiểu nhà nước nào có sử dụng phương pháp thuyết phục để cai trị và quản lý xã hội:",
+    "options": {
+      "A": "Nhà nước XHCN",
+      "B": "Nhà nước XHCN và nhà nước tư sản",
+      "C": "Nhà nước XHCN, nhà nước tư sản và nhà nước phong kiến",
+      "D": "Nhà nước XHCN, nhà nước tư sản, nhà nước phong kiến và nhà nước chủ nô"
+    },
+    "answer": "D",
+    "explanation": "Để cai trị và quản lý xã hội, mọi kiểu nhà nước (chủ nô, phong kiến, tư sản, XHCN) đều sử dụng kết hợp hai phương pháp cơ bản là thuyết phục và cưỡng chế, chỉ khác nhau về mức độ và bản chất."
+  },
+  {
+    "id": "q024",
+    "chapter": 2,
+    "question": "Văn bản nào có hiệu lực cao nhất trong HTPL Việt Nam:",
+    "options": {
+      "A": "Pháp lệnh",
+      "B": "Luật",
+      "C": "Hiến pháp",
+      "D": "Nghị quyết"
+    },
+    "answer": "C",
+    "explanation": "Hiến pháp là đạo luật cơ bản của Nhà nước, có hiệu lực pháp lý cao nhất trong hệ thống pháp luật Việt Nam; mọi văn bản pháp luật khác phải phù hợp với Hiến pháp."
+  },
+  {
+    "id": "q025",
+    "chapter": 2,
+    "question": "Trong Tuyên ngôn ĐCS của C.Mác và Ph.Ăngghen viết: \"Pháp luật của các ông chỉ là ý chí của giai cấp các ông được đề lên thành luật, cái ý chí mà nội dung là do các điều kiện sinh hoạt vật chất của giai cấp các ông quyết định\". Đại từ nhân xưng \"các ông\" trong câu nói trên muốn chỉ ai?:",
+    "options": {
+      "A": "Các nhà làm luật",
+      "B": "Quốc hội, nghị viện",
+      "C": "Nhà nước, giai cấp thống trị",
+      "D": "Chính phủ"
+    },
+    "answer": "C",
+    "explanation": "Câu nói của C.Mác và Ph.Ăngghen trong Tuyên ngôn của Đảng Cộng sản khẳng định bản chất giai cấp của pháp luật: đại từ \"các ông\" chỉ giai cấp thống trị (nhà nước của giai cấp thống trị)."
+  },
+  {
+    "id": "q026",
+    "chapter": 5,
+    "question": "Theo Hiến pháp Việt Nam 1992, thì:",
+    "options": {
+      "A": "Cá nhân, tổ chức, hộ gia đình, tổ hợp tác chỉ có quyền sử dụng đối với đất đai; Đất đai thuộc sở hữu toàn dân",
+      "B": "Cá nhân, tổ chức, hộ gia đình, tổ hợp tác chỉ có quyền sử dụng đối với đất đai; Đất đai thuộc sở hữu tư nhân",
+      "C": "Cá nhân, tổ chức, hộ gia đình, tổ hợp tác vừa có quyền sử dụng, vừa có quyền sở hữu đối với đất đai; Đất đai thuộc sở hữu tư nhân",
+      "D": "Cá nhân, tổ chức, hộ gia đình, tổ hợp tác vừa có quyền sử dụng, vừa có quyền sở hữu đối với đất đai; Đất đai thuộc sở hữu toàn dân"
+    },
+    "answer": "A",
+    "explanation": "Theo Điều 17 và Điều 18 Hiến pháp năm 1992, đất đai thuộc sở hữu toàn dân; cá nhân, tổ chức, hộ gia đình được Nhà nước giao đất và chỉ có quyền sử dụng đất."
+  },
+  {
+    "id": "q027",
+    "chapter": 5,
+    "question": "Theo quy định của Luật quốc tịch Việt Nam 1998, công dân Việt Nam có:",
+    "options": {
+      "A": "1 quốc tịch",
+      "B": "2 quốc tịch",
+      "C": "3 quốc tịch",
+      "D": "Nhiều quốc tịch"
+    },
+    "answer": "A",
+    "explanation": "Theo Điều 3 Luật Quốc tịch Việt Nam năm 1998, Nhà nước CHXHCN Việt Nam công nhận công dân Việt Nam có một quốc tịch là quốc tịch Việt Nam."
+  },
+  {
+    "id": "q028",
+    "chapter": 5,
+    "question": "Theo quy định của Hiến pháp Việt Nam 1992, cơ quan duy nhất có quyền lập hiến và lập pháp:",
+    "options": {
+      "A": "Chủ tịch nước",
+      "B": "Quốc hội",
+      "C": "Chính phủ",
+      "D": "Tòa án nhân dân và viện kiểm sát nhân dân"
+    },
+    "answer": "B",
+    "explanation": "Theo Điều 83 Hiến pháp năm 1992, Quốc hội là cơ quan duy nhất có quyền lập hiến và lập pháp."
+  },
+  {
+    "id": "q029",
+    "chapter": 2,
+    "question": "Lịch sử xã hội loài người đã và đang trải qua mấy kiểu pháp luật:",
+    "options": {
+      "A": "2 kiểu pháp luật",
+      "B": "3 kiểu pháp luật",
+      "C": "4 kiểu pháp luật",
+      "D": "5 kiểu pháp luật"
+    },
+    "answer": "C",
+    "explanation": "Tương ứng với 4 kiểu nhà nước, lịch sử xã hội loài người đã và đang trải qua 4 kiểu pháp luật: pháp luật chủ nô, pháp luật phong kiến, pháp luật tư sản và pháp luật xã hội chủ nghĩa."
+  },
+  {
+    "id": "q030",
+    "chapter": 5,
+    "question": "Nếu không có kỳ họp bất thường, theo quy định của Hiến pháp Việt Nam 1992, mỗi năm Quốc hội Việt Nam triệu tập mấy kỳ họp:",
+    "options": {
+      "A": "1 kỳ",
+      "B": "2 kỳ",
+      "C": "3 kỳ",
+      "D": "Không có quy định phải triệu tập mấy kỳ họp"
+    },
+    "answer": "B",
+    "explanation": "Theo Điều 86 Hiến pháp năm 1992, Quốc hội họp mỗi năm 2 kỳ do Ủy ban Thường vụ Quốc hội triệu tập (trừ trường hợp họp bất thường)."
+  },
+  {
+    "id": "q031",
+    "chapter": 5,
+    "question": "Số cơ quan trực thuộc chính phủ của bộ máy Nhà nước CHXHCN Việt Nam hiện nay:",
+    "options": {
+      "A": "8 cơ quan trực thuộc chính phủ",
+      "B": "9 cơ quan trực thuộc chính phủ",
+      "C": "10 cơ quan trực thuộc chính phủ",
+      "D": "11 cơ quan trực thuộc chính phủ"
+    },
+    "answer": "A",
+    "explanation": "Theo cơ cấu tổ chức Chính phủ Việt Nam (giai đoạn ngữ cảnh bộ đề trước năm 2025), có 8 cơ quan trực thuộc Chính phủ."
+  },
+  {
+    "id": "q032",
+    "chapter": 5,
+    "question": "Theo quy định của Hiến pháp Việt Nam 1992, có mấy cấp xét xử:",
+    "options": {
+      "A": "2 cấp",
+      "B": "3 cấp",
+      "C": "4 cấp",
+      "D": "5 cấp"
+    },
+    "answer": "A",
+    "explanation": "Theo quy định của Hiến pháp năm 1992 và pháp luật tố tụng Việt Nam, Tòa án thực hiện chế độ hai cấp xét xử là sơ thẩm và phúc thẩm."
+  },
+  {
+    "id": "q033",
+    "chapter": 5,
+    "question": "Cơ quan nào là cơ quan ngang bộ của Nhà nước CHXHCN Việt Nam hiện nay:",
+    "options": {
+      "A": "Thanh tra chính phủ",
+      "B": "Bảo hiểm xã hội Việt Nam",
+      "C": "Ngân hàng nhà nước",
+      "D": "Cả A và C"
+    },
+    "answer": "D",
+    "explanation": "Thanh tra Chính phủ và Ngân hàng Nhà nước Việt Nam là các cơ quan ngang bộ; còn Bảo hiểm xã hội Việt Nam là cơ quan thuộc Chính phủ."
+  },
+  {
+    "id": "q034",
+    "chapter": 1,
+    "question": "Nhiệm vụ của nhà nước là:",
+    "options": {
+      "A": "Phương diện, phương hướng, mặt hoạt động cơ bản của nhà nước nhằm thực hiện những nhiệm vụ cơ bản của nhà nước.",
+      "B": "Những vấn đề đặt ra mà nhà nước phải giải quyết, những mục tiêu mà nhà nước phải hướng tới.",
+      "C": "Cả A và B.",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "B",
+    "explanation": "Nhiệm vụ của nhà nước là những vấn đề đặt ra mà nhà nước phải giải quyết, những mục tiêu mà nhà nước phải hướng tới (còn phương án A là khái niệm chức năng của nhà nước)."
+  },
+  {
+    "id": "q035",
+    "chapter": 5,
+    "question": "Hội đồng nhân dân là:",
+    "options": {
+      "A": "Cơ quan lập pháp",
+      "B": "Cơ quan hành pháp",
+      "C": "Cơ quan tư pháp",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "A",
+    "explanation": "Thực chất Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương (không phải cơ quan hành pháp hay tư pháp), ban hành nghị quyết thực hiện vai trò đại diện và lập quy ở địa phương; do phương án D ghi \"đều đúng\" là sai nên chọn A là phương án gần nhất."
+  },
+  {
+    "id": "q036",
+    "chapter": 5,
+    "question": "Cơ quan nào sau đây có chức năng quản lý hành chính:",
+    "options": {
+      "A": "Quốc hội",
+      "B": "Chính phủ",
+      "C": "UBND các cấp",
+      "D": "Cả B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Chính phủ (ở trung ương) và Ủy ban nhân dân các cấp (ở địa phương) là các cơ quan hành chính nhà nước, thực hiện chức năng quản lý hành chính nhà nước."
+  },
+  {
+    "id": "q037",
+    "chapter": 1,
+    "question": "Nhiệm vụ của nhà nước:",
+    "options": {
+      "A": "Xây dựng và bảo vệ tổ quốc.",
+      "B": "Xóa đói giảm nghèo",
+      "C": "Điện khí hóa toàn quốc",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Xây dựng và bảo vệ Tổ quốc, xóa đói giảm nghèo, điện khí hóa toàn quốc đều là những mục tiêu, vấn đề cụ thể và chiến lược đặt ra mà Nhà nước phải giải quyết."
+  },
+  {
+    "id": "q038",
+    "chapter": 5,
+    "question": "Khẳng định nào là đúng:",
+    "options": {
+      "A": "Mọi thị xã là nơi đặt trung tâm hành chính của tỉnh",
+      "B": "Mọi thị trấn là nơi đặt trung tâm hành chính của huyện",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "D",
+    "explanation": "Không phải mọi thị xã đều là trung tâm hành chính của tỉnh (nhiều tỉnh có nhiều thị xã/thành phố) và không phải mọi thị trấn đều là trung tâm hành chính của huyện (một huyện có thể có nhiều thị trấn)."
+  },
+  {
+    "id": "q039",
+    "chapter": 5,
+    "question": "Theo Hiến pháp Việt Nam 1992, Chủ tịch nước Nước CHXHCN Việt Nam:",
+    "options": {
+      "A": "Do nhân dân bầu ra",
+      "B": "Do Quốc hội bầu ra",
+      "C": "Do nhân dân bầu và Quốc hội phê chuẩn",
+      "D": "Được kế vị"
+    },
+    "answer": "B",
+    "explanation": "Theo Điều 102 Hiến pháp năm 1992, Chủ tịch nước do Quốc hội bầu trong số đại biểu Quốc hội."
+  },
+  {
+    "id": "q040",
+    "chapter": 5,
+    "question": "Nếu không có kỳ họp bất thường, theo quy định của Hiến pháp Việt Nam 1992, mỗi năm Quốc hội Việt Nam triệu tập mấy kỳ họp:",
+    "options": {
+      "A": "1 kỳ",
+      "B": "2 kỳ",
+      "C": "3 kỳ",
+      "D": "Không có quy định phải triệu tập mấy kỳ họp"
+    },
+    "answer": "B",
+    "explanation": "Theo Điều 86 Hiến pháp năm 1992, nếu không có kỳ họp bất thường, Quốc hội họp thường lệ mỗi năm 2 kỳ."
+  }
+]

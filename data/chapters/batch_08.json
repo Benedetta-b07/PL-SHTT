@@ -1,0 +1,522 @@
+[
+  {
+    "id": "q281",
+    "chapter": 5,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Tất cả các quyết định có nội dung bảo vệ pháp luật của cơ quan công an phải được viện kiểm sát phê chuẩn.",
+      "B": "Tất cả các quyết định có nội dung bảo vệ pháp luật của cơ quan công an phải được viện kiểm sát phê chuẩn trước khi thi hành.",
+      "C": "Tất cả các quyết định có nội dung bảo vệ pháp luật của cơ quan công an có thể chưa cần phải được viện kiểm sát phê chuẩn khi đem ra thi hành.",
+      "D": "Cả A, B và C"
+    },
+    "answer": "A",
+    "explanation": "Theo chức năng kiểm sát hoạt động tư pháp, các quyết định tố tụng quan trọng của cơ quan công an phải được Viện kiểm sát phê chuẩn (tùy trường hợp có thể phê chuẩn trước hoặc sau khi thi hành khẩn cấp)."
+  },
+  {
+    "id": "q282",
+    "chapter": 1,
+    "question": "Cơ sở kinh tế của nhà nước tư sản là:",
+    "options": {
+      "A": "Chế độ sở hữu của giai cấp thống trị đối với tư liệu sản xuất và nô lệ.",
+      "B": "Chế độ sở hữu của giai cấp thống trị đối với tư liệu sản xuất mà chủ yếu là ruộng đất.",
+      "C": "Quan hệ sản xuất dựa trên chế độ tư hữu về tư liệu sản xuất và bóc lột giá trị thặng dư.",
+      "D": "Quan hệ sản xuất dựa trên chế độ công hữu về tư liệu sản xuất."
+    },
+    "answer": "C",
+    "explanation": "Cơ sở kinh tế của nhà nước tư sản là quan hệ sản xuất tư bản chủ nghĩa, dựa trên chế độ tư hữu về tư liệu sản xuất và bóc lột giá trị thặng dư."
+  },
+  {
+    "id": "q283",
+    "chapter": 1,
+    "question": "Cơ sở xã hội, cơ cấu giai cấp của nhà nước chủ nô, bao gồm:",
+    "options": {
+      "A": "Hai giai cấp chính là chủ nô và nô lệ, ngoài ra còn có tầng lớp thợ thủ công và những người lao động tự do khác.",
+      "B": "Kết cấu giai cấp phức tạp, địa chủ và nông dân là hai giai cấp chính, ngoài ra còn có thợ thủ công, thương nhân",
+      "C": "Hai giai cấp chính là tư sản và vô sản, ngoài ra còn có giai cấp nông dân, tầng lớp tiểu tư sản, trí thức…",
+      "D": "Giai cấp công nhân là giai cấp lãnh đạo nhà nước và xã hội, quyền lực nhà nước thuộc về giai cấp công nhân và nhân dân lao động."
+    },
+    "answer": "A",
+    "explanation": "Cơ sở xã hội của nhà nước chủ nô gồm hai giai cấp cơ bản là chủ nô và nô lệ, ngoài ra còn có thợ thủ công và người lao động tự do."
+  },
+  {
+    "id": "q284",
+    "chapter": 1,
+    "question": "Nguyên nhân dẫn đến sự ra đời của một kiểu nhà nước nhất định:",
+    "options": {
+      "A": "Tiền đề kinh tế",
+      "B": "Tiền đề xã hội",
+      "C": "Về tư tưởng và chính trị",
+      "D": "Cả A và B đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Theo học thuyết Mác - Lênin, nhà nước ra đời từ hai nguyên nhân trực tiếp: tiền đề kinh tế (xuất hiện chế độ tư hữu) và tiền đề xã hội (phân hóa giai cấp và đấu tranh giai cấp không thể điều hòa)."
+  },
+  {
+    "id": "q285",
+    "chapter": 1,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Nhà nước liên bang luôn luôn có hai viện lập pháp",
+      "B": "Nhà nước đơn nhất chỉ có một viện lập pháp",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "D",
+    "explanation": "Cả A và B đều sai vì có nhà nước liên bang chỉ có nghị viện một viện (như Venezuela, UAE) và nhiều nhà nước đơn nhất lại có nghị viện hai viện (như Anh, Pháp, Nhật Bản)."
+  },
+  {
+    "id": "q286",
+    "chapter": 1,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Nhà nước liên bang có thể chỉ có một viện lập pháp",
+      "B": "Nhà nước đơn nhất có thể có hai viện lập pháp",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Cơ cấu một viện hay hai viện không phụ thuộc tuyệt đối vào cấu trúc đơn nhất hay liên bang: nhà nước liên bang có thể có một viện và nhà nước đơn nhất có thể có hai viện."
+  },
+  {
+    "id": "q287",
+    "chapter": 3,
+    "question": "Các quyết định ADPL có thể được ban hành bằng hình thức:",
+    "options": {
+      "A": "Bằng miệng",
+      "B": "Bằng văn bản",
+      "C": "Có thể bằng miệng hoặc bằng văn bản tuỳ thuộc từng trường hợp cụ thể",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "C",
+    "explanation": "Tùy từng trường hợp cụ thể, quyết định áp dụng pháp luật có thể thể hiện bằng văn bản (bản án, quyết định xử phạt) hoặc bằng miệng/hiệu lệnh (như mệnh lệnh điều tiết giao thông)."
+  },
+  {
+    "id": "q288",
+    "chapter": 4,
+    "question": "Các biện pháp tăng cường pháp chế:",
+    "options": {
+      "A": "Đẩy mạnh công tác xây dựng pháp luật",
+      "B": "Tổ chức tốt công tác thực hiện pháp luật",
+      "C": "Tiến hành thường xuyên, kiên trì công tác kiểm tra, giám sát, xử lý nghiêm minh những vi phạm pháp luật.",
+      "D": "Cả A, B và C"
+    },
+    "answer": "D",
+    "explanation": "Để tăng cường pháp chế XHCN cần thực hiện đồng bộ: đẩy mạnh xây dựng pháp luật, tổ chức tốt thực hiện pháp luật và tăng cường kiểm tra, giám sát, xử lý nghiêm minh vi phạm."
+  },
+  {
+    "id": "q289",
+    "chapter": 8,
+    "question": "Trong quá trình tố tụng:",
+    "options": {
+      "A": "Điều tra là giai đoạn bắt buộc của tố tụng dân sự",
+      "B": "Điều tra là giai đoạn bắt buộc của tố tụng hình sự",
+      "C": "Điều tra là giai đoạn bắt buộc của cả tố tụng hình sự và tố tụng dân sự",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "B",
+    "explanation": "Điều tra là một giai đoạn tố tụng bắt buộc trong tố tụng hình sự (trừ một số trường hợp rút gọn đặc biệt), không phải giai đoạn của tố tụng dân sự."
+  },
+  {
+    "id": "q290",
+    "chapter": 1,
+    "question": "Nhận định nào sau đây là đúng:",
+    "options": {
+      "A": "Sự xuất hiện giai cấp làm xuất hiện chế độ tư hữu",
+      "B": "Sự xuất hiện của chế độ tư hữu làm xuất hiện các giai cấp",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "B",
+    "explanation": "Theo quan điểm Mác - Lênin, sự xuất hiện của chế độ tư hữu về tư liệu sản xuất đã phân hóa xã hội thành kẻ giàu, người nghèo và làm xuất hiện các giai cấp."
+  },
+  {
+    "id": "q291",
+    "chapter": 1,
+    "question": "Nhận định nào sau đây là đúng",
+    "options": {
+      "A": "Của cải dư thừa là điều kiện làm xuất hiện chế độ tư hữu",
+      "B": "Xuất hiện chế độ tư hữu mới làm cho của cải dư thừa",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Lực lượng sản xuất phát triển tạo ra của cải dư thừa là tiền đề kinh tế làm xuất hiện chế độ tư hữu."
+  },
+  {
+    "id": "q292",
+    "chapter": 5,
+    "question": "Thành phố nào sâu đây không phải là thành phố trực thuộc trung ương:",
+    "options": {
+      "A": "Thành phố Đà Nẵng",
+      "B": "Thành phố Hải Phòng",
+      "C": "Thành phố Nha Trang",
+      "D": "Thành phố Cần Thơ"
+    },
+    "answer": "C",
+    "explanation": "Thành phố Nha Trang là thành phố trực thuộc tỉnh Khánh Hòa, không phải thành phố trực thuộc trung ương (Đà Nẵng, Hải Phòng, Cần Thơ đều là thành phố trực thuộc trung ương)."
+  },
+  {
+    "id": "q293",
+    "chapter": 5,
+    "question": "Cơ quan nào là CQNN:",
+    "options": {
+      "A": "Đoàn thanh niên cộng sản Hồ Chí Minh.",
+      "B": "Tổng liên đoàn lao động Việt Nam.",
+      "C": "Phòng thương mại và công nghiệp Việt Nam.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "D",
+    "explanation": "Đoàn TNCS Hồ Chí Minh, Tổng Liên đoàn Lao động Việt Nam là tổ chức chính trị - xã hội; VCCI là tổ chức xã hội - nghề nghiệp; cả ba đều không phải cơ quan nhà nước."
+  },
+  {
+    "id": "q294",
+    "chapter": 1,
+    "question": "Bản chất của nhà nước là:",
+    "options": {
+      "A": "Đảm bảo lợi ích cho các giai cấp, tầng lớp trong xã hội",
+      "B": "Đại diện và bảo vệ lợi ích cho giai cấp thống trị",
+      "C": "Điều hòa lợi ích cho các giai cấp, tầng lớp trong xã hội",
+      "D": "Nhà nước của mọi giai tầng trong xã hội"
+    },
+    "answer": "B",
+    "explanation": "Xét về tính giai cấp trong bản chất nhà nước theo học thuyết Mác - Lênin, nhà nước là công cụ của giai cấp thống trị để đại diện và bảo vệ lợi ích của giai cấp mình."
+  },
+  {
+    "id": "q295",
+    "chapter": 1,
+    "question": "Nhận định nào sau đây là đúng:",
+    "options": {
+      "A": "Xã hội CXNT chưa có nhà nước và do đó không có quyền lực và tổ chức quyền lựC.",
+      "B": "Xã hội CXNT đã có nhà nước, có quyền lực và tổ chức quyền lựC.",
+      "C": "Xã hội CXNT chưa có nhà nước nhưng đã có quyền lực và tổ chức quyền lựC.",
+      "D": "Xã hội CXNT đã có nhà nước nhưng chưa có quyền lực và tổ chức quyền lựC."
+    },
+    "answer": "C",
+    "explanation": "Xã hội cộng sản nguyên thủy chưa có nhà nước nhưng đã có quyền lực xã hội và tổ chức quản lý chung (Hội đồng thị tộc, tù trưởng) phục vụ lợi ích cả cộng đồng."
+  },
+  {
+    "id": "q296",
+    "chapter": 2,
+    "question": "Sự tồn tại của pháp luật:",
+    "options": {
+      "A": "Do nhu cầu quản lý xã hội của nhà nước.",
+      "B": "Là một hiện tượng tất yếu, bất biến trong đời sống xã hội của loài người.",
+      "C": "Là do ý chí chủ quan của giai cấp thống trị.",
+      "D": "Yêu cầu khách quan của một xã hội có giai cấp."
+    },
+    "answer": "D",
+    "explanation": "Pháp luật ra đời và tồn tại như một yêu cầu khách quan của xã hội có giai cấp nhằm điều chỉnh các quan hệ xã hội và duy trì trật tự xã hội."
+  },
+  {
+    "id": "q297",
+    "chapter": 5,
+    "question": "Cấp chính quyền nào sau đây không phải là cấp chính quyền địa phương:",
+    "options": {
+      "A": "Tỉnh, thành phố trực thuộc trung ương",
+      "B": "Huyện, quận, thị xã, thành phố trực thuộc tỉnh",
+      "C": "Xã, phường, thị trấn",
+      "D": "Buôn, làng, bản, phum, sóc, thôn, mường, ấp"
+    },
+    "answer": "D",
+    "explanation": "Theo Hiến pháp và Luật Tổ chức chính quyền địa phương, chính quyền địa phương gồm 3 cấp (tỉnh, huyện, xã); thôn, bản, buôn, làng, ấp... chỉ là tổ chức tự quản của cộng đồng dân cư."
+  },
+  {
+    "id": "q298",
+    "chapter": 1,
+    "question": "Nước nào sau đây không phải là nhà nước XHCN:",
+    "options": {
+      "A": "Nga",
+      "B": "Lào",
+      "C": "Cuba",
+      "D": "Triều Tiên"
+    },
+    "answer": "A",
+    "explanation": "Liên bang Nga hiện nay không phải là nhà nước XHCN; Lào, Cuba và Triều Tiên thuộc nhóm các nhà nước XHCN."
+  },
+  {
+    "id": "q299",
+    "chapter": 5,
+    "question": "Theo quy định của Hiến pháp 1992 của nước CHXHCN Việt Nam, Quốc hội, Chính phủ, Chủ tịch nước có nhiệm kỳ:",
+    "options": {
+      "A": "3 năm",
+      "B": "4 năm",
+      "C": "5 năm",
+      "D": "6 năm"
+    },
+    "answer": "C",
+    "explanation": "Theo Hiến pháp 1992 (cũng như Hiến pháp 2013), nhiệm kỳ của Quốc hội, Chủ tịch nước và Chính phủ đều là 5 năm."
+  },
+  {
+    "id": "q300",
+    "chapter": 1,
+    "question": "Nước nào sau đây có hình thức cấu trúc là nhà nước liên bang:",
+    "options": {
+      "A": "Australia",
+      "B": "Miến Điện, Mêhicô",
+      "C": "Thụy Sĩ, Malaisia",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Australia, Myanmar (Miến Điện), Mexico, Thụy Sĩ và Malaysia đều là những quốc gia có hình thức cấu trúc nhà nước liên bang."
+  },
+  {
+    "id": "q301",
+    "chapter": 1,
+    "question": "Nước nào sau đây có hình thức cấu trúc là nhà nước liên bang:",
+    "options": {
+      "A": "Canada",
+      "B": "Anh",
+      "C": "Pháp",
+      "D": "Trung Quốc"
+    },
+    "answer": "A",
+    "explanation": "Canada có hình thức cấu trúc nhà nước liên bang; còn Anh, Pháp và Trung Quốc là các nhà nước đơn nhất."
+  },
+  {
+    "id": "q302",
+    "chapter": 1,
+    "question": "Nước nào sau đây có hình thức cấu trúc là nhà nước đơn nhất:",
+    "options": {
+      "A": "Đức",
+      "B": "Hoa Kỳ",
+      "C": "Thụy Sĩ",
+      "D": "Thụy Điển"
+    },
+    "answer": "D",
+    "explanation": "Thụy Điển là nhà nước đơn nhất; còn Đức, Hoa Kỳ và Thụy Sĩ đều là các nhà nước liên bang."
+  },
+  {
+    "id": "q303",
+    "chapter": 1,
+    "question": "Nhà nước nào sau đây có hình thức chính thể cộng hòa tổng thống:",
+    "options": {
+      "A": "Nga",
+      "B": "Mỹ",
+      "C": "Philippin",
+      "D": "Cả B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Cả Mỹ và Philippines đều tổ chức theo chính thể cộng hòa tổng thống (còn Nga là cộng hòa lưỡng tính/bán tổng thống)."
+  },
+  {
+    "id": "q304",
+    "chapter": 1,
+    "question": "Nhà nước nào sau đây có chính thể cộng hòa:",
+    "options": {
+      "A": "Đan Mạch",
+      "B": "Thụy Điển",
+      "C": "Hà Lan",
+      "D": "Bồ Đào Nha"
+    },
+    "answer": "D",
+    "explanation": "Bồ Đào Nha có hình thức chính thể cộng hòa; còn Đan Mạch, Thụy Điển và Hà Lan là các nước theo chính thể quân chủ lập hiến."
+  },
+  {
+    "id": "q305",
+    "chapter": 1,
+    "question": "Nước nào sau đây có chính thể cộng hòa đại nghị:",
+    "options": {
+      "A": "Đức",
+      "B": "Hoa Kỳ",
+      "C": "Nga",
+      "D": "Cả A và C đều đúng"
+    },
+    "answer": "A",
+    "explanation": "Cộng hòa Liên bang Đức có chính thể cộng hòa đại nghị; Hoa Kỳ là cộng hòa tổng thống, còn Nga là cộng hòa lưỡng tính."
+  },
+  {
+    "id": "q306",
+    "chapter": 1,
+    "question": "Nhà nước nào sau đây là nhà nước có chính thể quân chủ hạn chế (quân chủ đại nghị):",
+    "options": {
+      "A": "Phần Lan",
+      "B": "Thụy Sĩ",
+      "C": "Thụy Điển",
+      "D": "Áo"
+    },
+    "answer": "C",
+    "explanation": "Thụy Điển theo chính thể quân chủ hạn chế (quân chủ đại nghị); còn Phần Lan, Thụy Sĩ và Áo đều là các nước cộng hòa."
+  },
+  {
+    "id": "q307",
+    "chapter": 1,
+    "question": "Nhà nước cộng hòa quý tộc là nhà nước:",
+    "options": {
+      "A": "Quyền lực nhà nước tối cao thuộc về giới quý tộc và được hình thành theo phương thức thừa kế.",
+      "B": "Quyền lực nhà nước tối cao vừa được hình thành do bầu cử, vừa được hình thành theo phương thức thừa kế.",
+      "C": "Quyền bầu cử chỉ dành riêng cho giới quý tộc, do pháp luật quy định và bảo đảm thực hiện.",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "C",
+    "explanation": "Nhà nước cộng hòa quý tộc là hình thức chính thể cộng hòa trong đó quyền bầu cử cơ quan quyền lực tối cao chỉ dành riêng cho tầng lớp quý tộc."
+  },
+  {
+    "id": "q308",
+    "chapter": 5,
+    "question": "Tên gọi nào là tên gọi bộ của bộ máy quản lý hành chính của Nhà nước CHXHCN Việt Nam hiện nay:",
+    "options": {
+      "A": "Bộ đại học và trung học chuyên nghiệp",
+      "B": "Bộ đầu tư",
+      "C": "Bộ thống kê",
+      "D": "Bộ tài nguyên và môi trường"
+    },
+    "answer": "D",
+    "explanation": "Trong các phương án nêu ra (theo bối cảnh cơ cấu Chính phủ trong ngân hàng đề), Bộ Tài nguyên và Môi trường là tên gọi chính thức của một Bộ; các phương án A, B, C đều không tồn tại."
+  },
+  {
+    "id": "q309",
+    "chapter": 1,
+    "question": "Kiểu nhà nước nào sử dụng phương pháp cưỡng chế để cai trị và quản lý xã hội:",
+    "options": {
+      "A": "Nhà nước chủ nô",
+      "B": "Nhà nước chủ nô và nhà nước phong kiến",
+      "C": "Nhà nước tư sản, nhà nước phong kiến và nhà nước chủ nô",
+      "D": "Nhà nước XHCN, nhà nước tư sản, nhà nước phong kiến và nhà nước chủ nô"
+    },
+    "answer": "D",
+    "explanation": "Mọi kiểu nhà nước trong lịch sử (chủ nô, phong kiến, tư sản, XHCN) đều sử dụng phương pháp cưỡng chế kết hợp với thuyết phục để quản lý xã hội."
+  },
+  {
+    "id": "q310",
+    "chapter": 2,
+    "question": "Pháp luật là:",
+    "options": {
+      "A": "Công cụ hạn chế sự tự do của cá nhân, tổ chức trong xã hội.",
+      "B": "Công cụ đảm bảo sự tự do của cá nhân, tổ chức trong xã hội.",
+      "C": "Công cụ đảm bảo sự tự do của các chủ thể này nhưng lại hạn chế sự tự do của các chủ thể khác trong xã hội.",
+      "D": "Cả A, B và C đều sai."
+    },
+    "answer": "B",
+    "explanation": "Pháp luật là công cụ ghi nhận, bảo vệ và bảo đảm thực hiện quyền tự do hợp pháp của cá nhân, tổ chức trong xã hội."
+  },
+  {
+    "id": "q311",
+    "chapter": 1,
+    "question": "Nhiệm vụ của nhà nước:",
+    "options": {
+      "A": "Xây dựng và bảo vệ tổ quốc.",
+      "B": "Xây dựng và phát triển nền kinh tế hàng hóa nhiều thành phần.",
+      "C": "Điện khí hóa toàn quốc.",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Xây dựng và bảo vệ Tổ quốc, phát triển kinh tế hàng hóa nhiều thành phần và điện khí hóa toàn quốc đều là các nhiệm vụ cụ thể mà nhà nước đặt ra trong từng giai đoạn."
+  },
+  {
+    "id": "q312",
+    "chapter": 5,
+    "question": "Chế độ sở hữu đất đai của Nhà nước CHXHCN Việt Nam là:",
+    "options": {
+      "A": "Chế độ sở hữu tư nhân",
+      "B": "Chế độ sở hữu toàn dân và chế độ sở hữu tập thể",
+      "C": "Chế độ sở hữu toàn dân",
+      "D": "Chế độ sở hữu toàn dân và chế độ sở hữu tư nhân"
+    },
+    "answer": "C",
+    "explanation": "Theo Hiến pháp (Điều 17 HP 1992; Điều 53 HP 2013) và Luật Đất đai, đất đai ở Việt Nam thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và thống nhất quản lý."
+  },
+  {
+    "id": "q313",
+    "chapter": 5,
+    "question": "Chế độ sở hữu đất đai của Nhà nước CHXHCN Việt Nam là:",
+    "options": {
+      "A": "Chế độ sở hữu tư nhân",
+      "B": "Chế độ sở hữu toàn dân",
+      "C": "Chế độ sở hữu tập thể",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "B",
+    "explanation": "Theo Hiến pháp và Luật Đất đai Việt Nam, chế độ sở hữu đất đai là chế độ sở hữu toàn dân do Nhà nước đại diện chủ sở hữu."
+  },
+  {
+    "id": "q314",
+    "chapter": 1,
+    "question": "Các phương thức ra đời của nhà nước tư sản:",
+    "options": {
+      "A": "Bằng cách mạng tư sản.",
+      "B": "Bằng thỏa hiệp với giai cấp phong kiến.",
+      "C": "Bằng sự hình thành các nhà nước tư sản vốn là thuộc địa của các nước châu Âu.",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Nhà nước tư sản ra đời qua ba phương thức chủ yếu: cách mạng tư sản (như Pháp), thỏa hiệp với giai cấp phong kiến (như Anh, Nhật) hoặc hình thành từ các thuộc địa châu Âu (như Mỹ)."
+  },
+  {
+    "id": "q315",
+    "chapter": 1,
+    "question": "Trong quá trình hình thành và phát triển:",
+    "options": {
+      "A": "Quốc gia nào cũng phải trải qua bốn kiểu nhà nước.",
+      "B": "Mỗi quốc gia chỉ phải trải qua ba kiểu nhà nước.",
+      "C": "Tùy theo hoàn cảnh lịch sử của mình mà mỗi quốc gia không nhất thiết phải trải qua tất cả các kiểu nhà nước.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "C",
+    "explanation": "Sự thay thế các kiểu nhà nước là quy luật chung của nhân loại, nhưng tùy điều kiện lịch sử cụ thể, một quốc gia có thể bỏ qua một hoặc vài kiểu nhà nước (ví dụ Việt Nam bỏ qua kiểu nhà nước tư sản)."
+  },
+  {
+    "id": "q316",
+    "chapter": 9,
+    "question": "Theo quy định của pháp luật lao động Việt Nam, một năm có mấy ngày nghỉ lễ:",
+    "options": {
+      "A": "7 ngày",
+      "B": "8 ngày",
+      "C": "9 ngày",
+      "D": "11 ngày"
+    },
+    "answer": "D",
+    "explanation": "Theo Điều 112 Bộ luật Lao động 2019, người lao động được nghỉ làm việc, hưởng nguyên lương tổng cộng 11 ngày lễ, tết trong năm (Tết Dương lịch 1, Tết Âm lịch 5, Giỗ Tổ 1, 30/4 1, 1/5 1, Quốc khánh 2)."
+  },
+  {
+    "id": "q317",
+    "chapter": 2,
+    "question": "Pháp luật là:",
+    "options": {
+      "A": "Đại lượng đảm bảo sự công bằng trong xã hội.",
+      "B": "Chuẩn mực cho xử sự của cá nhân, tổ chức trong xã hội.",
+      "C": "Công cụ bảo đảm cho sự tự do cho cá nhân, tổ chức trong xã hội.",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Pháp luật vừa là chuẩn mực xử sự chung, vừa là đại lượng bảo đảm công bằng xã hội và là công cụ bảo đảm tự do hợp pháp của cá nhân, tổ chức."
+  },
+  {
+    "id": "q318",
+    "chapter": 5,
+    "question": "Đạo luật nào dưới đây quy định một cách cơ bản về chế độ chính trị, chế độ kinh tế, văn hóa, xã hội và tổ chức bộ máy nhà nước.",
+    "options": {
+      "A": "Bộ luật dân sự",
+      "B": "Bộ luật hình sự",
+      "C": "Hiến pháp",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "C",
+    "explanation": "Hiến pháp là đạo luật cơ bản, có hiệu lực pháp lý cao nhất, quy định những vấn đề nền tảng về chế độ chính trị, kinh tế, văn hóa, xã hội và tổ chức bộ máy nhà nước."
+  },
+  {
+    "id": "q319",
+    "chapter": 1,
+    "question": "Sự xuất hiện của nhà nước cổ đại nào sau đây là do mâu thuẫn giai cấp gay gắt đến mức không thể điều hòa được:",
+    "options": {
+      "A": "Nhà nước Giéc - manh",
+      "B": "Nhà nước Rôma",
+      "C": "Nhà nước phương Đông",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "B",
+    "explanation": "Nhà nước Rôma (cùng với Aten) ra đời điển hình do mâu thuẫn giai cấp gay gắt không thể điều hòa; còn nhà nước Giéc-manh hình thành do chinh phục lãnh thổ và nhà nước phương Đông hình thành sớm do nhu cầu trị thủy, chống ngoại xâm."
+  },
+  {
+    "id": "q320",
+    "chapter": 3,
+    "question": "Phần quy định của QPPL:",
+    "options": {
+      "A": "Là quy tắc xử sự mà mọi người phải thi hành khi xuất hiện những điều kiện mà QPPL đã dự kiến trước.",
+      "B": "Nêu lên đặc điểm, thời gian, chủ thể, tình huống, điều kiện, hoàn cảnh có thể xảy ra trong thực tế.",
+      "C": "Chỉ ra những biện pháp tác động mà nhà nước sẽ áp dụng đối với các chủ thể không thực hiện hoặc thực hiện không đúng mệnh lệnh đã nêu.",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "A",
+    "explanation": "Phần quy định của QPPL nêu lên quy tắc xử sự (được làm, không được làm hoặc phải làm gì) mà chủ thể phải thi hành khi rơi vào điều kiện ở phần giả định."
+  }
+]

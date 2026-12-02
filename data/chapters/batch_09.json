@@ -1,0 +1,522 @@
+[
+  {
+    "id": "q321",
+    "chapter": 5,
+    "question": "Theo quy định của Hiến pháp Việt Nam 1992, hệ thống tòa án nhân dân được chia thành mấy cấp:",
+    "options": {
+      "A": "2 cấp",
+      "B": "3 cấp",
+      "C": "4 cấp",
+      "D": "5 cấp"
+    },
+    "answer": "B",
+    "explanation": "Theo Hiến pháp 1992 và Luật Tổ chức TAND 2002, hệ thống Tòa án nhân dân được tổ chức thành 3 cấp: TAND tối cao, TAND cấp tỉnh và TAND cấp huyện."
+  },
+  {
+    "id": "q322",
+    "chapter": 5,
+    "question": "Nguyên tắc cơ bản trong tổ chức và hoạt động của bộ máy Nhà nước CHXHCN Việt Nam:",
+    "options": {
+      "A": "Tam quyền phân lập",
+      "B": "Tập trung dân chủ",
+      "C": "Quyền lực nhà nước là thống nhất có sự phân công và phối hợp giữa các CQNN trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp.",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "C",
+    "explanation": "Theo Điều 2 Hiến pháp, quyền lực nhà nước là thống nhất, có sự phân công, phối hợp giữa các cơ quan nhà nước trong thực hiện quyền lập pháp, hành pháp, tư pháp (Việt Nam không áp dụng tam quyền phân lập nên D sai)."
+  },
+  {
+    "id": "q323",
+    "chapter": 5,
+    "question": "Hệ thống tòa án của nước CHXHCN Việt Nam có bao nhiêu tòa chuyên trách:",
+    "options": {
+      "A": "4 tòa chuyên trách",
+      "B": "5 tòa chuyên trách",
+      "C": "6 tòa chuyên trách",
+      "D": "7 tòa chuyên trách"
+    },
+    "answer": "C",
+    "explanation": "Theo Luật Tổ chức TAND 2014, hệ thống Tòa án có 6 tòa chuyên trách: Hình sự, Dân sự, Hành chính, Kinh tế, Lao động, và Gia đình và người chưa thành niên (trước đó theo Luật 2002 là 5 tòa)."
+  },
+  {
+    "id": "q324",
+    "chapter": 6,
+    "question": "Công chức nhà nước có quyền tham gia quản lý:",
+    "options": {
+      "A": "Công ty cổ phần",
+      "B": "Doanh nghiệp tư nhân",
+      "C": "Công ty trách nhiệm hữu hạn",
+      "D": "Hộ kinh doanh cá thể"
+    },
+    "answer": "D",
+    "explanation": "Theo Luật Doanh nghiệp và Luật Cán bộ, công chức, công chức bị cấm thành lập và quản lý doanh nghiệp (CTCP, DNTN, CTTNHH); hộ kinh doanh cá thể không thuộc loại hình doanh nghiệp theo Luật Doanh nghiệp."
+  },
+  {
+    "id": "q325",
+    "chapter": 7,
+    "question": "Xét về độ tuổi, cá nhân được thành lập doanh nghiệp khi:",
+    "options": {
+      "A": "Từ đủ 15 tuổi",
+      "B": "Từ đủ 16 tuổi",
+      "C": "Từ đủ 18 tuổi",
+      "D": "Từ đủ 21 tuổi"
+    },
+    "answer": "C",
+    "explanation": "Cá nhân muốn thành lập, quản lý doanh nghiệp phải là người thành niên từ đủ 18 tuổi trở lên và có đầy đủ năng lực hành vi dân sự."
+  },
+  {
+    "id": "q326",
+    "chapter": 7,
+    "question": "Quyền sở hữu tài sản của cá nhân xuất hiện từ lúc:",
+    "options": {
+      "A": "Từ khi được sinh ra",
+      "B": "Từ đủ 15 tuổi",
+      "C": "Từ đủ 18 tuổi",
+      "D": "Từ đủ 21 tuổi"
+    },
+    "answer": "A",
+    "explanation": "Theo Điều 16 Bộ luật Dân sự 2015, năng lực pháp luật dân sự của cá nhân (trong đó có quyền sở hữu tài sản) xuất hiện từ khi người đó sinh ra."
+  },
+  {
+    "id": "q327",
+    "chapter": 3,
+    "question": "Điều kiện để một tổ chức tham gia vào một QHPL cụ thể:",
+    "options": {
+      "A": "Chỉ cần có NLPL",
+      "B": "Chỉ cần có NLHV",
+      "C": "Có năng lực chủ thể pháp luật",
+      "D": ""
+    },
+    "answer": "C",
+    "explanation": "Để tham gia vào một quan hệ pháp luật cụ thể, tổ chức phải có năng lực chủ thể pháp luật (bao gồm đồng thời năng lực pháp luật và năng lực hành vi)."
+  },
+  {
+    "id": "q328",
+    "chapter": 1,
+    "question": "Khẳng định nào đúng:",
+    "options": {
+      "A": "Hình thức nhà nước phản ánh cách thức tổ chức quyền lực nhà nước.",
+      "B": "Hình thức nhà nước là các phương pháp, cách thức mà giai cấp thống trị sử dụng để thực hiện quyền lực nhà nước.",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Hình thức nhà nước phản ánh cách thức tổ chức và phương pháp thực hiện quyền lực nhà nước (còn phương án B là định nghĩa riêng của chế độ chính trị)."
+  },
+  {
+    "id": "q329",
+    "chapter": 1,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Chế độ chính trị là các phương pháp, cách thức mà giai cấp thống trị sử dụng để thực hiện quyền lực nhà nước.",
+      "B": "Chế độ chính trị phản ánh cách thức tổ chức quyền lực nhà nước.",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Chế độ chính trị là tổng thể các phương pháp, cách thức, thủ đoạn mà giai cấp thống trị sử dụng để thực hiện quyền lực nhà nước."
+  },
+  {
+    "id": "q330",
+    "chapter": 2,
+    "question": "Câu nói: \"Chính trị là sự biểu hiện tập trung của kinh tế thông qua pháp luật\" có nghĩa là:",
+    "options": {
+      "A": "Pháp luật chính là sự phản ánh các điều kiện tồn tại khách quan của xã hội.",
+      "B": "Đường lối, chính sách của đảng cầm quyền bị quy định bởi cơ sở kinh tế.",
+      "C": "Pháp luật của nhà nước thể chế hóa đường lối, chính sách của đảng cầm quyền.",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Câu nói thể hiện mối quan hệ giữa kinh tế, chính trị và pháp luật: đường lối chính trị bị quy định bởi cơ sở kinh tế, còn pháp luật thể chế hóa đường lối đó và phản ánh điều kiện kinh tế - xã hội khách quan."
+  },
+  {
+    "id": "q331",
+    "chapter": 2,
+    "question": "Theo HTPL châu Âu lục địa, khẳng định nào là đúng:",
+    "options": {
+      "A": "Công pháp là lĩnh vực pháp luật điều chỉnh những QHXH liên quan tới lợi ích công cộng, lợi ích nhà nước",
+      "B": "Công pháp là lĩnh vực pháp luật điều vừa chỉnh những QHXH liên quan tới lợi ích công cộng, lợi ích nhà nước, vừa điều chỉnh những QHXH liên quan tới lợi ích của cá nhân, tổ chức.",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Trong hệ thống pháp luật châu Âu lục địa (Civil Law), công pháp là lĩnh vực điều chỉnh các quan hệ xã hội liên quan đến lợi ích công cộng và quyền lực nhà nước."
+  },
+  {
+    "id": "q332",
+    "chapter": 2,
+    "question": "Theo HTPL châu Âu lục địa, khẳng định nào là đúng:",
+    "options": {
+      "A": "Tư pháp là lĩnh vực pháp luật điều chỉnh những QHXH liên quan tới lợi ích của cá nhân, tổ chức.",
+      "B": "Tư pháp là lĩnh vực pháp luật vừa điều chỉnh những QHXH liên quan tới lợi ích công cộng, lợi ích nhà nước, vừa điều chỉnh những QHXH liên quan tới lợi ích của cá nhân, tổ chức.",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Trong hệ thống pháp luật châu Âu lục địa, tư pháp là lĩnh vực điều chỉnh các quan hệ xã hội liên quan đến lợi ích riêng của cá nhân, tổ chức trên cơ sở bình đẳng."
+  },
+  {
+    "id": "q333",
+    "chapter": 3,
+    "question": "Mỗi QPPL:",
+    "options": {
+      "A": "Phải có đầy đủ cả ba yếu tố cấu thành: giả định; quy định; chế tài.",
+      "B": "Chỉ cần có hai trong ba yếu tố trên.",
+      "C": "Chỉ cần có một trong ba yếu tố trên.",
+      "D": ""
+    },
+    "answer": "B",
+    "explanation": "Một quy phạm pháp luật thông thường gồm 3 bộ phận (giả định, quy định, chế tài), nhưng trong thực tế diễn đạt không nhất thiết phải đủ cả 3 mà chỉ cần có 2 bộ phận (giả định - quy định hoặc giả định - chế tài)."
+  },
+  {
+    "id": "q334",
+    "chapter": 2,
+    "question": "Quy phạm nào có chức năng điều chỉnh các QHXH:",
+    "options": {
+      "A": "Quy phạm đạo đức",
+      "B": "Quy phạm tập quán",
+      "C": "Quy phạm tôn giáo",
+      "D": "Cả A , B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Quy phạm đạo đức, quy phạm tập quán và quy phạm tôn giáo đều là các loại quy phạm xã hội có chức năng điều chỉnh hành vi trong các quan hệ xã hội."
+  },
+  {
+    "id": "q335",
+    "chapter": 2,
+    "question": "Quy phạm nào có chức năng điều chỉnh các QHXH:",
+    "options": {
+      "A": "QPPL",
+      "B": "Quy phạm tôn giáo",
+      "C": "Quy tắc quản lý của các TCXH",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Trong các phương án hiện có (câu gốc thiếu phương án tổng hợp), quy phạm pháp luật (QPPL) là loại quy phạm chủ yếu, mang tính bắt buộc chung có chức năng điều chỉnh các quan hệ xã hội."
+  },
+  {
+    "id": "q336",
+    "chapter": 3,
+    "question": "SKPL có thể:",
+    "options": {
+      "A": "Làm phát sinh một QHPL cụ thể",
+      "B": "Làm thay đổi một QHPL cụ thể",
+      "C": "Làm chấm dứt một QHPL cụ thể",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Sự kiện pháp lý là những sự kiện thực tế làm phát sinh, thay đổi hoặc chấm dứt quan hệ pháp luật (do câu gốc bị thiếu phương án tổng hợp nên chọn A)."
+  },
+  {
+    "id": "q337",
+    "chapter": 3,
+    "question": "SKPL có thể:",
+    "options": {
+      "A": "Làm phát sinh một QHPL cụ thể",
+      "B": "Làm phát sinh, thay đổi một QHPL cụ thể",
+      "C": "Làm phát sinh, thay đổi, chấm dứt một QHPL cụ thể",
+      "D": ""
+    },
+    "answer": "C",
+    "explanation": "Sự kiện pháp lý là những sự kiện thực tế mà khi xuất hiện sẽ làm phát sinh, thay đổi hoặc chấm dứt một quan hệ pháp luật cụ thể."
+  },
+  {
+    "id": "q338",
+    "chapter": 2,
+    "question": "Quan điểm về pháp luật tự nhiên là:",
+    "options": {
+      "A": "Pháp luật bảo vệ môi trường.",
+      "B": "Pháp luật phát sinh từ bản chất tự nhiên của con người.",
+      "C": "Cả A và B đều đúng.",
+      "D": "Cả A và B đều sai."
+    },
+    "answer": "B",
+    "explanation": "Học thuyết pháp luật tự nhiên cho rằng pháp luật bắt nguồn từ bản chất tự nhiên, lý trí và quyền tự nhiên vốn có của con người."
+  },
+  {
+    "id": "q339",
+    "chapter": 2,
+    "question": "Quan điểm về pháp luật tự nhiên là:",
+    "options": {
+      "A": "Pháp luật do giai cấp thống trị ban hành",
+      "B": "Pháp luật phát sinh từ bản chất tự nhiên của con người",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "B",
+    "explanation": "Theo học thuyết pháp luật tự nhiên, pháp luật phát sinh từ bản chất tự nhiên của con người, tồn tại khách quan và cao hơn luật do nhà nước đặt ra."
+  },
+  {
+    "id": "q340",
+    "chapter": 3,
+    "question": "Trong một nhà nước:",
+    "options": {
+      "A": "NLHV của các chủ thể khác nhau thì khác nhau.",
+      "B": "NLHV của các chủ thể khác nhau thì giống nhau.",
+      "C": "NLHV của các chủ thể có thể vừa giống nhau có thể vừa khác nhau.",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "C",
+    "explanation": "Năng lực hành vi phụ thuộc vào độ tuổi, khả năng nhận thức và điều khiển hành vi, nên các chủ thể cùng điều kiện có thể có NLHV giống nhau, còn khác điều kiện thì NLHV khác nhau."
+  },
+  {
+    "id": "q341",
+    "chapter": 5,
+    "question": "Theo Hiến pháp Việt Nam 1992, khi xét xử:",
+    "options": {
+      "A": "Thẩm phán và Hội thẩm độc lập và chỉ tuân theo pháp luật.",
+      "B": "Hội thẩm phải phụ thuộc vào Thẩm phán trong quá trình xét xử, và tuân theo pháp luật.",
+      "C": "Thẩm phán phải phụ thuộc vào Hội thẩm trong quá trình xét xử, và phải tuân theo pháp luật.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Theo Điều 130 Hiến pháp 1992 (nay là Điều 103 Hiến pháp 2013), khi xét xử, Thẩm phán và Hội thẩm độc lập và chỉ tuân theo pháp luật."
+  },
+  {
+    "id": "q342",
+    "chapter": 2,
+    "question": "Loại nguồn được công nhận trong hệ thống VBPL Việt Nam:",
+    "options": {
+      "A": "VBPL",
+      "B": "Tập quán pháp",
+      "C": "Tiền lệ pháp",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Hệ thống pháp luật Việt Nam hiện nay thừa nhận cả ba loại nguồn: văn bản quy phạm pháp luật (nguồn chủ yếu), tập quán pháp (Điều 5 BLDS 2015) và tiền lệ pháp/án lệ."
+  },
+  {
+    "id": "q343",
+    "chapter": 5,
+    "question": "Chức năng công tố của viện kiểm sát có nghĩa là:",
+    "options": {
+      "A": "Xét xử các vụ án trước tòa án",
+      "B": "Điều tra các vụ án",
+      "C": "Buộc tội (truy tố) người đã bị khởi tố",
+      "D": "Kiểm sát việc tuân theo pháp luật các hoạt động bảo vệ pháp luật"
+    },
+    "answer": "C",
+    "explanation": "Chức năng thực hành quyền công tố của Viện kiểm sát là thay mặt Nhà nước truy tố, buộc tội người phạm tội ra trước Tòa án."
+  },
+  {
+    "id": "q344",
+    "chapter": 3,
+    "question": "Khẳng định nào là đúng:",
+    "options": {
+      "A": "QPPL là quy phạm xã hội",
+      "B": "Quy phạm tôn giáo không phải là quy phạm xã hội",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Quy phạm pháp luật là một loại quy phạm xã hội (do Nhà nước ban hành và bảo đảm thực hiện); quy phạm tôn giáo cũng là quy phạm xã hội nên B sai."
+  },
+  {
+    "id": "q345",
+    "chapter": 2,
+    "question": "Khẳng định nào là đúng:",
+    "options": {
+      "A": "Quy phạm đạo đức là quy phạm xã hội",
+      "B": "Quy phạm tập quán không phải là quy phạm xã hội",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Quy phạm đạo đức và quy phạm tập quán đều là các loại quy phạm xã hội, do đó chỉ khẳng định A đúng."
+  },
+  {
+    "id": "q346",
+    "chapter": 2,
+    "question": "Đối với các quy phạm xã hội không phải là QPPL, các chủ thể có phải tuân thủ không khi xử sự theo các quy phạm đó:",
+    "options": {
+      "A": "Phải tuân thủ các quy tắc xử sự đó",
+      "B": "Không phải tuân thủ các quy tắc sử sự đó",
+      "C": "Có thể phải tuân thủ hoặc không, tùy theo từng trường hợp cụ thể",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "C",
+    "explanation": "Các quy phạm xã hội không phải QPPL (đạo đức, tôn giáo, điều lệ hội...) không mang tính bắt buộc chung bằng cưỡng chế nhà nước; việc tuân thủ tùy thuộc vào sự tự nguyện hoặc tư cách thành viên từng trường hợp."
+  },
+  {
+    "id": "q347",
+    "chapter": 2,
+    "question": "Thuộc tính (đặc trưng) nào sau đây là của pháp luật:",
+    "options": {
+      "A": "Tính xác định chặt chẽ về mặt hình thức",
+      "B": "Tính bắt buộc chung (tính quy phạm phổ biến)",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Pháp luật có 3 thuộc tính cơ bản: tính quy phạm phổ biến (bắt buộc chung), tính xác định chặt chẽ về mặt hình thức và tính được bảo đảm thực hiện bằng nhà nước."
+  },
+  {
+    "id": "q348",
+    "chapter": 2,
+    "question": "Thuộc tính (đặc trưng) nào sau đây là của pháp luật:",
+    "options": {
+      "A": "Tính bắt buộc chung (tính quy phạm phổ biến)",
+      "B": "Tính được đảm bảo thực hiện bằng nhà nước",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Cả tính bắt buộc chung (quy phạm phổ biến) và tính được bảo đảm thực hiện bằng nhà nước đều là thuộc tính cơ bản của pháp luật."
+  },
+  {
+    "id": "q349",
+    "chapter": 2,
+    "question": "Thuộc tính (đặc trưng) nào sau đây là của pháp luật:",
+    "options": {
+      "A": "Tính xác định chặt chẽ về mặt hình thức",
+      "B": "Tính được đảm bảo thực hiện bằng nhà nước",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Cả tính xác định chặt chẽ về mặt hình thức và tính được bảo đảm thực hiện bằng nhà nước đều là thuộc tính đặc trưng của pháp luật."
+  },
+  {
+    "id": "q350",
+    "chapter": 2,
+    "question": "Thuộc tính (đặc trưng) nào sau đây là của pháp luật:",
+    "options": {
+      "A": "Tính xác định chặt chẽ về mặt hình thức",
+      "B": "Điều chỉnh các quan hệ xã hội",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Tính xác định chặt chẽ về mặt hình thức là thuộc tính của pháp luật; còn điều chỉnh các quan hệ xã hội là chức năng của pháp luật."
+  },
+  {
+    "id": "q351",
+    "chapter": 2,
+    "question": "Thuộc tính (đặc trưng) nào sau đây là của pháp luật:",
+    "options": {
+      "A": "Tính bắt buộc chung (tính quy phạm phổ biến)",
+      "B": "Bảo vệ các quan hệ xã hội",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Tính bắt buộc chung (quy phạm phổ biến) là thuộc tính của pháp luật; còn bảo vệ các quan hệ xã hội là chức năng của pháp luật."
+  },
+  {
+    "id": "q352",
+    "chapter": 2,
+    "question": "Thuộc tính (đặc trưng) nào sau đây là của pháp luật:",
+    "options": {
+      "A": "Giáo dục hành vi con người",
+      "B": "Tính được đảm bảo thực hiện bằng nhà nước",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "B",
+    "explanation": "Tính được bảo đảm thực hiện bằng nhà nước là thuộc tính của pháp luật; còn giáo dục hành vi con người là chức năng của pháp luật."
+  },
+  {
+    "id": "q353",
+    "chapter": 7,
+    "question": "Người bị hạn chế NLHV dân sự là người nghiện ma túy, nghiện các chất kích thích khác:",
+    "options": {
+      "A": "Dẫn đến phá tán tài sản của gia đình.",
+      "B": "Dẫn đến phá tán tài sản của gia đình thì theo yêu cầu của người có quyền, lợi ích liên quan, cơ quan, tổ chức hữu quan, Tòa án có thể ra quyết định tuyên bố là người bị hạn chế NLHV dân sự.",
+      "C": "Dẫn đến phá tán tài sản của gia đình thì theo yêu cầu của người có quyền, lợi ích liên quan, cơ quan, tổ chức hữu quan, Tòa án, Viện kiểm sát có thể ra quyết định tuyên bố là người bị hạn chế NLHV dân sự.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "B",
+    "explanation": "Theo Điều 24 Bộ luật Dân sự 2015, chỉ Tòa án mới có thẩm quyền ra quyết định tuyên bố một người nghiện ma túy, chất kích thích dẫn đến phá tán tài sản gia đình bị hạn chế NLHV dân sự."
+  },
+  {
+    "id": "q354",
+    "chapter": 3,
+    "question": "Hình thức thực hiện pháp luật nào cần phải có sự tham gia của nhà nước:",
+    "options": {
+      "A": "Tuân thủ pháp luật",
+      "B": "Thi hành pháp luật",
+      "C": "Sử dụng pháp luật",
+      "D": "ADPL"
+    },
+    "answer": "D",
+    "explanation": "Áp dụng pháp luật (ADPL) là hình thức thực hiện pháp luật duy nhất bắt buộc phải có sự tham gia của cơ quan nhà nước hoặc người có thẩm quyền."
+  },
+  {
+    "id": "q355",
+    "chapter": 4,
+    "question": "Hành vi \"gây rối trật tự công cộng\" có thể là:",
+    "options": {
+      "A": "Hành vi vi phạm hình sự",
+      "B": "Hành vi vi phạm dân sự",
+      "C": "Cả A và B",
+      "D": "Cả A và B hoặc A hoặc B"
+    },
+    "answer": "A",
+    "explanation": "Hành vi gây rối trật tự công cộng có thể là vi phạm hành chính hoặc vi phạm hình sự (tùy mức độ), không phải là vi phạm dân sự."
+  },
+  {
+    "id": "q356",
+    "chapter": 7,
+    "question": "Đạo luật nào quy định trình tự, thủ tục, các giai đoạn giải quyết các vụ tranh chấp dân sự:",
+    "options": {
+      "A": "Bộ luật dân sự",
+      "B": "Bộ luật hình sự",
+      "C": "Bộ luật tố tụng dân sự",
+      "D": "Bộ luật tố tụng hình sự"
+    },
+    "answer": "C",
+    "explanation": "Bộ luật Tố tụng dân sự quy định trình tự, thủ tục và các giai đoạn giải quyết các vụ việc, tranh chấp dân sự tại Tòa án."
+  },
+  {
+    "id": "q357",
+    "chapter": 2,
+    "question": "Quốc hội có quyền ban hành những loại VBPL nào:",
+    "options": {
+      "A": "Hiến pháp, luật",
+      "B": "Hiến pháp, luật, pháp lệnh",
+      "C": "Hiến pháp, luật, nghị quyết",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "C",
+    "explanation": "Theo Luật Ban hành văn bản quy phạm pháp luật, Quốc hội có thẩm quyền ban hành Hiến pháp, bộ luật, luật và nghị quyết (còn pháp lệnh do Ủy ban Thường vụ Quốc hội ban hành)."
+  },
+  {
+    "id": "q358",
+    "chapter": 2,
+    "question": "Khẳng định nào là đúng:",
+    "options": {
+      "A": "Nguồn của pháp luật nói chung là: VBQPPL; tập quán pháp; và tiền lệ pháp. Chỉ có VBQPPL là nguồn của pháp luật Việt Nam.",
+      "B": "Nguồn của pháp luật nói chung là: VBQPPL; tập quán pháp; và tiền lệ pháp. Chỉ có VBQPPL và tập quán pháp là nguồn của pháp luật Việt Nam.",
+      "C": "Nguồn của pháp luật nói chung là: VBQPPL; tập quán pháp; và tiền lệ pháp. Chỉ có VBQPPL và tiền lệ pháp là nguồn của pháp luật Việt Nam.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "D",
+    "explanation": "Pháp luật Việt Nam hiện nay thừa nhận cả ba nguồn pháp luật là VBQPPL (nguồn chủ yếu), tập quán pháp và tiền lệ pháp (án lệ), nên cả A, B và C đều sai."
+  },
+  {
+    "id": "q359",
+    "chapter": 2,
+    "question": "VBPL:",
+    "options": {
+      "A": "Bắt buộc phải có QPPL",
+      "B": "Không có QPPL",
+      "C": "Có thể có hoặc không có QPPL",
+      "D": ""
+    },
+    "answer": "C",
+    "explanation": "Văn bản pháp luật (VBPL) có thể chứa quy phạm pháp luật (VBQPPL) hoặc không chứa quy phạm pháp luật (văn bản áp dụng pháp luật cá biệt)."
+  },
+  {
+    "id": "q360",
+    "chapter": 6,
+    "question": "Cá nhân, tổ chức vi phạm hành chính còn có thể bị áp dụng các biện pháp khôi phục pháp luật nào sau đây:",
+    "options": {
+      "A": "Buộc khôi phục lại tình trạng ban đầu đã bị thay đổi do vi phạm hành chính gây ra hoặc buộc tháo dỡ công trình xây dựng trái phép.",
+      "B": "Buộc thực hiện các biện pháp khắc phục tình trạng ô nhiễm môi trường sống, lây lan dịch bệnh do vi phạm hành chính gây ra.",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Theo Điều 28 Luật Xử lý vi phạm hành chính, cả buộc khôi phục lại tình trạng ban đầu/tháo dỡ công trình trái phép (A) và khắc phục ô nhiễm môi trường, lây lan dịch bệnh (B) đều là biện pháp khắc phục hậu quả (câu gốc thiếu phương án tổng hợp nên chọn A)."
+  }
+]

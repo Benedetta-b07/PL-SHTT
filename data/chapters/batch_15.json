@@ -1,0 +1,522 @@
+[
+  {
+    "id": "q561",
+    "chapter": 7,
+    "question": "Nguyên tắc của ngành luật tố tụng dân sự:",
+    "options": {
+      "A": "Trong quá trình giải quyết vụ án dân sự, các cơ quan, tổ chức không có nghĩa vụ cung cấp chứng cứ có liên quan đến vụ án",
+      "B": "Trong quá trình giải quyết vụ án dân sự, các cơ quan, tổ chức có nghĩa vụ cung cấp chứng cứ có liên quan đến vụ án",
+      "C": "Trong quá trình giải quyết vụ án dân sự, các cơ quan, tổ chức chỉ có nghĩa vụ cung cấp chứng cứ nếu thấy cần thiết",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "B",
+    "explanation": "Trong quá trình giải quyết vụ án dân sự, các cơ quan, tổ chức đang quản lý, lưu giữ chứng cứ có nghĩa vụ cung cấp chứng cứ liên quan theo yêu cầu của Tòa án hoặc đương sự."
+  },
+  {
+    "id": "q562",
+    "chapter": 7,
+    "question": "Chủ thể của ngành luật tố tụng dân sự:",
+    "options": {
+      "A": "Tòa án nhân dân là chủ thể bắt buộc",
+      "B": "Cơ quan điều tra là chủ thể bắt buộc",
+      "C": "Các đương sự là chủ thể bắt buộc",
+      "D": "Cả A và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Chủ thể bắt buộc trong quan hệ pháp luật tố tụng dân sự là Tòa án nhân dân và các đương sự (cơ quan điều tra chỉ tham gia tố tụng hình sự)."
+  },
+  {
+    "id": "q563",
+    "chapter": 7,
+    "question": "Thẩm quyền của cấp tòa án giải quyết vụ án dân sự:",
+    "options": {
+      "A": "Tòa án cấp huyện",
+      "B": "Tòa án cấp tỉnh",
+      "C": "Tòa án nhân dân tối cao",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Tòa án nhân dân cấp huyện, cấp tỉnh và TAND tối cao đều có thẩm quyền giải quyết vụ án dân sự theo từng cấp xét xử luật định."
+  },
+  {
+    "id": "q564",
+    "chapter": 7,
+    "question": "Thẩm quyền của cấp tòa án giải quyết các vụ án dân sự có yếu tố nước ngoài:",
+    "options": {
+      "A": "Tòa án cấp huyện",
+      "B": "Tòa án cấp tỉnh",
+      "C": "Tòa án nhân dân tối cao",
+      "D": "Cả B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Các vụ án dân sự có yếu tố nước ngoài không thuộc thẩm quyền chung của TAND cấp huyện mà thuộc thẩm quyền giải quyết của TAND cấp tỉnh và TAND tối cao theo quy định tố tụng dân sự."
+  },
+  {
+    "id": "q565",
+    "chapter": 7,
+    "question": "Thẩm quyền của tòa án theo lãnh thổ:",
+    "options": {
+      "A": "Là tòa án nơi cư trú hoặc nơi làm việc của bị đơn; nếu bị đơn là pháp nhân thì đó là tòa án nơi pháp nhân có trụ sở. Các đương sự có thể thỏa thuận yêu cầu tòa án nơi cư trú của nguyên đơn giải quyết.",
+      "B": "Tranh chấp bất động sản do tòa án nơi có bất động sản giải quyết.",
+      "C": "Trong một số trường hợp, nguyên đơn được lựa chọn tòa án giải quyết.",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Thẩm quyền theo lãnh thổ được xác định theo nơi cư trú/trụ sở bị đơn (có thể thỏa thuận theo nơi của nguyên đơn), theo nơi có bất động sản nếu tranh chấp bất động sản, và nguyên đơn có quyền lựa chọn trong một số trường hợp."
+  },
+  {
+    "id": "q566",
+    "chapter": 7,
+    "question": "Đương sự trong vụ án dân sự bao gồm:",
+    "options": {
+      "A": "Bị đơn",
+      "B": "Bị cáo",
+      "C": "Cả A và B đều sai",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Đương sự trong vụ án dân sự bao gồm nguyên đơn, bị đơn và người có quyền lợi, nghĩa vụ liên quan; còn bị cáo thuộc vụ án hình sự."
+  },
+  {
+    "id": "q567",
+    "chapter": 7,
+    "question": "Đương sự trong vụ án dân sự bao gồm:",
+    "options": {
+      "A": "Nguyên đơn",
+      "B": "Bị cáo",
+      "C": "Bị can",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "A",
+    "explanation": "Nguyên đơn là đương sự trong vụ án dân sự; bị can và bị cáo là chủ thể trong vụ án hình sự."
+  },
+  {
+    "id": "q568",
+    "chapter": 7,
+    "question": "Đương sự trong vụ án dân sự bao gồm:",
+    "options": {
+      "A": "Bị cáo",
+      "B": "Bị can",
+      "C": "Người có quyền lợi và nghĩa vụ liên quan",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "C",
+    "explanation": "Người có quyền lợi và nghĩa vụ liên quan là đương sự trong vụ án dân sự; bị can và bị cáo thuộc tố tụng hình sự."
+  },
+  {
+    "id": "q569",
+    "chapter": 7,
+    "question": "Quyền khởi kiện vụ án dân sự thuộc về:",
+    "options": {
+      "A": "Bất kỳ cá nhân, tổ chức nào",
+      "B": "Cá nhân, pháp nhân hoặc các chủ thể khác có quyền lợi bị xâm phạm.",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "B",
+    "explanation": "Quyền khởi kiện vụ án dân sự thuộc về cá nhân, pháp nhân hoặc chủ thể khác có quyền và lợi ích hợp pháp bị xâm phạm."
+  },
+  {
+    "id": "q570",
+    "chapter": 7,
+    "question": "Quyền khởi kiện vụ án dân sự thuộc về:",
+    "options": {
+      "A": "Cá nhân, pháp nhân hoặc các chủ thể khác có quyền lợi bị xâm phạm.",
+      "B": "TCXH được khởi kiện một số vụ án dân sự để bảo vệ lợi ích chung.",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Ngoài cá nhân, pháp nhân có quyền lợi bị xâm phạm, tổ chức xã hội cũng có quyền khởi kiện một số vụ án dân sự để bảo vệ lợi ích công cộng, lợi ích chung theo luật định."
+  },
+  {
+    "id": "q571",
+    "chapter": 7,
+    "question": "Khi một vụ án dân sự không có ai khởi kiện, quyền khởi tố vụ án dân sự đó thuộc về:",
+    "options": {
+      "A": "Viện kiểm sát có quyền khởi tố để bảo vệ lợi ích chung.",
+      "B": "Tòa có quyền khởi tố để bảo vệ lợi ích chung.",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Theo Điều 3 Pháp lệnh Thủ tục giải quyết các vụ án dân sự 1989 (bối cảnh câu hỏi), Viện kiểm sát có quyền khởi tố vụ án dân sự để bảo vệ lợi ích chung khi không có ai khởi kiện; Tòa án không có quyền này."
+  },
+  {
+    "id": "q572",
+    "chapter": 7,
+    "question": "Khi một vụ án dân sự không có ai khởi kiện, quyền khởi tố vụ án dân sự đó thuộc về:",
+    "options": {
+      "A": "Viện kiểm sát có quyền khởi tố để bảo vệ lợi ích chung.",
+      "B": "Cơ quan công an có quyền khởi tố để bảo vệ lợi ích",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Theo Điều 3 Pháp lệnh Thủ tục giải quyết các vụ án dân sự 1989 (bối cảnh câu hỏi), Viện kiểm sát có quyền khởi tố vụ án dân sự để bảo vệ lợi ích chung; cơ quan công an không có quyền này."
+  },
+  {
+    "id": "q573",
+    "chapter": 7,
+    "question": "Khi một vụ án dân sự không có ai khởi kiện, quyền khởi tố vụ án dân sự đó thuộc về:",
+    "options": {
+      "A": "Tòa có quyền khởi tố để bảo vệ lợi ích chung.",
+      "B": "Cơ quan công an có quyền khởi tố để bảo vệ lợi ích chung.",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "D",
+    "explanation": "Cả Tòa án và Cơ quan công an đều không có quyền khởi tố vụ án dân sự (theo Pháp lệnh TTGP các vụ án dân sự 1989, thẩm quyền này thuộc về Viện kiểm sát)."
+  },
+  {
+    "id": "q574",
+    "chapter": 7,
+    "question": "Các vụ việc không được hòa giải trong vụ án dân sự:",
+    "options": {
+      "A": "Hủy kết hôn trái pháp luật; đòi bồi thường thiệt hại tài sản của nhà nước.",
+      "B": "Những việc phát sinh từ giao dịch trái pháp luật; những việc xác định công dân mất tích hoặc đã chết.",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Theo pháp luật tố tụng dân sự, các vụ việc hủy kết hôn trái pháp luật, đòi bồi thường thiệt hại tài sản nhà nước, giao dịch trái pháp luật và tuyên bố mất tích/đã chết đều không được hòa giải."
+  },
+  {
+    "id": "q575",
+    "chapter": 7,
+    "question": "Các vụ việc không được hòa giải trong vụ án dân sự:",
+    "options": {
+      "A": "Những việc khiếu nại cơ quan hộ tịch; những việc khiếu nại danh sách cử tri.",
+      "B": "Tranh chấp đất đai khi các bên đã có giấy chứng nhận quyền sử dụng đất",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Những việc khiếu nại cơ quan hộ tịch và khiếu nại danh sách cử tri không được hòa giải; còn tranh chấp đất đai vẫn được phép hòa giải."
+  },
+  {
+    "id": "q576",
+    "chapter": 7,
+    "question": "Trong vụ án dân sự, nếu hòa giải thành, sau 15 ngày mà các bên đương sự không có phản đối thì tòa án ra quyết định công nhận, quyết định này:",
+    "options": {
+      "A": "Có hiệu lực đối với các bên đương sự",
+      "B": "Không có hiệu lực đối với các bên đương sự",
+      "C": "Có thể có hiệu lực hoặc không có hiệu lực đối với các đương sự là tùy từng trường hợp cụ thể.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Theo Pháp lệnh TTGP các vụ án dân sự 1989 (bối cảnh câu hỏi; BLTTDS hiện hành là 7 ngày), quyết định công nhận sự thỏa thuận của đương sự có hiệu lực thi hành đối với các bên đương sự."
+  },
+  {
+    "id": "q577",
+    "chapter": 7,
+    "question": "Trong phiên tòa sơ thẩm vụ án dân sự:",
+    "options": {
+      "A": "Trong bất cứ trường hợp nào, các đương sự có quyền yêu cầu thay đổi các thành viên của hội đồng xét xử, kiểm sát viên, thư ký phiên tòa, người giám định, người phiên dịch;",
+      "B": "Trong bất cứ trường hợp nào, các đương sự không có quyền yêu cầu thay đổi các thành viên của hội đồng xét xử, kiểm sát viên, thư ký phiên tòa, người giám định, người phiên dịch;",
+      "C": "Trong những trường hợp nhất định theo quy định của pháp luật, các đương sự có quyền yêu cầu thay đổi các thành viên của hội đồng xét xử, kiểm sát viên, thư ký phiên tòa, người giám định, người phiên dịch",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "C",
+    "explanation": "Đương sự có quyền yêu cầu thay đổi thành viên HĐXX, kiểm sát viên, thư ký, người giám định, người phiên dịch khi có căn cứ do pháp luật quy định (không phải trong bất cứ trường hợp nào)."
+  },
+  {
+    "id": "q578",
+    "chapter": 7,
+    "question": "Trong vụ án dân sự, người được tòa án triệu tập để làm chứng hoặc cung cấp chứng cứ:",
+    "options": {
+      "A": "Người được triệu tập phải tuân thủ nghiêm chỉnh quyết định của tòa án",
+      "B": "Người được triệu tập không phải tuân thủ quyết định của tòa án nếu thấy điều đó không có lợi cho mình",
+      "C": "Người được triệu tập có thể từ chối việc triệu tập của tòa án trong mọi trường hợp",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Người được Tòa án triệu tập làm chứng hoặc cung cấp chứng cứ có nghĩa vụ chấp hành nghiêm chỉnh quyết định triệu tập của Tòa án."
+  },
+  {
+    "id": "q579",
+    "chapter": 7,
+    "question": "Trong việc nghị án vụ án dân sự:",
+    "options": {
+      "A": "Quyền quyết định bản án, quyết định thuộc về chủ tọa phiên tòa",
+      "B": "Quyền quyết định bản án, quyết định thuộc về thẩm phán",
+      "C": "Quyền quyết định bản án, quyết định thuộc về hội đồng xét xử (thẩm phán và hội thẩm nhân dân)",
+      "D": "Quyền quyết định bản án, quyết định thuộc về hội thẩm nhân dân"
+    },
+    "answer": "C",
+    "explanation": "Khi nghị án, quyền thảo luận và quyết định bản án, quyết định thuộc về tập thể Hội đồng xét xử gồm Thẩm phán và Hội thẩm nhân dân."
+  },
+  {
+    "id": "q580",
+    "chapter": 7,
+    "question": "Trong vụ án dân sự:",
+    "options": {
+      "A": "Tòa án và viện kiểm sát có quyền thực hiện các hoạt động điều tra để làm rõ những tình tiết của vụ án trong bất cứ vụ án nào nếu thấy cần thiết",
+      "B": "Nghiêm cấm tòa án và viện kiểm sát thực hiện các hoạt động điều tra",
+      "C": "Tòa án và viện kiểm sát có quyền thực hiện các hoạt động điều tra chỉ trong một số vụ án do pháp luật quy định để làm rõ những tình tiết của vụ án",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Theo Pháp lệnh Thủ tục giải quyết các vụ án dân sự 1989 (bối cảnh câu hỏi), Tòa án và Viện kiểm sát có quyền tiến hành điều tra, xác minh những tình tiết của vụ án khi xét thấy cần thiết."
+  },
+  {
+    "id": "q581",
+    "chapter": 7,
+    "question": "Trong vụ án dân sự, sau khi tuyên án:",
+    "options": {
+      "A": "Chủ tọa phiên tòa có nghĩa vụ giải thích cho các đương sự quyền kháng cáo của họ.",
+      "B": "Chủ tọa phiên tòa không có nghĩa vụ giải thích cho các đương sự quyền kháng cáo của họ.",
+      "C": "Chủ tọa phiên tòa có nghĩa vụ giải thích cho các đương sự quyền kháng cáo của họ chỉ trong một số vụ án theo quy định của pháp luật.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Sau khi tuyên án, chủ tọa phiên tòa có nghĩa vụ giải thích cho các đương sự biết quyền kháng cáo và thời hạn kháng cáo theo luật định."
+  },
+  {
+    "id": "q582",
+    "chapter": 7,
+    "question": "Bản án, quyết định của vụ án dân sự:",
+    "options": {
+      "A": "Được quyết định theo đa số tương đối (trên 50%)",
+      "B": "Được quy định theo đa số tuyệt đối (trên 2/3)",
+      "C": "Phải được tất cả các thành viên của hội đồng xét xử chấp thuận",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Khi nghị án, Hội đồng xét xử quyết định bản án, quyết định theo nguyên tắc đa số tương đối (quá nửa số thành viên Hội đồng xét xử)."
+  },
+  {
+    "id": "q583",
+    "chapter": 7,
+    "question": "Thủ tục phúc thẩm dân sự là thủ tục của tố tụng dân sự, trong đó tòa án cấp trên xét lại:",
+    "options": {
+      "A": "Các bản án, quyết định chưa có hiệu lực pháp luật của tòa án cấp dưới bị kháng cáo, kháng nghị",
+      "B": "Các bản án, quyết định đã có hiệu lực pháp luật của tòa án cấp dưới bị kháng cáo, kháng nghị",
+      "C": "Các bản án, quyết định chưa có hiệu lực pháp luật, đã có hiệu lực pháp luật của tòa án cấp dưới bị kháng cáo kháng nghị",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Phúc thẩm dân sự là việc Tòa án cấp trên trực tiếp xét xử lại bản án, quyết định sơ thẩm chưa có hiệu lực pháp luật của Tòa án cấp dưới bị kháng cáo hoặc kháng nghị."
+  },
+  {
+    "id": "q584",
+    "chapter": 7,
+    "question": "Về phạm vi xét xử của phiên tòa phúc thẩm vụ án dân sự:",
+    "options": {
+      "A": "Tòa án cấp phúc thẩm xem xét nội dung kháng cáo, kháng nghị đối với bản án, quyết định đã có hiệu lực pháp luật",
+      "B": "Tòa án cấp phúc thẩm xem xét những phần khác của bản án, quyết định đã có hiệu lực pháp luật có nội dung liên quan đến kháng cáo, kháng nghị.",
+      "C": "Tòa án cấp phúc thẩm xem xét toàn bộ bản án, quyết định đã có hiệu lực pháp luật",
+      "D": "Cả A và B đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Tòa án cấp phúc thẩm chỉ xem xét phần bản án, quyết định bị kháng cáo, kháng nghị và các phần khác có liên quan đến nội dung kháng cáo, kháng nghị (lưu ý đề ghi nhầm 'đã có hiệu lực' thay vì 'chưa có hiệu lực')."
+  },
+  {
+    "id": "q585",
+    "chapter": 7,
+    "question": "Người có quyền kháng cáo bản án, quyết định chưa có hiệu lực pháp luật theo thủ tục phúc thẩm vụ án dân sự:",
+    "options": {
+      "A": "Các đương sự",
+      "B": "Bất kỳ tổ chức, cá nhân nào nếu muốn",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Quyền kháng cáo bản án, quyết định sơ thẩm chưa có hiệu lực pháp luật thuộc về các đương sự trong vụ án, không phải bất kỳ cá nhân, tổ chức nào."
+  },
+  {
+    "id": "q586",
+    "chapter": 7,
+    "question": "Người có quyền kháng cáo bản án, quyết định chưa có hiệu lực pháp luật theo thủ tục phúc thẩm vụ án dân sự:",
+    "options": {
+      "A": "Người đại diện của đương sự",
+      "B": "Bất kỳ tổ chức, cá nhân nào nếu muốn",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Người đại diện hợp pháp của đương sự có quyền kháng cáo bản án, quyết định sơ thẩm chưa có hiệu lực pháp luật để bảo vệ quyền lợi cho đương sự."
+  },
+  {
+    "id": "q587",
+    "chapter": 7,
+    "question": "Người có quyền kháng cáo bản án, quyết định chưa có hiệu lực pháp luật theo thủ tục phúc thẩm vụ án dân sự:",
+    "options": {
+      "A": "Các đương sự",
+      "B": "Người đại diện của đương sự",
+      "C": "TCXH khởi kiện vì lợi ích chung.",
+      "D": "Cả A, B và C đều đúng."
+    },
+    "answer": "D",
+    "explanation": "Các đương sự, người đại diện của đương sự và tổ chức xã hội khởi kiện vì lợi ích chung đều có quyền kháng cáo theo thủ tục phúc thẩm."
+  },
+  {
+    "id": "q588",
+    "chapter": 7,
+    "question": "Người có thẩm quyền kháng nghị bản án, quyết định đã có hiệu lực pháp luật theo thủ tục phúc thẩm vụ án dân sự:",
+    "options": {
+      "A": "Tất cả tòa án các cấp và viện kiểm sát các cấp",
+      "B": "Viện kiểm sát cùng cấp hoặc trên một cấp với tòa án đã xét xử sơ thẩm",
+      "C": "Tòa án nhân dân tối cao và Viện kiểm sát nhân dân tối cao",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "B",
+    "explanation": "Viện kiểm sát cùng cấp và Viện kiểm sát cấp trên trực tiếp có thẩm quyền kháng nghị theo thủ tục phúc thẩm đối với bản án, quyết định sơ thẩm chưa có hiệu lực pháp luật (đề ghi nhầm 'đã có hiệu lực')."
+  },
+  {
+    "id": "q589",
+    "chapter": 7,
+    "question": "Trước và trong phiên tòa phúc thẩm vụ án dân sự:",
+    "options": {
+      "A": "Người kháng cáo, kháng nghị có quyền sửa đổi nội dung kháng cáo, kháng nghị hoặc rút kháng cáo, kháng nghị.",
+      "B": "Người kháng cáo, kháng nghị không có quyền sửa đổi nội dung kháng cáo, kháng nghị hoặc rút kháng cáo, kháng nghị.",
+      "C": "Người kháng cáo, kháng nghị chỉ có quyền sửa đổi nội dung kháng cáo, kháng nghị hoặc rút kháng cáo, kháng nghị khi được hội đồng xét xử cho phép.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Trước khi mở phiên tòa hoặc tại phiên tòa phúc thẩm, người kháng cáo, Viện kiểm sát kháng nghị có quyền thay đổi, bổ sung hoặc rút kháng cáo, kháng nghị."
+  },
+  {
+    "id": "q590",
+    "chapter": 7,
+    "question": "Khi giải quyết vụ án theo thủ tục phúc thẩm, tòa án có quyền:",
+    "options": {
+      "A": "Giữ nguyên bản án, quyết định",
+      "B": "Sửa bản án, quyết định",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Khi xét xử phúc thẩm, Hội đồng xét xử có quyền giữ nguyên hoặc sửa bản án, quyết định sơ thẩm."
+  },
+  {
+    "id": "q591",
+    "chapter": 7,
+    "question": "Khi giải quyết vụ án theo thủ tục phúc thẩm, tòa án có quyền:",
+    "options": {
+      "A": "Hủy bản án, quyết định để xét xử lại",
+      "B": "Tạm đình chỉ hoặc đình chỉ việc giải quyết vụ án",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Khi giải quyết vụ án theo thủ tục phúc thẩm, Tòa án có quyền hủy bản án, quyết định sơ thẩm để xét xử lại, hoặc tạm đình chỉ, đình chỉ việc giải quyết vụ án."
+  },
+  {
+    "id": "q592",
+    "chapter": 7,
+    "question": "Hiệu lực của bản án, quyết định phúc thẩm của vụ án dân sự:",
+    "options": {
+      "A": "Bản án, quyết định phúc thẩm là chung thẩm, có hiệu lực thi hành ngay.",
+      "B": "Bản án, quyết định phúc thẩm là chung thẩm, có hiệu lực thi hành sau 15 ngày",
+      "C": "Bản án, quyết định phúc thẩm là chung thẩm, có hiệu lực thi hành sau 30 ngày",
+      "D": "Bản án, quyết định phúc thẩm là chung thẩm, có hiệu lực thi hành sau 60 ngày"
+    },
+    "answer": "A",
+    "explanation": "Bản án, quyết định phúc thẩm của Tòa án là bản án chung thẩm và có hiệu lực pháp luật thi hành ngay kể từ ngày tuyên án."
+  },
+  {
+    "id": "q593",
+    "chapter": 7,
+    "question": "Khi bản án, quyết định của phiên tòa phúc thẩm vụ án dân sự có hiệu lực:",
+    "options": {
+      "A": "Các đương sự có quyền kháng cáo bản án, quyết định đã có hiệu lực pháp luật",
+      "B": "Các đương sự không có quyền kháng cáo bản án, quyết định đã có hiệu lực pháp luật",
+      "C": "Các đương sự chỉ có quyền kháng cáo bản án, quyết định đã có hiệu lực pháp luật khi tòa án đã xét xử phúc thẩm cho phép",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "B",
+    "explanation": "Bản án, quyết định phúc thẩm đã có hiệu lực pháp luật nên đương sự không có quyền kháng cáo nữa (chỉ có thể đề nghị xem xét theo thủ tục giám đốc thẩm hoặc tái thẩm nếu có căn cứ)."
+  },
+  {
+    "id": "q594",
+    "chapter": 5,
+    "question": "Đối tượng điều chỉnh của ngành luật nhà nước (ngành luật hiến pháp), là những QHXH:",
+    "options": {
+      "A": "Liên quan đến nguồn gốc của quyền lực nhà nước, bản chất của nhà nước.",
+      "B": "Liên quan đến nguyên tắc tổ chức và hoạt động của các cơ quan, các tổ chức, các cá nhân thực hiện quyền lực nhà nước.",
+      "C": "Liên quan đến việc xác định mối quan hệ giữa nhà nước và công dân, tức là quan hệ về quyền và nghĩa vụ giữa chúng với nhau, và mức độ tham gia của nhân dân vào việc tổ chức nhà nước.",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Đối tượng điều chỉnh của ngành luật Hiến pháp là các quan hệ xã hội cơ bản nhất về nguồn gốc quyền lực nhà nước, tổ chức bộ máy nhà nước và mối quan hệ giữa Nhà nước với công dân."
+  },
+  {
+    "id": "q595",
+    "chapter": 5,
+    "question": "Phương pháp điều chỉnh của ngành luật nhà nước (ngành luật hiến pháp):",
+    "options": {
+      "A": "Phương pháp định nghĩa",
+      "B": "Phương pháp bắt buộc",
+      "C": "Phương pháp quyền uy",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Ngành luật Hiến pháp sử dụng các phương pháp điều chỉnh đặc thù gồm phương pháp định nghĩa, phương pháp bắt buộc và phương pháp quyền uy."
+  },
+  {
+    "id": "q596",
+    "chapter": 5,
+    "question": "Chủ thể của ngành luật nhà nước (ngành luật hiến pháp):",
+    "options": {
+      "A": "Nhân dân, nhà nước, dân tộc, tập thể ưu tú, một nhóm người khó xác định, một đơn vị hành chính lãnh thổ, hay một cá nhân không có quốc tịch… - là những khái niệm chung nhất.",
+      "B": "Những con người cụ thể",
+      "C": "Những cơ quan, tổ chức cụ thể",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Chủ thể của ngành luật Hiến pháp rất rộng, bao gồm các chủ thể chung (nhân dân, nhà nước, dân tộc, đơn vị hành chính lãnh thổ), các cơ quan, tổ chức cụ thể và cá nhân cụ thể."
+  },
+  {
+    "id": "q597",
+    "chapter": 5,
+    "question": "Nguồn của ngành luật nhà nước (ngành luật hiến pháp):",
+    "options": {
+      "A": "Hiến pháp là nguồn duy nhất của ngành luật nhà nước",
+      "B": "Ngoài Hiến pháp thì các đạo luật về tổ chức bộ máy nhà nước cũng là nguồn của ngành luật nhà nước",
+      "C": "Ngoài Hiến pháp và các đạo luật về tổ chức bộ máy nhà nước thì các nghị quyết của ĐCS cũng là nguồn của ngành luật nhà nước",
+      "D": ""
+    },
+    "answer": "B",
+    "explanation": "Nguồn của ngành luật Hiến pháp không chỉ có Hiến pháp mà còn gồm các đạo luật về tổ chức bộ máy nhà nước; nghị quyết của Đảng không phải là nguồn pháp luật."
+  },
+  {
+    "id": "q598",
+    "chapter": 6,
+    "question": "Đâu là nguồn của ngành luật hành chính:",
+    "options": {
+      "A": "Các quy định của Hiến pháp điều chỉnh những QHXH mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các cơ quan quản lý nhà nước.",
+      "B": "Các đạo luật điều chỉnh những QHXH mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các cơ quan quản lý nhà nước.",
+      "C": "Các văn bản dưới luật điều chỉnh những QHXH mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các cơ quan quản lý nhà nước.",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Các quy định của Hiến pháp về quản lý nhà nước là nguồn của ngành luật hành chính (lưu ý các đạo luật ở B và văn bản dưới luật ở C cũng là nguồn của luật hành chính nhưng đề gốc bị thiếu phương án D)."
+  },
+  {
+    "id": "q599",
+    "chapter": 6,
+    "question": "Đâu là nguồn của ngành luật hành chính:",
+    "options": {
+      "A": "Các quy định của Hiến pháp điều chỉnh những QHXH mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các cơ quan quản lý nhà nước.",
+      "B": "Các đạo luật điều chỉnh những QHXH mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các cơ quan quản lý nhà nước.",
+      "C": "",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Các quy định của Hiến pháp về quản lý nhà nước là nguồn của ngành luật hành chính (lưu ý phương án B về các đạo luật cũng đúng nhưng đề gốc bị thiếu phương án C)."
+  },
+  {
+    "id": "q600",
+    "chapter": 6,
+    "question": "Đối tượng điều chỉnh của ngành luật hành chính:",
+    "options": {
+      "A": "Những QHXH mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các cơ quan quản lý nhà nước.",
+      "B": "Những QHXH mang tính chất chấp hành và điều hành phát sinh trong hoạt động xây dựng, tổ chức công tác nội bộ của các CQNN khác.",
+      "C": "Những QHXH mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các CQNN khác hoặc các TCXH khi được nhà nước trao quyền thực hiện chức năng quản lý nhà nước.",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Đối tượng điều chỉnh của ngành luật hành chính gồm cả 3 nhóm quan hệ xã hội mang tính chất chấp hành và điều hành nêu tại A, B và C."
+  }
+]

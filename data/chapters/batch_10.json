@@ -1,0 +1,522 @@
+[
+  {
+    "id": "q361",
+    "chapter": 6,
+    "question": "Cá nhân, tổ chức vi phạm hành chính còn có thể bị áp dụng các biện pháp khôi phục pháp luật nào sau đây:",
+    "options": {
+      "A": "Buộc tiêu hủy vật phẩm gây hại cho sức khỏe con người, văn hóa phẩm độc hại.",
+      "B": "Buộc bồi thường thiệt hại do vi phạm hành chính gây ra đến 1.000.000 đồng",
+      "C": "Cả A và B đều đúng",
+      "D": ""
+    },
+    "answer": "C",
+    "explanation": "Theo pháp luật xử lý vi phạm hành chính (Pháp lệnh Xử lý VPHC 2002), ngoài hình thức xử phạt, cá nhân, tổ chức vi phạm còn có thể bị áp dụng các biện pháp khắc phục hậu quả như buộc tiêu hủy vật phẩm độc hại và buộc bồi thường thiệt hại đến 1.000.000 đồng."
+  },
+  {
+    "id": "q362",
+    "chapter": 2,
+    "question": "Phương pháp tự do, tự nguyện cam kết, thỏa thuận là phương pháp điều chỉnh của ngành luật nào:",
+    "options": {
+      "A": "Ngành luật kinh tế",
+      "B": "Ngành luật hôn nhân - gia đình",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Phương pháp bình đẳng, tự do, tự nguyện cam kết, thỏa thuận là phương pháp điều chỉnh chủ yếu trong các quan hệ hợp đồng thuộc ngành luật kinh tế (bên cạnh ngành luật dân sự)."
+  },
+  {
+    "id": "q363",
+    "chapter": 7,
+    "question": "Phương pháp tự do, tự nguyện cam kết, thỏa thuận là phương pháp điều chỉnh của ngành luật nào:",
+    "options": {
+      "A": "Ngành luật dân sự",
+      "B": "Ngành luật lao động",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Phương pháp điều chỉnh đặc trưng của ngành luật dân sự là phương pháp bình đẳng, tự do, tự nguyện cam kết, thỏa thuận và tự chịu trách nhiệm."
+  },
+  {
+    "id": "q364",
+    "chapter": 8,
+    "question": "Khẳng định nào sau đây là không đúng:",
+    "options": {
+      "A": "Hệ thống hình phạt được chia thành hai nhóm: hình phạt chính và hình phạt bổ sung",
+      "B": "Phạt tiền và trục xuất vừa là hình phạt chính, vừa là hình phạt bổ sung",
+      "C": "",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "D",
+    "explanation": "Theo Bộ luật Hình sự, hệ thống hình phạt gồm hình phạt chính và hình phạt bổ sung; trong đó phạt tiền và trục xuất vừa có thể là hình phạt chính vừa có thể là hình phạt bổ sung. Do cả A và B đều đúng nên khẳng định D là không đúng."
+  },
+  {
+    "id": "q365",
+    "chapter": 8,
+    "question": "Khẳng định nào sau đây là không đúng:",
+    "options": {
+      "A": "Hệ thống hình phạt được chia thành hai nhóm: hình phạt chính và hình phạt bổ sung",
+      "B": "Ngoài hệ thống hình phạt, pháp luật hình sự còn quy định thêm các biện pháp tư pháp nhằm mục đích hỗ trợ cho hình phạt",
+      "C": "",
+      "D": ""
+    },
+    "answer": "B",
+    "explanation": "Hệ thống hình phạt chia làm hình phạt chính và hình phạt bổ sung là hoàn toàn chính xác (A đúng). Biện pháp tư pháp không chỉ nhằm hỗ trợ hình phạt mà còn có thể thay thế hình phạt hoặc khắc phục hậu quả tội phạm."
+  },
+  {
+    "id": "q366",
+    "chapter": 8,
+    "question": "Khẳng định nào sau đây là không đúng:",
+    "options": {
+      "A": "Phạt tiền và trục xuất vừa là hình phạt chính, vừa là hình phạt bổ sung",
+      "B": "Ngoài hệ thống hình phạt, pháp luật hình sự còn quy định thêm các biện pháp tư pháp nhằm mục đích hỗ trợ cho hình phạt",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "D",
+    "explanation": "Theo Bộ luật Hình sự, phạt tiền và trục xuất vừa là hình phạt chính vừa là hình phạt bổ sung, và ngoài hệ thống hình phạt còn có các biện pháp tư pháp. Do cả A và B đều đúng nên khẳng định D là không đúng."
+  },
+  {
+    "id": "q367",
+    "chapter": 4,
+    "question": "Loại vi phạm pháp luật nào gây hậu quả lớn nhất cho xã hội:",
+    "options": {
+      "A": "Vi phạm hình sự",
+      "B": "Vi phạm hành chính",
+      "C": "Vi phạm dân sự",
+      "D": "Vi phạm kỹ luật"
+    },
+    "answer": "A",
+    "explanation": "Vi phạm hình sự (tội phạm) là hành vi nguy hiểm cho xã hội ở mức độ cao nhất, gây hậu quả lớn nhất và phải chịu trách nhiệm hình sự nghiêm khắc nhất."
+  },
+  {
+    "id": "q368",
+    "chapter": 2,
+    "question": "HTPL nào sau đây là HTPL thành văn:",
+    "options": {
+      "A": "HTPL Anh - Mỹ",
+      "B": "HTPL châu Âu lục địa",
+      "C": "HTPL XHCN",
+      "D": "Cả B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Hệ thống pháp luật châu Âu lục địa (Civil Law) và hệ thống pháp luật XHCN đều là hệ thống pháp luật thành văn, coi trọng nguồn văn bản quy phạm pháp luật."
+  },
+  {
+    "id": "q369",
+    "chapter": 2,
+    "question": "HTPL nào sau đây là HTPL không thành văn:",
+    "options": {
+      "A": "HTPL Anh - Mỹ",
+      "B": "HTPL châu Âu lục địa",
+      "C": "HTPL XHCN",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "A",
+    "explanation": "Hệ thống pháp luật Anh - Mỹ (Common Law) là hệ thống pháp luật không thành văn điển hình, trong đó án lệ (tiền lệ pháp) giữ vai trò nguồn luật chủ yếu."
+  },
+  {
+    "id": "q370",
+    "chapter": 5,
+    "question": "Bản án sơ thẩm của tòa án nhân dân có hiệu lực thi hành khi:",
+    "options": {
+      "A": "Ngay khi tòa tuyên án.",
+      "B": "Sau 15 ngày kể từ ngày tòa tuyên án nếu người bị kết án, các đương sự, người có quyền lợi và nghĩa vụ liên quan không kháng cáo, viện kiểm sát và tòa án có thẩm quyền không kháng nghị.",
+      "C": "Sau 30 ngày kể từ ngày tòa tuyên án.",
+      "D": "Sau 1 năm kể từ ngày tòa tuyên án."
+    },
+    "answer": "B",
+    "explanation": "Bản án sơ thẩm có hiệu lực pháp luật sau thời hạn kháng cáo, kháng nghị (15 ngày kể từ ngày tuyên án) nếu không bị kháng cáo, kháng nghị theo thủ tục phúc thẩm."
+  },
+  {
+    "id": "q371",
+    "chapter": 5,
+    "question": "Bản án phúc thẩm của tòa án nhân dân có hiệu lực thi hành khi:",
+    "options": {
+      "A": "Ngay sau khi tòa tuyên án.",
+      "B": "Sau 15 ngày kể từ ngày tòa tuyên án.",
+      "C": "Sau 30 ngày kể từ ngày tòa tuyên án.",
+      "D": "Sau một năm kể từ ngày tòa tuyên án"
+    },
+    "answer": "A",
+    "explanation": "Theo pháp luật tố tụng, bản án phúc thẩm của Tòa án nhân dân có hiệu lực pháp luật ngay kể từ ngày tuyên án."
+  },
+  {
+    "id": "q372",
+    "chapter": 3,
+    "question": "Đặc điểm của VBPL cụ thể - cá biệt là:",
+    "options": {
+      "A": "Luôn mang tính chất cụ thể và cá biệt, vì được ban hành chỉ để giải quyết những trường hợp cá biệt - cụ thể.",
+      "B": "Chỉ được thực hiện một lần và sẽ chấm dứt hiệu lực khi được thực hiện.",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Văn bản áp dụng pháp luật (văn bản cá biệt) mang tính cá biệt, ban hành để giải quyết vụ việc cụ thể, chỉ áp dụng một lần và chấm dứt hiệu lực sau khi đã thực hiện xong."
+  },
+  {
+    "id": "q373",
+    "chapter": 3,
+    "question": "Đặc điểm của VBPL cụ thể - cá biệt là:",
+    "options": {
+      "A": "Hình thức thể hiện không chỉ là văn bản mà có thể bằng miệng.",
+      "B": "Thông thường được ban hành bằng một thủ tục chặt chẽ và cụ thể, nhưng đôi khi cũng được ban hành chớp nhoáng, không có đầy đủ các bước để giải quyết những công việc khẩn cấp.",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Quyết định áp dụng pháp luật cá biệt thông thường tuân theo trình tự chặt chẽ bằng văn bản, nhưng trong trường hợp khẩn cấp có thể thể hiện bằng miệng hoặc ban hành nhanh để xử lý kịp thời."
+  },
+  {
+    "id": "q374",
+    "chapter": 2,
+    "question": "Đâu không phải là ngành luật trong HTPL Việt Nam:",
+    "options": {
+      "A": "Ngành luật dân sự",
+      "B": "Ngành luật tố tụng dân sự",
+      "C": "Ngành luật doanh nghiệp",
+      "D": "Ngành luật tố tụng hình sự"
+    },
+    "answer": "C",
+    "explanation": "Trong hệ thống pháp luật Việt Nam không có ngành luật doanh nghiệp độc lập; các quy định về doanh nghiệp là một chế định/đạo luật thuộc ngành luật kinh tế."
+  },
+  {
+    "id": "q375",
+    "chapter": 2,
+    "question": "Đâu là ngành luật trong HTPL Việt Nam:",
+    "options": {
+      "A": "Ngành luật hình sự",
+      "B": "Ngành luật an ninh quốc gia",
+      "C": "Ngành luật tố tụng hình sự",
+      "D": "Ngành luật tài chính"
+    },
+    "answer": "A",
+    "explanation": "Ngành luật hình sự là một ngành luật cơ bản trong hệ thống pháp luật Việt Nam (cùng với Luật tố tụng hình sự và Luật tài chính; riêng Luật an ninh quốc gia không phải là ngành luật độc lập)."
+  },
+  {
+    "id": "q376",
+    "chapter": 5,
+    "question": "Chế định \"Chế độ kinh tế\" thuộc ngành luật nào:",
+    "options": {
+      "A": "Ngành luật kinh tế",
+      "B": "Ngành luật tài chính",
+      "C": "Ngành luật lao động",
+      "D": "Ngành luật nhà nước (ngành luật hiến pháp)"
+    },
+    "answer": "D",
+    "explanation": "Chế định \"Chế độ kinh tế\" quy định nền tảng kinh tế của đất nước, được ghi nhận trong Hiến pháp nên thuộc ngành luật nhà nước (ngành luật hiến pháp)."
+  },
+  {
+    "id": "q377",
+    "chapter": 7,
+    "question": "Chế định \"Cá nhân\" thuộc ngành luật nào:",
+    "options": {
+      "A": "Ngành luật lao động",
+      "B": "Ngành luật hành chính",
+      "C": "Ngành luật dân sự",
+      "D": "Ngành luật tố tụng dân sự"
+    },
+    "answer": "C",
+    "explanation": "Chế định \"Cá nhân\" (năng lực pháp luật dân sự, năng lực hành vi dân sự, giám hộ, nơi cư trú...) là một chế định cơ bản thuộc ngành luật dân sự."
+  },
+  {
+    "id": "q378",
+    "chapter": 7,
+    "question": "Chế định \"Thừa kế\" thuộc ngành luật nào:",
+    "options": {
+      "A": "Ngành luật hành chính",
+      "B": "Ngành luật tố tụng hình sự",
+      "C": "Ngành luật quốc tế",
+      "D": "Ngành luật dân sự"
+    },
+    "answer": "D",
+    "explanation": "Chế định \"Thừa kế\" (thừa kế theo di chúc và thừa kế theo pháp luật) được quy định trong Bộ luật Dân sự, thuộc ngành luật dân sự."
+  },
+  {
+    "id": "q379",
+    "chapter": 8,
+    "question": "Chế định \"Giảm thời hạn hoặc miễn chấp hành hình phạt\" thuộc ngành luật nào:",
+    "options": {
+      "A": "Ngành luật hình sự",
+      "B": "Ngành luật tố tụng hình sự",
+      "C": "Ngành luật tố tụng dân sự",
+      "D": "Ngành luật hôn nhân và gia đình"
+    },
+    "answer": "A",
+    "explanation": "Chế định \"Giảm thời hạn hoặc miễn chấp hành hình phạt\" được quy định trực tiếp trong Bộ luật Hình sự nên thuộc ngành luật hình sự."
+  },
+  {
+    "id": "q380",
+    "chapter": 2,
+    "question": "Chế định \"Hòa giải\" thuộc ngành luật nào:",
+    "options": {
+      "A": "Ngành luật hôn nhân và gia đình",
+      "B": "Ngành luật lao động",
+      "C": "Ngành luật tố tụng hình sự",
+      "D": "Ngành luật tố tụng dân sự"
+    },
+    "answer": "D",
+    "explanation": "Hòa giải là chế định đặc trưng, là thủ tục cơ bản trong quá trình giải quyết vụ án dân sự, thuộc ngành luật tố tụng dân sự."
+  },
+  {
+    "id": "q381",
+    "chapter": 2,
+    "question": "Chế định \"Người tham gia tố tụng\" thuộc ngành luật nào:",
+    "options": {
+      "A": "Ngành luật kinh tế",
+      "B": "Ngành luật tố tụng dân sự",
+      "C": "Ngành luật tố tụng hình sự",
+      "D": "Cả B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Chế định \"Người tham gia tố tụng\" đều có mặt trong cả ngành luật tố tụng dân sự (đương sự, người làm chứng...) và ngành luật tố tụng hình sự (bị can, bị cáo, bị hại...)."
+  },
+  {
+    "id": "q382",
+    "chapter": 5,
+    "question": "Theo quy định của Hiến pháp Việt Nam 1992, Hội đồng nhân dân có mấy cấp:",
+    "options": {
+      "A": "2 cấp",
+      "B": "3 cấp",
+      "C": "4 cấp",
+      "D": "5 cấp"
+    },
+    "answer": "B",
+    "explanation": "Theo Hiến pháp 1992, Hội đồng nhân dân được tổ chức ở 3 cấp đơn vị hành chính: cấp tỉnh, cấp huyện và cấp xã."
+  },
+  {
+    "id": "q383",
+    "chapter": 3,
+    "question": "Tuân thủ pháp luật:",
+    "options": {
+      "A": "Không được làm những điều mà pháp luật cấm bằng hành vi thụ động",
+      "B": "Phải làm những điều mà pháp luật bắt buộc bằng hành vi tích cực",
+      "C": "Có quyền thực hiện hay không thực hiện những điều mà pháp luật cho phép",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Tuân thủ pháp luật là hình thức thực hiện pháp luật trong đó các chủ thể kiềm chế, không làm những điều pháp luật cấm (thường thể hiện bằng hành vi thụ động)."
+  },
+  {
+    "id": "q384",
+    "chapter": 1,
+    "question": "Các thuộc tính, dấu hiệu, đặc trưng của CQNN:",
+    "options": {
+      "A": "Là bộ phận cấu thành bộ máy nhà nước, nhưng có tính độc lập tương đối về cơ cấu tổ chức, bao gồm một nhóm công chức được nhà nước giao cho những quyền hạn và nghĩa vụ nhất định.",
+      "B": "Quyền ban hành VBPL mang tính bắt buộc thi hành đối với cá nhân, tổ chức, CQNN có liên quan.",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Cơ quan nhà nước là bộ phận cấu thành bộ máy nhà nước, có tính độc lập tương đối về tổ chức, gồm đội ngũ cán bộ, công chức được trao quyền hạn, nghĩa vụ nhất định (và có thẩm quyền ban hành văn bản pháp luật)."
+  },
+  {
+    "id": "q385",
+    "chapter": 1,
+    "question": "Các thuộc tính, dấu hiệu, đặc trưng không phải là của CQNN:",
+    "options": {
+      "A": "Là bộ phận cấu thành bộ máy nhà nước, nhưng có tính độc lập tương đối về cơ cấu tổ chức, bao gồm một nhóm công chức được nhà nước giao cho những quyền hạn và nghĩa vụ nhất định.",
+      "B": "Mang tính quyền lực nhà nước thể hiện ở thẩm quyền được nhà nước trao.",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Cơ quan nhà nước luôn mang tính quyền lực nhà nước (B đúng). Mô tả ở A chưa thật chính xác vì cơ quan nhà nước có thể do một cá nhân đảm nhiệm (như Chủ tịch nước) hoặc gồm đại biểu dân cử, không nhất thiết chỉ là một nhóm công chức."
+  },
+  {
+    "id": "q386",
+    "chapter": 7,
+    "question": "Giải quyết các tranh chấp dân sự có yếu tố nước ngoài thuộc thẩm quyền của:",
+    "options": {
+      "A": "Toà án nhân dân cấp huyện",
+      "B": "Toà án nhân dân cấp tỉnh",
+      "C": "Cả toà án nhân dân cấp huyện và toà án nhân dân cấp tỉnh",
+      "D": ""
+    },
+    "answer": "B",
+    "explanation": "Theo quy định của Bộ luật Tố tụng dân sự, các tranh chấp dân sự có yếu tố nước ngoài về nguyên tắc thuộc thẩm quyền giải quyết sơ thẩm của Tòa án nhân dân cấp tỉnh."
+  },
+  {
+    "id": "q387",
+    "chapter": 2,
+    "question": "Để phân biệt HTPL và hệ thống VBPL, khẳng định nào sau là đúng:",
+    "options": {
+      "A": "HTPL là cơ cấu bên trong của pháp luật, bao gồm các ngành luật, các phân ngành luật và các chế định pháp luật",
+      "B": "HTPL là khái niệm liên quan đến hình thức biểu hiện bên ngoài của pháp luật, phản ánh tình trạng nguồn của pháp luật.",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Hệ thống pháp luật (HTPL) là cơ cấu bên trong của pháp luật (gồm các ngành luật, chế định pháp luật, quy phạm pháp luật), còn hệ thống VBPL là hình thức biểu hiện bên ngoài."
+  },
+  {
+    "id": "q388",
+    "chapter": 2,
+    "question": "Để phân biệt HTPL và hệ thống VBPL, khẳng định nào sau là đúng:",
+    "options": {
+      "A": "Hệ thống VBPL là khái niệm liên quan đến hình thức biểu hiện bên ngoài của pháp luật, phản ánh tình trạng nguồn của pháp luật.",
+      "B": "Hệ thống VBPL là cơ cấu bên trong của pháp luật, bao gồm các ngành luật, các phân ngành luật và các chế định pháp luật",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Hệ thống văn bản pháp luật (VBPL) là hình thức biểu hiện bên ngoài của pháp luật, phản ánh cấu trúc và thứ bậc hiệu lực của các nguồn pháp luật thành văn."
+  },
+  {
+    "id": "q389",
+    "chapter": 5,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Mỗi bản Hiến pháp Việt Nam được ban hành phản ánh bước ngoặt của một giai đoạn lịch sử xã hội Việt Nam.",
+      "B": "Hiến pháp 1946 và Hiến pháp 1992 mới phản ánh bước ngoặt của giai đoạn lịch sử xã hội Việt Nam.",
+      "C": "Chỉ có Hiến pháp 1946 mới phản ánh bước ngoặt của giai đoạn lịch sử xã hội Việt Nam.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Các bản Hiến pháp Việt Nam (1946, 1959, 1980, 1992, 2013) đều ra đời gắn liền với những bước ngoặt lịch sử quan trọng của cách mạng và xã hội Việt Nam."
+  },
+  {
+    "id": "q390",
+    "chapter": 3,
+    "question": "Nhận định nào sau đây là đúng:",
+    "options": {
+      "A": "VBPL cá biệt được áp dụng nhiều lần và hiệu lực tồn tại lâu dài",
+      "B": "VBPL cá biệt được áp dụng nhiều lần và hiệu lực của nó chấm dứt ngay khi được áp dụng",
+      "C": "VBPL cá biệt được áp dụng một lần và hiệu lực tồn tại lâu dài",
+      "D": "VBPL cá biệt được áp dụng một lần và sẽ chấm dứt hiệu lực ngay sau khi được áp dụng"
+    },
+    "answer": "D",
+    "explanation": "Văn bản pháp luật cá biệt (văn bản áp dụng pháp luật) chỉ được áp dụng một lần đối với đối tượng, vụ việc cụ thể và chấm dứt hiệu lực ngay sau khi được thực hiện xong."
+  },
+  {
+    "id": "q391",
+    "chapter": 1,
+    "question": "Cơ sở kinh tế của nhà nước XHCN là:",
+    "options": {
+      "A": "Chế độ sở hữu của giai cấp thống trị đối với tư liệu sản xuất và nô lệ.",
+      "B": "Chế độ sở hữu của giai cấp thống trị đối với tư liệu sản xuất mà chủ yếu là ruộng đất.",
+      "C": "Quan hệ sản xuất dựa trên chế độ tư hữu về tư liệu sản xuất và bóc lột giá trị thặng dư.",
+      "D": "Quan hệ sản xuất dựa trên chế độ công hữu về tư liệu sản xuất."
+    },
+    "answer": "D",
+    "explanation": "Cơ sở kinh tế của nhà nước XHCN là quan hệ sản xuất XHCN dựa trên chế độ công hữu về tư liệu sản xuất chủ yếu (A là chủ nô, B là phong kiến, C là tư sản)."
+  },
+  {
+    "id": "q392",
+    "chapter": 1,
+    "question": "Cơ sở kinh tế, cơ cấu xã hội của chế độ cộng sản nguyên thuỷ:",
+    "options": {
+      "A": "Cơ sở kinh tế là chế độ sở hữu chung về tư liệu sản xuất và sản phẩm lao động.",
+      "B": "Cơ cấu xã hội là một tổ chức tự quản với hệ thống quản lý là Hội đồng thị tộc và tù trưởng.",
+      "C": "Cả A và B đều đúng",
+      "D": ""
+    },
+    "answer": "C",
+    "explanation": "Xã hội cộng sản nguyên thủy có cơ sở kinh tế là sở hữu chung về tư liệu sản xuất và sản phẩm lao động; tổ chức xã hội theo chế độ thị tộc tự quản (Hội đồng thị tộc, tù trưởng)."
+  },
+  {
+    "id": "q393",
+    "chapter": 1,
+    "question": "Cơ sở kinh tế, cơ cấu xã hội của chế độ cộng sản nguyên thuỷ:",
+    "options": {
+      "A": "Cơ sở kinh tế là một tổ chức tự quản với hệ thống quản lý là Hội đồng thị tộc và tù trưởng.",
+      "B": "Cơ cấu xã hội là chế độ sở hữu chung về tư liệu sản xuất và sản phẩm lao động.",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "D",
+    "explanation": "Cả A và B đều bị đảo ngược khái niệm: sở hữu chung là cơ sở kinh tế, còn tổ chức tự quản (Hội đồng thị tộc, tù trưởng) mới là cơ cấu xã hội của chế độ cộng sản nguyên thủy."
+  },
+  {
+    "id": "q394",
+    "chapter": 5,
+    "question": "Khái niệm nào sau đây được dùng để chỉ cơ quan hành chính nhà nước cao nhất:",
+    "options": {
+      "A": "Chính phủ",
+      "B": "Hội đồng bộ trưởng",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Theo Hiến pháp Việt Nam (1992, 2013), Chính phủ là cơ quan hành chính nhà nước cao nhất của nước CHXHCN Việt Nam (trước đây theo Hiến pháp 1980 gọi là Hội đồng Bộ trưởng)."
+  },
+  {
+    "id": "q395",
+    "chapter": 5,
+    "question": "Khái niệm nào sau đây được dùng để chỉ cơ quan hành chính nhà nước cao nhất:",
+    "options": {
+      "A": "Hội đồng chính phủ",
+      "B": "Nội các",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Hội đồng Chính phủ là tên gọi cơ quan hành chính nhà nước cao nhất theo Hiến pháp 1959 của Việt Nam (ở một số quốc gia theo thể chế đại nghị còn gọi là Nội các)."
+  },
+  {
+    "id": "q396",
+    "chapter": 1,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Hạ viện là cơ quan lập pháp đại diện cho toàn liên bang",
+      "B": "Hạ viện là cơ quan lập pháp đại diện cho các bang nơi các nghị sĩ được bầu ra",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Trong nhà nước liên bang, nghị viện thường có 2 viện: Hạ viện đại diện cho dân cư của toàn liên bang, còn Thượng viện đại diện cho các bang thành viên."
+  },
+  {
+    "id": "q397",
+    "chapter": 1,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Thượng viện là cơ quan lập pháp đại diện cho toàn liên bang",
+      "B": "Thượng viện là cơ quan lập pháp đại diện cho các bang nơi các nghị sĩ được bầu ra",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "B",
+    "explanation": "Trong cơ cấu nghị viện lưỡng viện của nhà nước liên bang, Thượng viện là viện đại diện cho lợi ích của các bang (chủ thể liên bang) nơi các nghị sĩ được bầu ra."
+  },
+  {
+    "id": "q398",
+    "chapter": 3,
+    "question": "Quyết định ADPL:",
+    "options": {
+      "A": "Có những tên gọi (hình thức pháp lý nhất định) theo quy định của pháp luật.",
+      "B": "Không có tên gọi (hình thức pháp lý nhất định).",
+      "C": "Có thể có hoặc không có tên gọi (hình thức pháp lý nhất định) tuỳ theo từng trường hợp cụ thể.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Quyết định áp dụng pháp luật (văn bản áp dụng pháp luật) phải được ban hành theo đúng trình tự, thủ tục và mang hình thức pháp lý (tên gọi như Quyết định, Bản án, Lệnh...) do pháp luật quy định."
+  },
+  {
+    "id": "q399",
+    "chapter": 3,
+    "question": "Thực hiện quyết định ADPL:",
+    "options": {
+      "A": "Các đối tượng có liên quan có trách nhiệm thi hành quyết định",
+      "B": "Cơ quan ban hành cũng như những cơ quan có liên quan có trách nhiệm bảo đảm việc thi hành.",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Khi quyết định áp dụng pháp luật có hiệu lực, các đối tượng liên quan có nghĩa vụ thi hành, đồng thời cơ quan ban hành và cơ quan hữu quan có trách nhiệm tổ chức, kiểm tra, bảo đảm việc thi hành."
+  },
+  {
+    "id": "q400",
+    "chapter": 2,
+    "question": "VBPL chủ đạo là văn bản:",
+    "options": {
+      "A": "Chứa đựng những QPPL",
+      "B": "Quy định những chủ trương, đường lối, chính sách, nhiệm vụ chung quan trọng",
+      "C": "Được ban hành để giải quyết những vụ việc cá biệt, cụ thể",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "B",
+    "explanation": "Văn bản pháp luật chủ đạo là văn bản do cơ quan nhà nước có thẩm quyền ban hành nhằm đề ra những chủ trương, đường lối, chính sách, mục tiêu, nhiệm vụ chung quan trọng."
+  }
+]

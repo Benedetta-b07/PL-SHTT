@@ -1,0 +1,522 @@
+[
+  {
+    "id": "q601",
+    "chapter": 6,
+    "question": "Đối tượng điều chỉnh của ngành luật hành chính:",
+    "options": {
+      "A": "Những QHXH mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các cơ quan quản lý nhà nước.",
+      "B": "Những QHXH mang tính chất chấp hành và điều hành phát sinh trong hoạt động xây dựng, tổ chức công tác nội bộ của các CQNN khác.",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Theo Luật Hành chính, đối tượng điều chỉnh bao gồm các quan hệ xã hội mang tính chấp hành - điều hành phát sinh trong hoạt động của cơ quan quản lý nhà nước và trong công tác tổ chức nội bộ của các cơ quan nhà nước khác."
+  },
+  {
+    "id": "q602",
+    "chapter": 6,
+    "question": "Phương pháp điều chỉnh của ngành luật hành chính:",
+    "options": {
+      "A": "Phương pháp mệnh lệnh - phục tùng",
+      "B": "Phương pháp quyền uy - phục tùng",
+      "C": "Phương pháp bình đẳng, thỏa thuận",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "A",
+    "explanation": "Phương pháp điều chỉnh đặc trưng của ngành luật hành chính là phương pháp mệnh lệnh - phục tùng, xuất phát từ tính chất quyền lực nhà nước trong quản lý hành chính."
+  },
+  {
+    "id": "q603",
+    "chapter": 6,
+    "question": "Chủ thể của ngành luật hành chính:",
+    "options": {
+      "A": "Mọi CQNN, những người có chức vụ cũng như mọi cán bộ, công chức, viên chức",
+      "B": "TCXH, cơ quan xã hội",
+      "C": "Công dân, người nước ngoài và người không quốc tịch",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Chủ thể của quan hệ pháp luật hành chính rất đa dạng, bao gồm cơ quan nhà nước, cán bộ, công chức, viên chức, tổ chức xã hội, công dân, người nước ngoài và người không quốc tịch."
+  },
+  {
+    "id": "q604",
+    "chapter": 6,
+    "question": "Chủ thể của ngành luật hành chính:",
+    "options": {
+      "A": "Mọi CQNN, những người có chức vụ cũng như mọi cán bộ, công chức, viên chức",
+      "B": "Công dân, người nước ngoài và người không quốc tịch",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Cả cơ quan nhà nước, cán bộ, công chức, viên chức lẫn công dân, người nước ngoài, người không quốc tịch đều là chủ thể của ngành luật hành chính."
+  },
+  {
+    "id": "q605",
+    "chapter": 6,
+    "question": "Chủ thể của ngành luật hành chính:",
+    "options": {
+      "A": "Mọi CQNN, những người có chức vụ cũng như mọi cán bộ, công chức, viên chức",
+      "B": "TCXH, cơ quan xã hội",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Cả cơ quan nhà nước, cán bộ, công chức, viên chức lẫn tổ chức xã hội, cơ quan xã hội đều là chủ thể của ngành luật hành chính."
+  },
+  {
+    "id": "q606",
+    "chapter": 6,
+    "question": "Tính chất của phương pháp mệnh lệnh - phục tùng trong ngành luật hành chính:",
+    "options": {
+      "A": "Hoạt động quản lý, hoạt động chấp hành - điều hành mang bản chất là tính quyền uy.",
+      "B": "Các bên tham gia quan hệ có địa vị không bình đẳng với nhau về ý chí: một bên đưa ra lệnh, bên kia phải phục tùng.",
+      "C": "Bảo đảm sự bình đẳng, quyền tự định đoạt về mặt pháp lý giữa các chủ thể. Truy cứu trách nhiệm tài sản của những người có hành vi gây thiệt hại cho người.",
+      "D": "Cả A và B đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Phương pháp mệnh lệnh - phục tùng mang tính quyền uy và thể hiện địa vị không bình đẳng về ý chí giữa các bên (một bên ra lệnh, bên kia phục tùng); phương án C là đặc trưng của luật dân sự."
+  },
+  {
+    "id": "q607",
+    "chapter": 6,
+    "question": "Tính chất của phương pháp mệnh lệnh - phục tùng trong ngành luật hành chính:",
+    "options": {
+      "A": "Hoạt động quản lý, hoạt động chấp hành - điều hành mang bản chất là tính quyền uy.",
+      "B": "Các bên tham gia quan hệ có địa vị không bình đẳng với nhau về ý chí: một bên đưa ra lệnh, bên kia phải phục tùng.",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Cả A và B đều nêu đúng tính chất của phương pháp mệnh lệnh - phục tùng trong quản lý hành chính nhà nước."
+  },
+  {
+    "id": "q608",
+    "chapter": 6,
+    "question": "Tính chất của phương pháp mệnh lệnh - phục tùng trong ngành luật hành chính:",
+    "options": {
+      "A": "Hoạt động quản lý, hoạt động chấp hành - điều hành mang bản chất là tính quyền uy.",
+      "B": "Bảo đảm sự bình đẳng, quyền tự định đoạt về mặt pháp lý giữa các chủ thể. Truy cứu trách nhiệm tài sản của những người có hành vi gây thiệt hại cho người.",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Hoạt động chấp hành - điều hành trong luật hành chính mang bản chất tính quyền uy; phương án B thuộc tính chất phương pháp bình đẳng, thỏa thuận của luật dân sự."
+  },
+  {
+    "id": "q609",
+    "chapter": 6,
+    "question": "Tính chất của phương pháp mệnh lệnh - phục tùng trong ngành luật hành chính:",
+    "options": {
+      "A": "Các bên tham gia quan hệ có địa vị không bình đẳng với nhau về ý chí: một bên đưa ra lệnh, bên kia phải phục tùng.",
+      "B": "Bảo đảm sự bình đẳng, quyền tự định đoạt về mặt pháp lý giữa các chủ thể. Truy cứu trách nhiệm tài sản của những người có hành vi gây thiệt hại cho người.",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Trong phương pháp mệnh lệnh - phục tùng, các bên có địa vị không bình đẳng về ý chí; phương án B thuộc đặc trưng của ngành luật dân sự."
+  },
+  {
+    "id": "q610",
+    "chapter": 7,
+    "question": "Tính chất của phương pháp bình đẳng thỏa thuận trong ngành luật dân sự:",
+    "options": {
+      "A": "Hoạt động quản lý, hoạt động chấp hành - điều hành mang bản chất là tính quyền uy.",
+      "B": "Các bên tham gia quan hệ có địa vị không bình đẳng với nhau về ý chí: một bên đưa ra lệnh, bên kia phải phục tùng.",
+      "C": "Bảo đảm sự bình đẳng, quyền tự định đoạt về mặt pháp lý giữa các chủ thể. Truy cứu trách nhiệm tài sản của những người có hành vi gây thiệt hại cho người.",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "C",
+    "explanation": "Phương pháp điều chỉnh của ngành luật dân sự là bình đẳng, thỏa thuận, bảo đảm quyền tự định đoạt về mặt pháp lý và truy cứu trách nhiệm tài sản đối với hành vi gây thiệt hại."
+  },
+  {
+    "id": "q611",
+    "chapter": 6,
+    "question": "Chủ thể quản lý nhà nước:",
+    "options": {
+      "A": "Mọi CQNN, những người có chức vụ cũng như mọi cán bộ, công chức, viên chức",
+      "B": "TCXH, cơ quan xã hội",
+      "C": "Công dân, người nước ngoài và người không quốc tịch",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "A",
+    "explanation": "Chủ thể quản lý nhà nước là các cơ quan nhà nước, người có chức vụ và cán bộ, công chức, viên chức được trao thẩm quyền quản lý; tổ chức xã hội và cá nhân về nguyên tắc là đối tượng quản lý."
+  },
+  {
+    "id": "q612",
+    "chapter": 6,
+    "question": "Chủ thể quản lý nhà nước:",
+    "options": {
+      "A": "Mọi CQNN, những người có chức vụ cũng như mọi cán bộ, công chức, viên chức",
+      "B": "TCXH, cơ quan xã hội",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Chủ thể quản lý nhà nước là các cơ quan nhà nước, người có chức vụ và cán bộ, công chức, viên chức; tổ chức xã hội chỉ thực hiện quản lý khi được Nhà nước trao quyền cụ thể."
+  },
+  {
+    "id": "q613",
+    "chapter": 6,
+    "question": "Chủ thể quản lý nhà nước:",
+    "options": {
+      "A": "TCXH, cơ quan xã hội",
+      "B": "Công dân, người nước ngoài và người không quốc tịch",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "D",
+    "explanation": "Tổ chức xã hội, công dân, người nước ngoài và người không quốc tịch về nguyên tắc là đối tượng quản lý nhà nước, không phải chủ thể quản lý nhà nước."
+  },
+  {
+    "id": "q614",
+    "chapter": 6,
+    "question": "Về xử lý vi phạm hành chính, khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Tịch thu tang vật, phương tiện được sử dụng để thực hiện vi phạm hành chính trong mọi trường hợp",
+      "B": "Tịch thu tang vật, phương tiện được sử dụng để thực hiện vi phạm hành chính nếu có giá trị trên 1.000.000đ",
+      "C": "Không tich thu tang vật, phương tiện bị cá nhân, tổ chức vi phạm hành chính chiếm đoạt, mà trả lại cho chủ sở hữu hoặc người quản lý hợp pháp.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "C",
+    "explanation": "Theo Luật Xử lý vi phạm hành chính, tang vật, phương tiện bị cá nhân, tổ chức vi phạm chiếm đoạt, sử dụng trái phép thì không bị tịch thu mà trả lại cho chủ sở hữu hoặc người quản lý hợp pháp."
+  },
+  {
+    "id": "q615",
+    "chapter": 6,
+    "question": "Nhận định nào sau đây là đúng:",
+    "options": {
+      "A": "Khiếu kiện của công dân, tổ chức, cơ quan đối với các hành vi hành chính, các quyết định hành chính được giải quyết theo con đường hành chính bởi chính các cơ quan hành chính là không độc lập và không khách quan",
+      "B": "Khiếu kiện của công dân, tổ chức, cơ quan đối với các hành vi hành chính, các quyết định hành chính được giải quyết theo con đường hành chính bởi chính các cơ quan hành chính là công bằng, độc lập và khách quan",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Việc giải quyết khiếu kiện hành chính bằng con đường hành chính do chính các cơ quan hành chính thực hiện nên thiếu tính độc lập và khó bảo đảm khách quan tuyệt đối."
+  },
+  {
+    "id": "q616",
+    "chapter": 6,
+    "question": "Khiếu kiện của công dân, tổ chức, cơ quan đối với các hành vi hành chính, các quyết định hành chính được giải quyết theo con đường hành chính bởi chính các cơ quan hành chính là không độc lập và không khách quan, bởi vì:",
+    "options": {
+      "A": "Các cơ quan giải quyết khiếu kiện hành chính đều thuộc hệ thống các cơ quan hành chính nhà nước",
+      "B": "Các cơ quan giải quyết khiếu kiện hành chính đồng thời là người thực hiện hoạt động quản lý hành chính nhà nước",
+      "C": "Các cơ quan giải quyết khiếu kiện hành chính đồng thời là người ban hành các quyết định quyết định (văn bản) quản lý hành chính nhà nước",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Các cơ quan giải quyết khiếu nại hành chính đều thuộc hệ thống cơ quan hành chính, vừa quản lý vừa ban hành quyết định hành chính nên cả A, B và C đều đúng."
+  },
+  {
+    "id": "q617",
+    "chapter": 6,
+    "question": "Khiếu kiện của công dân, tổ chức, cơ quan đối với các hành vi hành chính, các quyết định hành chính được giải quyết theo con đường hành chính bởi chính các cơ quan hành chính là không độc lập và không khách quan, bởi vì:",
+    "options": {
+      "A": "Các cơ quan giải quyết khiếu kiện hành chính đều thuộc hệ thống các cơ quan hành chính nhà nước",
+      "B": "Các cơ quan giải quyết khiếu kiện hành chính đồng thời là người thực hiện hoạt động quản lý hành chính nhà nước",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Cả A và B đều là nguyên nhân khiến việc giải quyết khiếu kiện theo con đường hành chính không bảo đảm tính độc lập, khách quan."
+  },
+  {
+    "id": "q618",
+    "chapter": 6,
+    "question": "Khiếu kiện của công dân, tổ chức, cơ quan đối với các hành vi hành chính, các quyết định hành chính có thể được giải quyết theo con đường:",
+    "options": {
+      "A": "Hành chính bởi chính các cơ quan hành chính",
+      "B": "Khởi kiện ra tòa án hành chính",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Cá nhân, cơ quan, tổ chức có thể bảo vệ quyền lợi đối với quyết định, hành vi hành chính bằng cách khiếu nại theo con đường hành chính hoặc khởi kiện vụ án hành chính tại Tòa án."
+  },
+  {
+    "id": "q619",
+    "chapter": 6,
+    "question": "Khiếu kiện của công dân, tổ chức, cơ quan đối với các hành vi hành chính, các quyết định hành chính được giải quyết theo con đường khởi kiện ra tòa án hành chính là đảm bảo tính độc lập, khách quan trong việc xét xử, bởi vì:",
+    "options": {
+      "A": "Tòa án nói chung và tòa hành chính nói riêng hoạt động độc lập và chỉ tuân theo pháp luật",
+      "B": "Việc giải quyết các khiếu kiện của công dân, tổ chức, cơ quan đối với các hành vi hành chính, các quyết định hành chính tại các cơ quan hành chính là không khách quan.",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Theo Hiến pháp và Luật Tố tụng hành chính, khi xét xử, Tòa án (Thẩm phán và Hội thẩm) hoạt động độc lập và chỉ tuân theo pháp luật, từ đó bảo đảm tính độc lập, khách quan."
+  },
+  {
+    "id": "q620",
+    "chapter": 6,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Đương sự có thể khởi kiện vụ án hành chính một cách trực tiếp mà không cần phải thông qua thủ tục khiếu nại hành chính",
+      "B": "Đương sự có chỉ thể khởi kiện vụ án hành chính khi đã thực hiện thủ tục khiếu nại hành chính mà không đồng ý với quyết định giải quyết khiếu nại hành chính",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Theo Luật Tố tụng hành chính, cá nhân, cơ quan, tổ chức có quyền khởi kiện trực tiếp vụ án hành chính tại Tòa án mà không bắt buộc phải qua thủ tục khiếu nại hành chính trước."
+  },
+  {
+    "id": "q621",
+    "chapter": 8,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Chỉ có ngành luật hình sự mới quy định tội phạm và hình phạt",
+      "B": "Chỉ có ngành luật tố tụng hình sự mới quy định tội phạm và hình phạt",
+      "C": "Cả ngành luật hình sự và ngành luật tố tụng hình sự đều quy định tội phạm và hình phạt",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Theo nguyên tắc pháp chế hình sự, chỉ ngành luật hình sự mới có chức năng xác định hành vi nào là tội phạm và quy định hình phạt tương ứng."
+  },
+  {
+    "id": "q622",
+    "chapter": 8,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Quốc hội có thẩm quyền quy định tội phạm và hình phạt trong Bộ luật hình sự",
+      "B": "Tòa án nhân dân tối cao có thẩm quyền quy định tội phạm và hình phạt",
+      "C": "Chính phủ có thẩm quyền quy định tội phạm và hình phạt",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "A",
+    "explanation": "Quốc hội là cơ quan duy nhất có thẩm quyền ban hành Bộ luật Hình sự để quy định về tội phạm và hình phạt."
+  },
+  {
+    "id": "q623",
+    "chapter": 8,
+    "question": "Đối tượng điều chỉnh của ngành luật hình sự:",
+    "options": {
+      "A": "Những QHXH phát sinh giữa nhà nước và người pham tội khi người này thực hiện một hành vi mà nhà nước quy định là tội phạm.",
+      "B": "Những QHXH phát sinh giữa nhà nước với tất cả các cá nhân công dân, người nước ngoài, người không quốc tịch",
+      "C": "Những QHXH phát sinh giữa nhà nước với tất cả các cơ quan, tổ chức, cá nhân công dân, người nước ngoài, người không quốc tịch",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "A",
+    "explanation": "Đối tượng điều chỉnh của ngành luật hình sự là quan hệ xã hội phát sinh giữa Nhà nước và người phạm tội khi người này thực hiện hành vi được quy định là tội phạm."
+  },
+  {
+    "id": "q624",
+    "chapter": 8,
+    "question": "Phương pháp điều chỉnh của ngành luật hình sự:",
+    "options": {
+      "A": "Phương pháp quyền uy - phục tùng",
+      "B": "Phương pháp bình đẳng thỏa thuận",
+      "C": "Kết hợp phương pháp quyền uy và phương pháp bình đẳng thỏa thuận",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Phương pháp điều chỉnh của ngành luật hình sự là phương pháp quyền uy - phục tùng, thể hiện quyền lực cưỡng chế nghiêm khắc của Nhà nước đối với người phạm tội."
+  },
+  {
+    "id": "q625",
+    "chapter": 8,
+    "question": "Nguồn của ngành luật hình sự :",
+    "options": {
+      "A": "Bộ luật hình sự là nguồn duy nhất của ngành luật hình sự",
+      "B": "Ngoài Bộ luật hình sự thì các đạo luật khác cũng là nguồn của ngành luật hình sự",
+      "C": "Ngoài Bộ luật hình sự và các đạo luật thì các văn bản dưới luật cũng là nguồn của ngành luật hình sự",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Bộ luật Hình sự là nguồn duy nhất của ngành luật hình sự quy định về tội phạm và hình phạt."
+  },
+  {
+    "id": "q626",
+    "chapter": 8,
+    "question": "Chủ thể của ngành luật hình sự:",
+    "options": {
+      "A": "Nhà nước và người pham tội khi người này thực hiện một hành vi mà nhà nước quy định là tội phạm.",
+      "B": "Nhà nước và tất cả các cá nhân công dân, người nước ngoài, người không quốc tịch",
+      "C": "Nhà nước và tất cả các cơ quan, tổ chức, cá nhân công dân, người nước ngoài, người không quốc tịch",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "A",
+    "explanation": "Chủ thể của quan hệ pháp luật hình sự gồm hai bên là Nhà nước và người phạm tội (người thực hiện hành vi bị Bộ luật Hình sự quy định là tội phạm)."
+  },
+  {
+    "id": "q627",
+    "chapter": 8,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Trách nhiệm hình sự chỉ áp dụng đối với cá nhân thực hiện hành vi phạm tội",
+      "B": "Trách nhiệm hình sự chỉ áp dụng đối với tổ chức thực hiện hành vi phạm tội",
+      "C": "Trách nhiệm hình sự vừa áp dụng đối với cá nhân, vừa áp dụng đối với tổ chức có hành vi phạm tội",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Theo ngữ cảnh Bộ luật Hình sự 1999 của bộ đề, trách nhiệm hình sự chỉ áp dụng đối với cá nhân phạm tội (lưu ý: Bộ luật Hình sự 2015 hiện hành bổ sung thêm pháp nhân thương mại, không phải mọi tổ chức nói chung)."
+  },
+  {
+    "id": "q628",
+    "chapter": 8,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Trách nhiệm hình sự là trách nhiệm thuộc về cá nhân người phạm tội, phải do chính họ gánh chịu một cách trực tiếp, chứ không thể chuyển hay ủy thác cho người khác.",
+      "B": "Trách nhiệm hình sự là trách nhiệm thuộc về cá nhân người phạm tội, họ có thể chuyển hay ủy thác cho người khác thực hiện",
+      "C": "Trách nhiệm hình sự là trách nhiệm thuộc về cá nhân người phạm tội, họ có thể chuyển hay ủy thác cho người khác thực hiện khi được tòa án đã xét xử cho phép.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Trách nhiệm hình sự mang tính cá nhân hóa tuyệt đối, do chính người phạm tội trực tiếp gánh chịu và không thể chuyển giao hay ủy thác cho người khác."
+  },
+  {
+    "id": "q629",
+    "chapter": 8,
+    "question": "Những dấu hiệu cơ bản của tội phạm:",
+    "options": {
+      "A": "Là hành vi; Tính nguy hiểm cho xã hội; Tính phải chịu hình phạt",
+      "B": "Tính có lỗi của tội phạm; Tính trái pháp luật hình sự",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Tội phạm có các dấu hiệu cơ bản gồm: là hành vi nguy hiểm cho xã hội, có lỗi, trái pháp luật hình sự và phải chịu hình phạt."
+  },
+  {
+    "id": "q630",
+    "chapter": 8,
+    "question": "Tội phạm hình sự được chia thành:",
+    "options": {
+      "A": "3 loại",
+      "B": "4 loại",
+      "C": "5 loại",
+      "D": "6 loại"
+    },
+    "answer": "B",
+    "explanation": "Theo Bộ luật Hình sự, căn cứ vào tính chất và mức độ nguy hiểm cho xã hội, tội phạm được phân thành 4 loại."
+  },
+  {
+    "id": "q631",
+    "chapter": 8,
+    "question": "Tội phạm hình sự được chia thành:",
+    "options": {
+      "A": "Tội phạm nghiêm trọng và tội phạm đặc biệt nghiêm trọng",
+      "B": "Tội phạm ít nghiêm trọng và tội phạm nghiêm trọng",
+      "C": "Tội phạm ít nghiêm trọng, tội phạm nghiêm trọng và tội phạm rất nghiêm trọng",
+      "D": "Tội phạm ít nghiêm trọng, tội phạm nghiêm trọng, tội phạm rất nghiêm trọng và tội phạm đặc biệt nghiêm trọng"
+    },
+    "answer": "D",
+    "explanation": "4 loại tội phạm theo Bộ luật Hình sự gồm: tội phạm ít nghiêm trọng, tội phạm nghiêm trọng, tội phạm rất nghiêm trọng và tội phạm đặc biệt nghiêm trọng."
+  },
+  {
+    "id": "q632",
+    "chapter": 8,
+    "question": "Khung hình phạt tương ứng với các mức độ phạm tội:",
+    "options": {
+      "A": "Tội phạm ít nghiêm trọng có khung hình phạt nhỏ hơn hoặc bằng 3 năm",
+      "B": "Tội phạm nghiêm trọng có khung hình phạt nhỏ hơn hoặc bằng 3 năm",
+      "C": "Tội phạm rất nghiêm trọng có khung hình phạt nhỏ hơn hoặc bằng 3 năm",
+      "D": "Tội phạm đặc biệt nghiêm trọng có khung hình phạt nhỏ hơn hoặc bằng 3 năm"
+    },
+    "answer": "A",
+    "explanation": "Theo Bộ luật Hình sự, tội phạm ít nghiêm trọng có mức cao nhất của khung hình phạt đến 3 năm tù (hoặc phạt tiền, phạt cải tạo không giam giữ)."
+  },
+  {
+    "id": "q633",
+    "chapter": 8,
+    "question": "Khung hình phạt tương ứng với các mức độ phạm tội:",
+    "options": {
+      "A": "Tội phạm ít nghiêm trọng có khung hình phạt nhỏ hơn hoặc bằng 7 năm",
+      "B": "Tội phạm nghiêm trọng có khung hình phạt nhỏ hơn hoặc bằng 7 năm",
+      "C": "Tội phạm rất nghiêm trọng có khung hình phạt nhỏ hơn hoặc bằng 7 năm",
+      "D": "Tội phạm đặc biệt nghiêm trọng có khung hình phạt nhỏ hơn hoặc bằng 7 năm"
+    },
+    "answer": "B",
+    "explanation": "Theo Bộ luật Hình sự, tội phạm nghiêm trọng có mức cao nhất của khung hình phạt từ trên 3 năm tù đến 7 năm tù."
+  },
+  {
+    "id": "q634",
+    "chapter": 8,
+    "question": "Khung hình phạt tương ứng với các mức độ phạm tội:",
+    "options": {
+      "A": "Tội phạm ít nghiêm trọng có khung hình phạt nhỏ hơn hoặc bằng 15 năm",
+      "B": "Tội phạm nghiêm trọng có khung hình phạt nhỏ hơn hoặc bằng 15 năm",
+      "C": "Tội phạm rất nghiêm trọng có khung hình phạt nhỏ hơn hoặc bằng 15 năm",
+      "D": "Tội phạm đặc biệt nghiêm trọng có khung hình phạt nhỏ hơn hoặc bằng 15 năm"
+    },
+    "answer": "C",
+    "explanation": "Theo Bộ luật Hình sự, tội phạm rất nghiêm trọng có mức cao nhất của khung hình phạt từ trên 7 năm tù đến 15 năm tù."
+  },
+  {
+    "id": "q635",
+    "chapter": 8,
+    "question": "Khung hình phạt tương ứng với các mức độ phạm tội:",
+    "options": {
+      "A": "Tội phạm ít nghiêm trọng có khung hình phạt trên 15 năm tù, chung thân hoặc tử hình",
+      "B": "Tội phạm nghiêm trọng có khung hình phạt trên 15 năm tù, chung thân hoặc tử hình",
+      "C": "Tội phạm rất nghiêm trọng có khung hình phạt trên 15 năm tù, chung thân hoặc tử hình",
+      "D": "Tội phạm đặc biệt nghiêm trọng có khung hình phạt trên 15 năm tù, chung thân hoặc tử hình"
+    },
+    "answer": "D",
+    "explanation": "Theo Bộ luật Hình sự, tội phạm đặc biệt nghiêm trọng có mức cao nhất của khung hình phạt trên 15 năm tù, tù chung thân hoặc tử hình."
+  },
+  {
+    "id": "q636",
+    "chapter": 8,
+    "question": "Trong trách nhiệm hình sự, xét về độ tuổi:",
+    "options": {
+      "A": "Người từ đủ 12 tuổi phải chịu trách nhiệm hình sự về mọi tội phạm",
+      "B": "Người từ đủ 14 tuổi phải chịu trách nhiệm hình sự về mọi tội phạm",
+      "C": "Người từ đủ 16 tuổi phải chịu trách nhiệm hình sự về mọi tội phạm",
+      "D": "Người từđủ 18 tuổi phải chịu trách nhiệm hình sự về mọi tội phạm"
+    },
+    "answer": "C",
+    "explanation": "Theo Điều 12 Bộ luật Hình sự, người từ đủ 16 tuổi trở lên phải chịu trách nhiệm hình sự về mọi tội phạm (trừ những tội phạm mà Bộ luật có quy định khác)."
+  },
+  {
+    "id": "q637",
+    "chapter": 8,
+    "question": "Trong trách nhiệm hình sự, xét về độ tuổi:",
+    "options": {
+      "A": "Người từ đủ 12 tuổi đến dưới 14 tuổi chỉ phải chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng do cố ý hoặc tội phạm đặc biệt nghiêm trọng",
+      "B": "Người từ đủ 14 tuổi đến dưới 16 tuổi chỉ phải chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng do cố ý hoặc tội phạm đặc biệt nghiêm trọng",
+      "C": "Người từ đủ 16 tuổi đến dưới 18 tuổi chỉ phải chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng do cố ý hoặc tội phạm đặc biệt nghiêm trọng",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "B",
+    "explanation": "Theo Điều 12 Bộ luật Hình sự 1999 (và tinh thần Bộ luật Hình sự 2015 đối với một số tội danh cụ thể), người từ đủ 14 tuổi đến dưới 16 tuổi chỉ chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng do cố ý hoặc tội phạm đặc biệt nghiêm trọng."
+  },
+  {
+    "id": "q638",
+    "chapter": 8,
+    "question": "Hình phạt cao nhất đối với người từ đủ 14 tuổi đến dưới 16 tuổi thực hiện hành vi phạm tội:",
+    "options": {
+      "A": "12 năm",
+      "B": "20 năm",
+      "C": "Tù chung thân",
+      "D": "Tử hình"
+    },
+    "answer": "A",
+    "explanation": "Theo Bộ luật Hình sự (Điều 74 BLHS 1999; Điều 101 BLHS 2015), mức hình phạt tù cao nhất áp dụng đối với người từ đủ 14 tuổi đến dưới 16 tuổi phạm tội là không quá 12 năm tù."
+  },
+  {
+    "id": "q639",
+    "chapter": 8,
+    "question": "Hình phạt cao nhất đối với người từ đủ 14 tuổi đến dưới 16 tuổi thực hiện hành vi phạm tội:",
+    "options": {
+      "A": "20 năm",
+      "B": "Tù chung thân",
+      "C": "Tử hình",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "D",
+    "explanation": "Mức hình phạt cao nhất đối với người từ đủ 14 tuổi đến dưới 16 tuổi phạm tội là 12 năm tù, không áp dụng 20 năm tù, tù chung thân hay tử hình nên cả A, B và C đều sai."
+  },
+  {
+    "id": "q640",
+    "chapter": 8,
+    "question": "Hình phạt cao nhất đối với người từ đủ 16 tuổi đến dưới 18 tuổi thực hiện hành vi phạm tội:",
+    "options": {
+      "A": "18 năm",
+      "B": "20 năm",
+      "C": "Tù chung thân",
+      "D": "Tử hình"
+    },
+    "answer": "A",
+    "explanation": "Theo Bộ luật Hình sự (Điều 74 BLHS 1999; Điều 101 BLHS 2015), mức hình phạt tù cao nhất đối với người từ đủ 16 tuổi đến dưới 18 tuổi phạm tội là không quá 18 năm tù."
+  }
+]

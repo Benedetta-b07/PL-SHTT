@@ -1,0 +1,522 @@
+[
+  {
+    "id": "q121",
+    "chapter": 1,
+    "question": "Nhà nước phong kiến Việt Nam giai đoạn 1802 - 1945 (Triều đình Nhà Nguyễn) là nhà nước có hình thức chính thể:",
+    "options": {
+      "A": "Nhà nước cộng hòa",
+      "B": "Nhà nước quân chủ hạn chế",
+      "C": "Nhà nước quân chủ tuyệt đối",
+      "D": "Nhà nước cộng hòa quý tộc"
+    },
+    "answer": "C",
+    "explanation": "Triều đình Nhà Nguyễn (1802–1945) là nhà nước phong kiến với toàn bộ quyền lực tối cao tập trung trong tay nhà vua theo chế độ truyền ngôi, tức chính thể quân chủ tuyệt đối."
+  },
+  {
+    "id": "q122",
+    "chapter": 1,
+    "question": "Nhà nước cộng hòa là nhà nước:",
+    "options": {
+      "A": "Quyền lực nhà nước tối cao thuộc về một tập thể và được hình thành theo phương thức thừa kế.",
+      "B": "Quyền lực nhà nước tối cao thuộc về người đứng đầu nhà nước và được hình thành do bầu cử.",
+      "C": "Quyền lực nhà nước tối cao thuộc về một cơ quan tập thể được bầu ra trong thời hạn nhất định.",
+      "D": "Quyền lực nhà nước tối cao thuộc về một người do truyền ngôi và một cơ quan tập thể được hình thành do bầu cử trong một thời hạn nhất định."
+    },
+    "answer": "C",
+    "explanation": "Chính thể cộng hòa là hình thức tổ chức nhà nước trong đó quyền lực nhà nước tối cao thuộc về một cơ quan đại diện tập thể được bầu ra trong một thời hạn nhất định (nhiệm kỳ)."
+  },
+  {
+    "id": "q123",
+    "chapter": 5,
+    "question": "Tên gọi nào không phải là tên gọi bộ của bộ máy quản lý hành chính của Nhà nước CHXHCN Việt Nam hiện nay:",
+    "options": {
+      "A": "Bộ pháp luật",
+      "B": "Bộ nông nghiệp",
+      "C": "Bộ tài nguyên",
+      "D": "Cả A, B và C"
+    },
+    "answer": "D",
+    "explanation": "Trong cơ cấu Chính phủ Việt Nam không tồn tại các tên gọi \"Bộ pháp luật\" (thực tế là Bộ Tư pháp), \"Bộ nông nghiệp\" hay \"Bộ tài nguyên\" đứng riêng lẻ."
+  },
+  {
+    "id": "q124",
+    "chapter": 5,
+    "question": "Tên gọi nào là tên gọi bộ của bộ máy quản lý hành chính của Nhà nước CHXHCN Việt Nam hiện nay:",
+    "options": {
+      "A": "Bộ thương binh và xã hội",
+      "B": "Bộ thanh, thiếu niên và nhi đồng",
+      "C": "Bộ văn hóa, thể thao và du lịch",
+      "D": "Bộ hợp tác quốc tế"
+    },
+    "answer": "C",
+    "explanation": "Bộ Văn hóa, Thể thao và Du lịch là một Bộ chính thức trong cơ cấu tổ chức của Chính phủ nước CHXHCN Việt Nam; các tên gọi còn lại không tồn tại."
+  },
+  {
+    "id": "q125",
+    "chapter": 1,
+    "question": "Cùng với sự xuất hiện, tồn tại và phát triển của nhà nước, chức năng và nhiệm vụ của nhà nước:",
+    "options": {
+      "A": "Không bao giờ thay đổi, không bao giờ mất đi cũng không bao giờ phát triển thêm trong một kiểu nhà nước nhất định.",
+      "B": "Không bao giờ thay đổi, không bao giờ mất đi cũng không bao giờ phát triển thêm qua các kiểu nhà nước khác nhau.",
+      "C": "Luôn luôn có sự thay đổi, phát triển qua các kiểu nhà nước khác nhau.",
+      "D": "Chỉ có sự thay đổi, phát triển trong một kiểu nhà nước nhất định."
+    },
+    "answer": "C",
+    "explanation": "Chức năng và nhiệm vụ của nhà nước mang tính lịch sử, luôn vận động, thay đổi và phát triển phù hợp với điều kiện kinh tế - xã hội qua các kiểu nhà nước khác nhau."
+  },
+  {
+    "id": "q126",
+    "chapter": 1,
+    "question": "Phương pháp cai trị phản dân chủ trong chế độ chính trị tồn tại trong:",
+    "options": {
+      "A": "Kiểu nhà nước chủ nô",
+      "B": "Kiểu nhà nước phong kiến",
+      "C": "Kiểu nhà nước tư sản",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Phương pháp cai trị phản dân chủ (độc tài, chuyên chế, phát xít) đều từng tồn tại trong cả kiểu nhà nước chủ nô, phong kiến và tư sản."
+  },
+  {
+    "id": "q127",
+    "chapter": 2,
+    "question": "Văn bản nào có hiệu lực cao nhất trong trong số các loại văn bản sau của HTPL Việt Nam:",
+    "options": {
+      "A": "Quyết định",
+      "B": "Nghị định",
+      "C": "Thông tư",
+      "D": "Chỉ thị"
+    },
+    "answer": "B",
+    "explanation": "Trong hệ thống VBQPPL Việt Nam, Nghị định do Chính phủ ban hành có hiệu lực pháp lý cao hơn Quyết định của Thủ tướng Chính phủ, Thông tư của Bộ trưởng và Chỉ thị."
+  },
+  {
+    "id": "q128",
+    "chapter": 5,
+    "question": "Bộ máy quản lý hành chính của Nhà nước CHXHCN Việt Nam hiện nay có bao nhiêu bộ:",
+    "options": {
+      "A": "14( 3 cơ quan ngang Bộ) Bộ",
+      "B": "17 Bộ",
+      "C": "18( 4 cơ quan ngang Bộ) Bộ",
+      "D": "19 Bộ"
+    },
+    "answer": "A",
+    "explanation": "Theo Nghị quyết số 176/2025/QH15 của Quốc hội khóa XV về cơ cấu tổ chức của Chính phủ (áp dụng từ năm 2025), bộ máy hành chính nhà nước hiện nay gồm 14 Bộ và 3 cơ quan ngang Bộ."
+  },
+  {
+    "id": "q129",
+    "chapter": 2,
+    "question": "Khẳng định nào là đúng:",
+    "options": {
+      "A": "Nguồn của pháp luật nói chung là: VBPL.",
+      "B": "Nguồn của pháp luật nói chung là: VBPL; tập quán pháp.",
+      "C": "Nguồn của pháp luật nói chung là: VBPL; tập quán pháp; và tiền lệ pháp.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "C",
+    "explanation": "Trong lý luận chung về pháp luật, nguồn (hình thức) của pháp luật nói chung gồm 3 loại cơ bản: văn bản quy phạm pháp luật (VBPL), tập quán pháp và tiền lệ pháp."
+  },
+  {
+    "id": "q130",
+    "chapter": 5,
+    "question": "Điều 57 Hiến pháp Việt Nam 1992 quy định: \"Công dân Việt Nam có quyền kinh doanh theo quy định của pháp luật\", nghĩa là:",
+    "options": {
+      "A": "Mọi công dân Việt Nam đều có quyền tự do kinh doanh theo quy định của pháp luật.",
+      "B": "Mọi công dân Việt Nam được quyền tự do kinh doanh theo quy định của pháp luật, trừ cán bộ, công chức.",
+      "C": "Cả A và B đều sai",
+      "D": "Mọi công dân Việt Nam được quyền tự do kinh doanh theo quy định của pháp luật, trừ đảng viên."
+    },
+    "answer": "A",
+    "explanation": "Điều 57 Hiến pháp năm 1992 ghi nhận quyền tự do kinh doanh chung của mọi công dân Việt Nam theo quy định của pháp luật (các điều kiện, hạn chế cụ thể do luật chuyên ngành quy định)."
+  },
+  {
+    "id": "q131",
+    "chapter": 5,
+    "question": "Theo quy định của Hiến pháp Việt Nam 1992, cơ quan nào sau đây có quyền lập hiến và lập pháp:",
+    "options": {
+      "A": "Chủ tịch nước",
+      "B": "Quốc hội",
+      "C": "Chính phủ",
+      "D": "Tòa án nhân dân và viện kiểm sát nhân dân"
+    },
+    "answer": "B",
+    "explanation": "Theo Điều 83 Hiến pháp năm 1992 (và Điều 69 Hiến pháp năm 2013), Quốc hội là cơ quan duy nhất có quyền lập hiến và lập pháp."
+  },
+  {
+    "id": "q132",
+    "chapter": 2,
+    "question": "Nhận định nào đúng:",
+    "options": {
+      "A": "Kiểu pháp luật sau bao giờ cũng kế thừa kiểu pháp luật trước",
+      "B": "Kiểu pháp luật sau bao giờ cũng tiến bộ hơn kiểu pháp luật trước",
+      "C": "Kiểu pháp luật sau chỉ tiến bộ hơn kiểu pháp luật trước nhưng không kế thừa kiểu pháp luật trước",
+      "D": "Cả A và B đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Theo quy luật phát triển của các kiểu pháp luật trong lịch sử, kiểu pháp luật sau bao giờ cũng tiến bộ hơn và có sự kế thừa chọn lọc các giá trị của kiểu pháp luật trước."
+  },
+  {
+    "id": "q133",
+    "chapter": 9,
+    "question": "Người lao động có quyền:",
+    "options": {
+      "A": "Tự do lựa chọn việc làm và nơi làm việc",
+      "B": "Lựa chọn nghề và nơi học nghề phù hợp",
+      "C": "Làm việc cho nhiều chủ sử dụng lao động nhưng phải đảm bảo các điều kiện đã cam kết, thỏa thuận",
+      "D": "Cả A, B và C"
+    },
+    "answer": "D",
+    "explanation": "Theo Bộ luật Lao động Việt Nam, người lao động có quyền tự do lựa chọn việc làm, nơi làm việc, nghề nghiệp, học nghề và có thể làm việc cho nhiều người sử dụng lao động nếu bảo đảm các cam kết."
+  },
+  {
+    "id": "q134",
+    "chapter": 9,
+    "question": "Theo pháp luật lao động Việt Nam, quy định chung về độ tuổi lao động là:",
+    "options": {
+      "A": "Từ đủ 9 tuổi",
+      "B": "Từ đủ 15 tuổi",
+      "C": "Từ đủ 18 tuổi",
+      "D": "Từ đủ 21 tuổi"
+    },
+    "answer": "B",
+    "explanation": "Theo Bộ luật Lao động Việt Nam (Điều 3 BLLĐ 2019), độ tuổi lao động tối thiểu chung của người lao động là từ đủ 15 tuổi trở lên."
+  },
+  {
+    "id": "q135",
+    "chapter": 9,
+    "question": "Theo quy định chung của pháp luật lao động Việt Nam, xét về độ tuổi:",
+    "options": {
+      "A": "Người sử dụng lao động và người lao động phải từ đủ 15 tuổi.",
+      "B": "Người sử dụng lao động và người lao động phải từ đủ 18 tuổi",
+      "C": "Người sử dụng lao động và người lao động phải từ đủ 21 tuổi",
+      "D": "Người sử dụng lao động phải từ đủ 18 tuổi còn người lao động phải từ đủ 15 tuổi"
+    },
+    "answer": "D",
+    "explanation": "Theo Bộ luật Lao động Việt Nam, người sử dụng lao động là cá nhân phải có năng lực hành vi dân sự đầy đủ (từ đủ 18 tuổi trở lên), còn người lao động có độ tuổi tối thiểu chung là từ đủ 15 tuổi."
+  },
+  {
+    "id": "q136",
+    "chapter": 1,
+    "question": "Khẳng định nào đúng:",
+    "options": {
+      "A": "Bản chất của nhà nước sẽ quyết định chức năng, nhiệm vụ của nhà nước.",
+      "B": "Nhiệm vụ cơ bản của nhà nước là cơ sở để xác định số lượng, nội dung, hình thức thực hiện các chức năng của nhà nước.",
+      "C": "Chức năng nhà nước là phương tiện thực hiện nhiệm vụ cơ bản của nhà nước.",
+      "D": "Cả A, B và C"
+    },
+    "answer": "D",
+    "explanation": "Bản chất nhà nước quyết định chức năng và nhiệm vụ; nhiệm vụ cơ bản là cơ sở xác định chức năng, còn chức năng là phương tiện thực hiện nhiệm vụ cơ bản của nhà nước."
+  },
+  {
+    "id": "q137",
+    "chapter": 5,
+    "question": "Ban chấp hành trung ương ĐCS Việt Nam hiện tại là Ban chấp hành khóa mấy:",
+    "options": {
+      "A": "Khóa 10",
+      "B": "Khóa 11",
+      "C": "Khóa 12",
+      "D": "Khóa 13"
+    },
+    "answer": "D",
+    "explanation": "Đại hội đại biểu toàn quốc lần thứ XIII của Đảng Cộng sản Việt Nam (nhiệm kỳ 2021–2026) đã bầu ra Ban Chấp hành Trung ương Đảng khóa XIII (khóa 13)."
+  },
+  {
+    "id": "q138",
+    "chapter": 5,
+    "question": "Cơ quan nào là cơ quan ngang bộ của bộ máy hành chính Nhà nước CHXHCN Việt Nam hiện nay:",
+    "options": {
+      "A": "Ủy ban thể dục, thể thao",
+      "B": "Ủy ban dân số gia đình và trẻ em",
+      "C": "Văn phòng chính phủ",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "C",
+    "explanation": "Văn phòng Chính phủ là cơ quan ngang bộ trong cơ cấu Chính phủ Việt Nam; còn Ủy ban Thể dục thể thao và Ủy ban Dân số, Gia đình và Trẻ em đã giải thể/chuyển chức năng về các Bộ từ năm 2007."
+  },
+  {
+    "id": "q139",
+    "chapter": 5,
+    "question": "Cơ quan nào là cơ quan hành chính nhà nước cao nhất của nước CHXNCN Việt Nam:",
+    "options": {
+      "A": "Chủ tịch nước",
+      "B": "Chính phủ",
+      "C": "Quốc hội",
+      "D": "Tòa án nhân dân và Viện kiểm sát nhân dân"
+    },
+    "answer": "B",
+    "explanation": "Theo Điều 94 Hiến pháp năm 2013 (và Điều 109 Hiến pháp năm 1992), Chính phủ là cơ quan hành chính nhà nước cao nhất của nước CHXHCN Việt Nam, thực hiện quyền hành pháp."
+  },
+  {
+    "id": "q140",
+    "chapter": 1,
+    "question": "Cùng với sự xuất hiện, tồn tại và phát triển của nhà nước, chức năng và nhiệm vụ của nhà nước:",
+    "options": {
+      "A": "Không bao giờ thay đổi, không bao giờ mất đi cũng không bao giờ phát triển thêm trong một kiểu nhà nước nhất định.",
+      "B": "Không bao giờ thay đổi, không bao giờ mất đi cũng không bao giờ phát triển thêm qua các kiểu nhà nước khác nhau.",
+      "C": "Luôn luôn có sự thay đổi, phát triển qua các kiểu nhà nước khác nhau.",
+      "D": "Chỉ có sự thay đổi, phát triển trong một kiểu nhà nước nhất định."
+    },
+    "answer": "C",
+    "explanation": "Chức năng và nhiệm vụ của nhà nước không bất biến mà luôn thay đổi, phát triển qua các kiểu nhà nước và từng giai đoạn lịch sử khác nhau."
+  },
+  {
+    "id": "q141",
+    "chapter": 2,
+    "question": "Các thuộc tính của pháp luật là:",
+    "options": {
+      "A": "Tính bắt buộc chung (hay tính quy phạm phổ biến)",
+      "B": "Tính xác định chặt chẽ về mặt hình thức",
+      "C": "Tính được đảm bảo thực hiện bằng nhà nước",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Pháp luật có 3 thuộc tính cơ bản: tính quy phạm phổ biến (bắt buộc chung), tính xác định chặt chẽ về mặt hình thức và tính được bảo đảm thực hiện bằng nhà nước."
+  },
+  {
+    "id": "q142",
+    "chapter": 2,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Chỉ có Nhà nước mới có quyền ban hành pháp luật để quản lý xã hội.",
+      "B": "Không chỉ nhà nước mà cả TCXH cũng có quyền ban hành pháp luật.",
+      "C": "TCXH chỉ có quyền ban hành pháp luật khi được nhà nước trao quyền.",
+      "D": "Cả A và C"
+    },
+    "answer": "D",
+    "explanation": "Về nguyên tắc chỉ có Nhà nước mới có quyền ban hành pháp luật; các tổ chức xã hội không tự có quyền này mà chỉ được tham gia ban hành một số VBPL (như nghị quyết liên tịch) khi được Nhà nước trao quyền."
+  },
+  {
+    "id": "q143",
+    "chapter": 1,
+    "question": "Các phương thức ra đời của nhà nước tư sản:",
+    "options": {
+      "A": "Bằng cách mạng tư sản.",
+      "B": "Bằng cách mạng tư sản; bằng thỏa hiệp với giai cấp phong kiến.",
+      "C": "Bằng cách mạng tư sản; bằng thỏa hiệp với giai cấp phong kiến; bằng sự hình thành các nhà nước tư sản vốn là thuộc địa của các nước châu Âu.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "C",
+    "explanation": "Nhà nước tư sản ra đời qua 3 con đường chủ yếu: cách mạng tư sản (như Pháp), thỏa hiệp với giai cấp phong kiến (như Anh, Nhật) và hình thành từ các thuộc địa của châu Âu (như Mỹ, Úc)."
+  },
+  {
+    "id": "q144",
+    "chapter": 5,
+    "question": "Theo quy định của Hiến pháp Việt Nam 1992:",
+    "options": {
+      "A": "Tòa án nhân dân bảo đảm cho công dân thuộc các dân tộc quyền dùng tiếng nói và chữ viết của dân tộc mình trước Tòa án.",
+      "B": "Công dân thuộc các dân tộc thiểu số phải sử dụng tiếng nói và chữ viết là tiếng Việt trước Tòa án.",
+      "C": "Công dân thuộc các dân tộc khác nhau có quyền dùng tiếng nói và chữ viết của dân tộc mình hoặc tiếng Việt trước Tòa án.",
+      "D": "Cả A và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Điều 133 Hiến pháp năm 1992 quy định Tòa án nhân dân bảo đảm cho công dân thuộc các dân tộc quyền dùng tiếng nói và chữ viết của dân tộc mình (hoặc tiếng Việt) trước Tòa án."
+  },
+  {
+    "id": "q145",
+    "chapter": 2,
+    "question": "Theo quan điểm của chủ nghĩa Mác - Lênin, nhà nước và pháp luật là hai hiện tượng xã hội:",
+    "options": {
+      "A": "Cùng phát sinh, phát triển, cùng tồn tại và tiêu vong.",
+      "B": "Luôn luôn phát sinh, phát triển và tồn tại cùng với xã hội loài người",
+      "C": "Nhà nước có thể bị tiêu vong còn pháp luật thì tồn tại mãi mãi",
+      "D": "Pháp luật có thể bị mất đi còn nhà nước thì cùng tồn tại với xã hội loài người"
+    },
+    "answer": "A",
+    "explanation": "Theo quan điểm của chủ nghĩa Mác – Lênin, nhà nước và pháp luật có cùng nguyên nhân ra đời (tư hữu và phân hóa giai cấp), nên cùng phát sinh, phát triển, tồn tại và cùng tiêu vong khi xã hội hết giai cấp."
+  },
+  {
+    "id": "q146",
+    "chapter": 7,
+    "question": "Một doanh nghiệp cụ thể được kinh doanh:",
+    "options": {
+      "A": "Tất cả những ngành nghề mà pháp luật không cấm.",
+      "B": "Tất cả những ngành nghề pháp luật cho phép trong danh mục ngành, nghề kinh tế quốc dân.",
+      "C": "Tất cả những ngành nghề đã đăng ký kinh doanh với nhà nước.",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "C",
+    "explanation": "Trong bối cảnh đề bài phân biệt với doanh nghiệp nói chung, một doanh nghiệp cụ thể hoạt động kinh doanh theo các ngành, nghề đã đăng ký/thông báo với cơ quan đăng ký kinh doanh của Nhà nước."
+  },
+  {
+    "id": "q147",
+    "chapter": 2,
+    "question": "Hiệu lực về không gian của VBQPPL Việt Nam được hiểu là:",
+    "options": {
+      "A": "Khoảng không gian trong phạm vi lãnh thổ Việt Nam trừ đi phần lãnh thổ của đại sứ quán nước ngoài và phần không gian trên tàu bè nước ngoài hoạt động trên lãnh thổ Việt Nam.",
+      "B": "Khoảng không gian trong phạm vi lãnh thổ Việt Nam và phần lãnh thổ trong sứ quán Việt Nam tại nước ngoài, phần không gian trên tàu bè mang quốc tịch Việt Nam đang hoạt động ở nước ngoài.",
+      "C": "Khoảng không gian trong phạm vi lãnh thổ Việt Nam và phần lãnh thổ trong sứ quán Việt Nam tại nước ngoài, phần không gian trên tàu bè mang quốc tịch Việt Nam đang hoạt động ở nước ngoài, nhưng trừ đi phần lãnh thổ của đại sứ quán nước ngoài, phần không gian trên tàu bè nước ngoài hoạt động trên lãnh thổ Việt Nam.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "C",
+    "explanation": "Hiệu lực về không gian của VBQPPL Việt Nam bao gồm lãnh thổ Việt Nam, sứ quán và tàu bè mang quốc tịch Việt Nam ở nước ngoài, trừ khu vực hưởng quyền miễn trừ ngoại giao của đại sứ quán và tàu bè nước ngoài tại Việt Nam."
+  },
+  {
+    "id": "q148",
+    "chapter": 3,
+    "question": "QPPL là cách xử sự do nhà nước quy định để:",
+    "options": {
+      "A": "Áp dụng cho một lần duy nhất và hết hiệu lực sau lần áp dụng đó.",
+      "B": "Áp dụng cho một lần duy nhất và vẫn còn hiệu lực sau lần áp dụng đó.",
+      "C": "Áp dụng cho nhiều lần và vẫn còn hiệu lực sau những lần áp dụng đó.",
+      "D": "Áp dụng cho nhiều lần và hết hiệu lực sau những lần áp dụng đó."
+    },
+    "answer": "C",
+    "explanation": "Quy phạm pháp luật là quy tắc xử sự chung do Nhà nước đặt ra, được áp dụng lặp đi lặp lại nhiều lần đối với nhiều đối tượng và vẫn còn hiệu lực sau những lần áp dụng đó."
+  },
+  {
+    "id": "q149",
+    "chapter": 1,
+    "question": "Khẳng định nào đúng:",
+    "options": {
+      "A": "Bộ máy nhà nước là hệ thống các CQNN từ trung ương đến địa phương.",
+      "B": "Bộ máy nhà nước là hệ thống các CQNN từ trung ương đến địa phương và các tổ chức chính trị - xã hội.",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Bộ máy nhà nước là hệ thống các cơ quan nhà nước từ trung ương đến địa phương; các tổ chức chính trị - xã hội thuộc hệ thống chính trị, không thuộc bộ máy nhà nước."
+  },
+  {
+    "id": "q150",
+    "chapter": 2,
+    "question": "Tính xác định chặt chẽ về mặt hình thức là thuộc tính (đặc trưng) của:",
+    "options": {
+      "A": "Quy phạm đạo đức",
+      "B": "Quy phạm tập quán",
+      "C": "QPPL",
+      "D": "Quy phạm tôn giáo"
+    },
+    "answer": "C",
+    "explanation": "Tính xác định chặt chẽ về mặt hình thức (thể hiện bằng văn bản với ngôn ngữ pháp lý chính xác, đúng thẩm quyền và trình tự) là thuộc tính đặc trưng riêng của quy phạm pháp luật."
+  },
+  {
+    "id": "q151",
+    "chapter": 2,
+    "question": "Đặc điểm của QPPL khác so với quy phạm xã hội thời kỳ CXNT.",
+    "options": {
+      "A": "Thể hiện ý chí của giai cấp thống trị; Nội dung thể hiện quan hệ bất bình đẳng trong xã hội.",
+      "B": "Có tính bắt buộc chung, tính hệ thống và thống nhất cao.",
+      "C": "Được bảo đảm thực hiện bằng nhà nước, chủ yếu bởi sự cưỡng chế.",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Khác với quy phạm xã hội thời cộng sản nguyên thủy, quy phạm pháp luật thể hiện ý chí giai cấp thống trị, có tính bắt buộc chung, tính hệ thống cao và được bảo đảm thực hiện bằng quyền lực nhà nước."
+  },
+  {
+    "id": "q152",
+    "chapter": 2,
+    "question": "Chế định \"Quyền tự do dân chủ của công dân\" và nguyên tắc \"Tự do hợp đồng\" lần đầu tiên được nhà nước nào tuyên bố:",
+    "options": {
+      "A": "Nhà nước chủ nô",
+      "B": "Nhà nước phong kiến",
+      "C": "Nhà nước tư sản",
+      "D": "Nhà nước XHCN"
+    },
+    "answer": "C",
+    "explanation": "Chế định \"Quyền tự do dân chủ của công dân\" và nguyên tắc \"Tự do hợp đồng\" lần đầu tiên trong lịch sử được nhà nước và pháp luật tư sản chính thức tuyên bố."
+  },
+  {
+    "id": "q153",
+    "chapter": 8,
+    "question": "Tòa án nào có quyền xét xử tội phạm và tuyên bản án hình sự:",
+    "options": {
+      "A": "Tòa hình sự",
+      "B": "Tòa hình sự, tòa kinh tế",
+      "C": "Tòa hành chính, tòa hình sự",
+      "D": "Tòa dân sự, tòa hành chính"
+    },
+    "answer": "A",
+    "explanation": "Trong hệ thống các tòa chuyên trách của Tòa án nhân dân, Tòa hình sự là tòa có thẩm quyền xét xử các vụ án hình sự, quyết định về tội phạm và tuyên bản án hình sự."
+  },
+  {
+    "id": "q154",
+    "chapter": 9,
+    "question": "Thỏa ước lao động tập thể là văn bản được ký kết giữa:",
+    "options": {
+      "A": "Người lao động và người sử dụng lao động",
+      "B": "Người sử dụng lao động và đại diện người lao động",
+      "C": "Người lao động và đại diện người lao động",
+      "D": "Cả A, B và C"
+    },
+    "answer": "B",
+    "explanation": "Theo Bộ luật Lao động Việt Nam, thỏa ước lao động tập thể là văn bản thỏa thuận được ký kết giữa người sử dụng lao động và tổ chức đại diện tập thể người lao động."
+  },
+  {
+    "id": "q155",
+    "chapter": 2,
+    "question": "Chức năng của pháp luật:",
+    "options": {
+      "A": "Chức năng lập hiến và lập pháp",
+      "B": "Chức năng giám sát tối cao",
+      "C": "Chức năng điều chỉnh các QHXH",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "C",
+    "explanation": "Chức năng cơ bản của pháp luật gồm điều chỉnh các quan hệ xã hội, bảo vệ các quan hệ xã hội và giáo dục; còn lập hiến, lập pháp và giám sát tối cao là chức năng của Quốc hội."
+  },
+  {
+    "id": "q156",
+    "chapter": 3,
+    "question": "Chủ thể của QHPL là:",
+    "options": {
+      "A": "Bất kỳ cá nhân, tổ chức nào trong một nhà nước.",
+      "B": "Cá nhân, tổ chức được nhà nước công nhận có khả năng tham gia vào các QHPL.",
+      "C": "Cá nhân, tổ chức cụ thể có được những quyền và mang những nghĩa vụ pháp lý nhất định được chỉ ra trong các QHPL cụ thể.",
+      "D": "Cả A, B và C"
+    },
+    "answer": "C",
+    "explanation": "Chủ thể của quan hệ pháp luật là những cá nhân, tổ chức cụ thể có năng lực chủ thể và thực tế tham gia vào một quan hệ pháp luật cụ thể, có quyền và nghĩa vụ pháp lý nhất định trong quan hệ đó."
+  },
+  {
+    "id": "q157",
+    "chapter": 3,
+    "question": "Ở các quốc gia khác nhau:",
+    "options": {
+      "A": "NLPL của các chủ thể pháp luật là khác nhau.",
+      "B": "NLPL của các chủ thể pháp luật là giống nhau.",
+      "C": "NLPL của các chủ thể pháp luật có thể giống nhau, có thể khác nhau.",
+      "D": "Cả A, B và C đều sai"
+    },
+    "answer": "A",
+    "explanation": "Năng lực pháp luật do pháp luật của từng nhà nước quy định căn cứ vào điều kiện kinh tế, chính trị, xã hội riêng nên ở các quốc gia khác nhau, năng lực pháp luật của các chủ thể là khác nhau."
+  },
+  {
+    "id": "q158",
+    "chapter": 3,
+    "question": "Khẳng định nào đúng:",
+    "options": {
+      "A": "QPPL mang tính bắt buộc chung.",
+      "B": "Các quy phạm xã hội không phải là QPPL cũng mang tính bắt buộc chung.",
+      "C": "Các quy phạm xã hội không phải là QPPL cũng mang tính bắt buộc nhưng không mang tính bắt buộc chung.",
+      "D": "Cả A và C"
+    },
+    "answer": "D",
+    "explanation": "Quy phạm pháp luật mang tính bắt buộc chung đối với mọi chủ thể trong phạm vi điều chỉnh; còn các quy phạm xã hội khác chỉ mang tính bắt buộc trong phạm vi thành viên của tổ chức đó."
+  },
+  {
+    "id": "q159",
+    "chapter": 2,
+    "question": "TCXH nào sau đây không được Nhà nước trao quyền ban hành một số VBPL:",
+    "options": {
+      "A": "ĐCS Việt Nam",
+      "B": "Tổng liên đoàn lao động Việt Nam",
+      "C": "Hội liên hiệp phụ nữ Việt Nam",
+      "D": "Đoàn thanh niên cộng sản Hồ Chí Minh"
+    },
+    "answer": "A",
+    "explanation": "Đảng Cộng sản Việt Nam là tổ chức chính trị lãnh đạo Nhà nước và xã hội, các nghị quyết của Đảng không phải VBPL do Nhà nước trao quyền ban hành; còn các tổ chức chính trị - xã hội có thể tham gia ban hành nghị quyết liên tịch theo luật định."
+  },
+  {
+    "id": "q160",
+    "chapter": 3,
+    "question": "NLHV là:",
+    "options": {
+      "A": "Khả năng của chủ thể có được các quyền chủ thể và mang các nghĩa vụ pháp lý mà nhà nước thừa nhận.",
+      "B": "Khả năng của chủ thể được nhà nước thừa nhận, bằng các hành vi của mình thực hiện các quyền chủ thể và nghĩa vụ pháp lý, tham gia vào các QHPL.",
+      "C": "Cả A và B đều đúng.",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "B",
+    "explanation": "Năng lực hành vi là khả năng của chủ thể được Nhà nước thừa nhận, bằng chính hành vi của mình xác lập và thực hiện các quyền chủ thể, nghĩa vụ pháp lý khi tham gia quan hệ pháp luật."
+  }
+]

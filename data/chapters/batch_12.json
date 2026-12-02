@@ -1,0 +1,522 @@
+[
+  {
+    "id": "q441",
+    "chapter": 3,
+    "question": "Phần giả định của QPPL:",
+    "options": {
+      "A": "Bộ phận nêu lên địa điểm, thời gian, chủ thể, các hoàn cảnh, tình huống có thể xảy ra trong thực tế để QPPL có thể áp dụng.",
+      "B": "Bộ phận nêu lên môi trường tác động của QPPL.",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Bộ phận giả định nêu lên chủ thể, thời gian, địa điểm, hoàn cảnh, tình huống thực tế mà quy phạm tác động, tức là xác định môi trường tác động của quy phạm pháp luật."
+  },
+  {
+    "id": "q442",
+    "chapter": 1,
+    "question": "Khẳng định nào đúng:",
+    "options": {
+      "A": "Hình thức chính thể là cách thức tổ chức, trình tự thành lập và quan hệ giữa các cơ quan quyền lực nhà nước tối cao cũng như mức độ tham gia của nhân dân vào việc thiết lập các cơ quan này.",
+      "B": "Hình thức chính thể là sự cấu tạo (tổ chức) nhà nước thành các đơn vị hành chính - lãnh thổ và tính chất quan hệ giữa các bộ phận cấu thành nhà nước với nhau, giữa các CQNN ở trung ương với các CQNN ở địa phương.",
+      "C": "Cả A và B đều đúng",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Hình thức chính thể là cách thức tổ chức, trình tự thành lập các cơ quan quyền lực nhà nước tối cao, mối quan hệ giữa chúng và mức độ tham gia của nhân dân (còn B là khái niệm hình thức cấu trúc)."
+  },
+  {
+    "id": "q443",
+    "chapter": 1,
+    "question": "Khẳng định nào đúng:",
+    "options": {
+      "A": "Hình thức cấu trúc là cách thức tổ chức, trình tự thành lập và quan hệ giữa các cơ quan quyền lực nhà nước tối cao cũng như mức độ tham gia của nhân dân vào việc thiết lập các cơ quan này.",
+      "B": "Hình thức cấu trúc là sự cấu tạo (tổ chức) nhà nước thành các đơn vị hành chính - lãnh thổ và tính chất quan hệ giữa các bộ phận cấu thành nhà nước với nhau, giữa các CQNN ở trung ương với các CQNN ở địa phương.",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "B",
+    "explanation": "Hình thức cấu trúc nhà nước là sự cấu tạo nhà nước thành các đơn vị hành chính - lãnh thổ và xác lập mối quan hệ giữa các cơ quan nhà nước trung ương với địa phương."
+  },
+  {
+    "id": "q444",
+    "chapter": 5,
+    "question": "Khẳng định nào đúng:",
+    "options": {
+      "A": "Hiến pháp là đạo luật nhằm hạn chế quyền lực",
+      "B": "Hiến pháp là đạo luật nhằm mở rộng quyền lực.",
+      "C": "Hiến pháp là đạo luật cơ bản quy định cách thức tổ chức và thực hiện quyền lực nhà nước.",
+      "D": "Cả A và C đều đúng."
+    },
+    "answer": "D",
+    "explanation": "Hiến pháp là đạo luật cơ bản có hiệu lực pháp lý cao nhất, quy định cách thức tổ chức, thực hiện quyền lực nhà nước đồng thời giới hạn quyền lực nhà nước để bảo vệ quyền con người, quyền công dân."
+  },
+  {
+    "id": "q445",
+    "chapter": 5,
+    "question": "Khẳng định nào đúng:",
+    "options": {
+      "A": "Hiến pháp là đạo luật nhằm hạn chế quyền lực.",
+      "B": "Hiến pháp là đạo luật cơ bản quy định cách thức tổ chức và thực hiện quyền lực nhà nước.",
+      "C": "Cả A và B đều đúng.",
+      "D": ""
+    },
+    "answer": "C",
+    "explanation": "Hiến pháp vừa là đạo luật cơ bản quy định cách thức tổ chức, thực hiện quyền lực nhà nước, vừa có mục đích kiểm soát, hạn chế quyền lực nhà nước."
+  },
+  {
+    "id": "q446",
+    "chapter": 3,
+    "question": "Chủ thể pháp luật là khái niệm để chỉ chủ thể pháp luật:",
+    "options": {
+      "A": "Một cách chung chung, không chỉ ra chủ thể cụ thể trong các trường hợp cụ thể",
+      "B": "Một cách cụ thể, trong các trường hợp cụ thể",
+      "C": "Có thể là cụ thể hoặc là chung chung, tùy từng trường hợp.",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Chủ thể pháp luật là khái niệm chỉ chung các cá nhân, tổ chức có năng lực pháp luật (khác với chủ thể quan hệ pháp luật là những chủ thể cụ thể tham gia vào một quan hệ pháp luật xác định)."
+  },
+  {
+    "id": "q447",
+    "chapter": 2,
+    "question": "Trong mối quan hệ giữa pháp luật và kinh tế, thì:",
+    "options": {
+      "A": "Pháp luật là yếu tố quyết định kinh tế.",
+      "B": "Kinh tế là yếu tố quyết định pháp luật.",
+      "C": "Pháp luật là yếu tố quyết định kinh tế, nhưng kinh tế có tính độc lập tương đối, tác động trở lại pháp luật.",
+      "D": "Kinh tế là yếu tố quyết định pháp luật, nhưng pháp luật có tính độc lập tương đối, tác động trở lại kinh tế."
+    },
+    "answer": "D",
+    "explanation": "Kinh tế thuộc cơ sở hạ tầng nên quyết định pháp luật (kiến trúc thượng tầng), tuy nhiên pháp luật có tính độc lập tương đối và tác động trở lại mạnh mẽ đối với kinh tế (thúc đẩy hoặc kìm hãm)."
+  },
+  {
+    "id": "q448",
+    "chapter": 3,
+    "question": "Năng lực pháp luật là:",
+    "options": {
+      "A": "Khả năng của chủ thể có được các quyền chủ thể và mang các nghĩa vụ pháp lý mà nhà nước thừa nhận.",
+      "B": "Khả năng của chủ thể được nhà nước thừa nhận, bằng các hành vi của mình thực hiện các quyền chủ thể và nghĩa vụ pháp lý, tham gia vào các QHPL.",
+      "C": "Cả A và B đều đúng.",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Năng lực pháp luật là khả năng của chủ thể có các quyền và nghĩa vụ pháp lý do nhà nước quy định (còn B là khái niệm năng lực hành vi)."
+  },
+  {
+    "id": "q449",
+    "chapter": 2,
+    "question": "Đạo luật điều chỉnh việc ban hành VBQPPL:",
+    "options": {
+      "A": "Luật tổ chức chính phủ",
+      "B": "Hiến pháp",
+      "C": "Luật tổ chức quốc hội",
+      "D": "Luật ban hành VBQPPL"
+    },
+    "answer": "D",
+    "explanation": "Thẩm quyền, hình thức, trình tự, thủ tục xây dựng và ban hành văn bản quy phạm pháp luật được điều chỉnh trực tiếp bởi Luật Ban hành văn bản quy phạm pháp luật."
+  },
+  {
+    "id": "q450",
+    "chapter": 3,
+    "question": "Hành vi là:",
+    "options": {
+      "A": "Những hiện tượng của đời sống khách quan xảy ra không phụ thuộc vào ý chí con người.",
+      "B": "Những sự kiện xảy ra phụ thuộc trực tiếp vào ý chí con người.",
+      "C": "",
+      "D": ""
+    },
+    "answer": "B",
+    "explanation": "Trong phân loại sự kiện pháp lý, hành vi pháp lý là những sự kiện xảy ra phụ thuộc trực tiếp vào ý chí của con người (còn A là khái niệm sự biến pháp lý)."
+  },
+  {
+    "id": "q451",
+    "chapter": 2,
+    "question": "Con đường hình thành nên pháp luật nói chung:",
+    "options": {
+      "A": "VBQPPL",
+      "B": "VBQPPL và tập quán pháp",
+      "C": "VBQPPL và tiền lệ pháp",
+      "D": "VBQPPL, tập quán pháp và tiền lệ pháp"
+    },
+    "answer": "D",
+    "explanation": "Pháp luật nói chung được hình thành và biểu hiện qua 3 hình thức (nguồn) cơ bản: văn bản quy phạm pháp luật, tập quán pháp và tiền lệ pháp (án lệ)."
+  },
+  {
+    "id": "q452",
+    "chapter": 2,
+    "question": "Chức năng nào không phải là chức năng của pháp luật:",
+    "options": {
+      "A": "Chức năng điều chỉnh các QHXH",
+      "B": "Chức năng lập hiến và lập pháp",
+      "C": "Chức năng bảo vệ các QHXH",
+      "D": "Chức năng giáo dục"
+    },
+    "answer": "B",
+    "explanation": "Pháp luật có 3 chức năng cơ bản: điều chỉnh các quan hệ xã hội, bảo vệ các quan hệ xã hội và giáo dục. Lập hiến và lập pháp là chức năng của Quốc hội (Nhà nước), không phải chức năng của pháp luật."
+  },
+  {
+    "id": "q453",
+    "chapter": 3,
+    "question": "Câu khẳng định nào là đúng",
+    "options": {
+      "A": "Năng lực pháp luật luôn mang tính giai cấp.",
+      "B": "NLHV không mang tính giai cấp.",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Năng lực pháp luật do nhà nước quy định và thừa nhận, phản ánh ý chí và bản chất của nhà nước nên luôn mang tính giai cấp."
+  },
+  {
+    "id": "q454",
+    "chapter": 3,
+    "question": "Câu khẳng định nào là đúng",
+    "options": {
+      "A": "Năng lực pháp luật không mang tính giai cấp.",
+      "B": "NLHV luôn mang tính giai cấp.",
+      "C": "",
+      "D": ""
+    },
+    "answer": "B",
+    "explanation": "Năng lực pháp luật chắc chắn mang tính giai cấp (nên A sai); năng lực hành vi tuy dựa trên độ tuổi và khả năng nhận thức nhưng vẫn do nhà nước quy định tiêu chuẩn cụ thể nên cũng mang tính giai cấp."
+  },
+  {
+    "id": "q455",
+    "chapter": 2,
+    "question": "Khẳng định nào là đúng:",
+    "options": {
+      "A": "Tập quán pháp là tập quán được nhà nước thừa nhận; Tiền lệ pháp là tiền lệ được NN thừa nhận",
+      "B": "Tiền lệ pháp là tiền lệ được nhà nước thừa nhận; Tập quán pháp là tập quán có thể được nhà nước thừa nhận hoặc không cần phải được nhà nước thừa nhận",
+      "C": "Tập quán pháp là tập quán được nhà nước thừa nhận; Tiền lệ pháp là tiền lệ có thể được nhà nước thừa nhận hoặc không cần phải được nhà nước thừa nhận",
+      "D": "Tiền lệ pháp là tiền lệ có thể được nhà nước thừa nhận hoặc không cần phải được nhà nước thừa nhận; Tập quán pháp là tập quán có thể được nhà nước thừa nhận hoặc không cần phải được nhà nước thừa nhận"
+    },
+    "answer": "A",
+    "explanation": "Cả tập quán pháp và tiền lệ pháp đều chỉ trở thành nguồn của pháp luật khi được nhà nước thừa nhận và bảo đảm thực hiện."
+  },
+  {
+    "id": "q456",
+    "chapter": 3,
+    "question": "Ai có quyền tiến hành hoạt động ADPL:",
+    "options": {
+      "A": "Cá nhân, TCXH và doanh nghiệp",
+      "B": "CQNN, người có thẩm quyền",
+      "C": "Cả A và B đều đúng",
+      "D": ""
+    },
+    "answer": "B",
+    "explanation": "Áp dụng pháp luật (ADPL) là hoạt động mang tính quyền lực nhà nước nên chỉ do cơ quan nhà nước hoặc cá nhân, tổ chức được nhà nước trao thẩm quyền tiến hành."
+  },
+  {
+    "id": "q457",
+    "chapter": 4,
+    "question": "Hành vi \"gây rối trật tự công cộng\" có thể là:",
+    "options": {
+      "A": "Hành vi vi phạm hành chính",
+      "B": "Hành vi vi phạm dân sự",
+      "C": "Cả A và B",
+      "D": "Cả A và B hoặc A hoặc B"
+    },
+    "answer": "A",
+    "explanation": "Hành vi \"gây rối trật tự công cộng\" xâm phạm trật tự quản lý hành chính nhà nước nên là vi phạm hành chính (hoặc tội phạm hình sự nếu nghiêm trọng), không phải vi phạm dân sự."
+  },
+  {
+    "id": "q458",
+    "chapter": 2,
+    "question": "Khẳng định nào là đúng:",
+    "options": {
+      "A": "VBPL là một loại VBQPPL",
+      "B": "VBQPPL là một loại VBPL",
+      "C": "VBPL có thể có quy phạm hoặc không có quy phạm",
+      "D": "Cả B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Văn bản pháp luật (VBPL) là khái niệm rộng gồm văn bản QPPL (có chứa quy phạm) và văn bản áp dụng pháp luật/văn bản cá biệt (không chứa QPPL), nên VBQPPL là một loại VBPL."
+  },
+  {
+    "id": "q459",
+    "chapter": 6,
+    "question": "Đâu là hình thức xử phạt chính trong các hình thức xử phạt hành chính:",
+    "options": {
+      "A": "Cảnh cáo và phạt tiền",
+      "B": "Tước quyền sử dụng giấy phép và tịch thu tang vật phương tiện vi phạm",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "A",
+    "explanation": "Theo pháp luật xử lý vi phạm hành chính (Pháp lệnh Xử lý VPHC 2002 và Luật XLVPHC 2012), cảnh cáo và phạt tiền luôn là hình thức xử phạt chính."
+  },
+  {
+    "id": "q460",
+    "chapter": 8,
+    "question": "Đối với các hình thức (biện pháp) trách nhiệm hình sự, thì:",
+    "options": {
+      "A": "Cá nhân chịu trách nhiệm hình sự có thể chuyển trách nhiệm này cho cá nhân hoặc cho tổ chức.",
+      "B": "Cá nhân chịu trách nhiệm hình sự không thể chuyển trách nhiệm này cho cá nhân hoặc tổ chức",
+      "C": "Cá nhân chịu trách nhiệm hình sự chỉ có thể chuyển trách nhiệm này cho cá nhân khác",
+      "D": "Cá nhân chịu trách nhiệm hình sự chỉ có thể chuyển trách nhiệm này cho tổ chức"
+    },
+    "answer": "B",
+    "explanation": "Trách nhiệm hình sự mang tính cá nhân hóa tuyệt đối: người phạm tội phải tự mình gánh chịu, không thể chuyển giao hay ủy quyền cho cá nhân, tổ chức khác chịu thay."
+  },
+  {
+    "id": "q461",
+    "chapter": 8,
+    "question": "Đối với các hình thức (biện pháp) trách nhiệm hình sự, thì:",
+    "options": {
+      "A": "Cá nhân chịu trách nhiệm hình sự không thể chuyển trách nhiệm này cho cá nhân hoặc tổ chức",
+      "B": "Cá nhân chịu trách nhiệm hình sự chỉ có thể chuyển trách nhiệm này cho cá nhân khác",
+      "C": "Cá nhân chịu trách nhiệm hình sự chỉ có thể chuyển trách nhiệm này cho tổ chức",
+      "D": "Cá nhân chị trách nhiệm hình sự có thể chuyển hoặc không thể chuyển trách nhiệm này cho cá nhân hoặc tổ chức, tùy từng trường hợp"
+    },
+    "answer": "A",
+    "explanation": "Trách nhiệm hình sự là trách nhiệm trực tiếp của người phạm tội trước Nhà nước, không thể chuyển giao cho bất kỳ cá nhân hay tổ chức nào khác."
+  },
+  {
+    "id": "q462",
+    "chapter": 4,
+    "question": "Khẳng định nào là đúng:",
+    "options": {
+      "A": "Mọi hành vi trái pháp luật là hành vi vi phạm pháp luật",
+      "B": "Mọi hành vi vi phạm pháp luật là hành vi trái pháp luật",
+      "C": "Hành vi trái pháp luật có thể là hành vi vi phạm pháp luật, có thể không phải là hành vi vi phạm pháp luật",
+      "D": "Cả B và C đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Mọi hành vi vi phạm pháp luật đều phải là hành vi trái pháp luật; ngược lại, hành vi trái pháp luật nhưng không có lỗi hoặc do người không có năng lực trách nhiệm pháp lý thực hiện thì không phải là vi phạm pháp luật."
+  },
+  {
+    "id": "q463",
+    "chapter": 4,
+    "question": "Khẳng định nào là đúng:",
+    "options": {
+      "A": "Mọi hành vi vi phạm pháp luật là hành vi trái pháp luật",
+      "B": "Hành vi trái pháp luật có thể là hành vi vi phạm pháp luật, có thể không phải là hành vi vi phạm pháp luật",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "C",
+    "explanation": "Mọi hành vi vi phạm pháp luật đều trái pháp luật, nhưng một hành vi trái pháp luật chỉ là vi phạm pháp luật khi hội tụ đủ các dấu hiệu khác như có lỗi và chủ thể có năng lực trách nhiệm pháp lý."
+  },
+  {
+    "id": "q464",
+    "chapter": 4,
+    "question": "Khẳng định nào là đúng:",
+    "options": {
+      "A": "Mọi hành vi trái pháp luật là hành vi vi phạm pháp luật",
+      "B": "Hành vi trái pháp luật có thể là hành vi vi phạm pháp luật, có thể không phải là hành vi vi phạm pháp luật",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "answer": "B",
+    "explanation": "Hành vi trái pháp luật chỉ là vi phạm pháp luật nếu có lỗi và do chủ thể có năng lực trách nhiệm pháp lý thực hiện; do đó hành vi trái pháp luật có thể là hoặc không là vi phạm pháp luật."
+  },
+  {
+    "id": "q465",
+    "chapter": 8,
+    "question": "Nguyên tắc áp dụng hình phạt chính và hình phạt bổ sung trong pháp luật hình sự và pháp luật hành chính là:",
+    "options": {
+      "A": "Có thể áp dụng một lúc nhiều hình phạt chính và nhiều hình phạt bổ sung",
+      "B": "Chỉ có thể áp dụng một lúc được nhiều hình phạt chính, và chỉ áp dụng được một hình phạt bổ sung",
+      "C": "Chỉ có thể áp dụng được một hình phạt chính và một hình phạt bổ sung",
+      "D": "Chỉ có thể áp dụng được một hình phạt chính, và áp dụng được nhiều hình phạt bổ sung"
+    },
+    "answer": "D",
+    "explanation": "Theo Bộ luật Hình sự và pháp luật xử lý vi phạm hành chính, đối với mỗi hành vi vi phạm/tội phạm chỉ được áp dụng một hình phạt (xử phạt) chính và có thể kèm theo một hoặc nhiều hình phạt (xử phạt) bổ sung."
+  },
+  {
+    "id": "q466",
+    "chapter": 8,
+    "question": "Đạo luật quy định trình tự, thủ tục đưa một người vi phạm pháp luật hình sự ra xét xử và chịu trách nhiệm trước pháp luật.",
+    "options": {
+      "A": "Bộ luật hình sự",
+      "B": "Bộ luật dân sự",
+      "C": "Bộ luật tố tụng hình sự",
+      "D": "Bộ luật tố tụng dân sự"
+    },
+    "answer": "C",
+    "explanation": "Bộ luật Tố tụng hình sự quy định trình tự, thủ tục khởi tố, điều tra, truy tố, xét xử và thi hành án đối với các vụ án hình sự."
+  },
+  {
+    "id": "q467",
+    "chapter": 5,
+    "question": "Bản án đã có hiệu lực pháp luật được viện kiểm sát nhân dân, tòa án nhân dân có thẩm quyền kháng nghị theo thủ tục giám đốc thẩm khi:",
+    "options": {
+      "A": "Khi người bị kết án, người bị hại, các đương sự, người có quyền và nghĩa vụ liên quan không đồng ý với phán quyết của tòa án.",
+      "B": "Phát hiện ra tình tiết mới, quan trọng của vụ án.",
+      "C": "Có sự vi phạm nghiêm trọng thủ tục tố tụng, vi phạm nghiêm trọng pháp luật trong quá trình giải quyết vụ án.",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "C",
+    "explanation": "Thủ tục giám đốc thẩm được áp dụng khi phát hiện bản án, quyết định đã có hiệu lực pháp luật có vi phạm pháp luật nghiêm trọng trong quá trình giải quyết vụ án (còn phát hiện tình tiết mới là căn cứ tái thẩm)."
+  },
+  {
+    "id": "q468",
+    "chapter": 3,
+    "question": "Thi hành pháp luật là:",
+    "options": {
+      "A": "Thực hiện các QPPL cho phép.",
+      "B": "Thực hiện các QPPL bắt buộc.",
+      "C": "Thực hiện các QPPL cấm đoán.",
+      "D": "Cả A, B và C đều đúng."
+    },
+    "answer": "B",
+    "explanation": "Thi hành (chấp hành) pháp luật là hình thức thực hiện các quy phạm pháp luật bắt buộc, trong đó chủ thể tích cực thực hiện nghĩa vụ bằng hành vi hành động."
+  },
+  {
+    "id": "q469",
+    "chapter": 2,
+    "question": "HTPL của Nước CHXHCN Việt Nam hiện nay được chia thành mấy ngành:",
+    "options": {
+      "A": "10 ngành",
+      "B": "11 ngành",
+      "C": "12 ngành",
+      "D": "13 ngành"
+    },
+    "answer": "C",
+    "explanation": "Theo giáo trình Pháp luật đại cương truyền thống, hệ thống pháp luật Việt Nam được phân chia thành 12 ngành luật cơ bản (Hiến pháp, Hành chính, Dân sự, Hình sự, Kinh tế, Lao động, Tài chính, Đất đai, Hôn nhân và gia đình, Tố tụng hình sự, Tố tụng dân sự, Quốc tế)."
+  },
+  {
+    "id": "q470",
+    "chapter": 3,
+    "question": "Khẳng định nào đúng:",
+    "options": {
+      "A": "ADPL là việc thực hiện pháp luật của công dân.",
+      "B": "ADPL là việc thực hiện pháp luật của CQNN và người có thẩm quyền.",
+      "C": "ADPL là việc thực hiện pháp luật của công dân, của CQNN và của người có thẩm quyền.",
+      "D": "Cả A, B và C đều đúng"
+    },
+    "answer": "B",
+    "explanation": "Áp dụng pháp luật (ADPL) là hình thức thực hiện pháp luật mang tính quyền lực nhà nước, chỉ do cơ quan nhà nước và người có thẩm quyền tiến hành."
+  },
+  {
+    "id": "q471",
+    "chapter": 2,
+    "question": "Đâu không phải là ngành luật trong HTPL Việt Nam:",
+    "options": {
+      "A": "Ngành luật xây dựng",
+      "B": "Ngành luật hôn nhân và gia đình",
+      "C": "Ngành luật kinh tế",
+      "D": "Ngành luật tài chính"
+    },
+    "answer": "A",
+    "explanation": "Trong hệ thống pháp luật Việt Nam không có ngành luật xây dựng độc lập; các quy định về xây dựng nằm trong ngành luật hành chính và luật kinh tế/dân sự."
+  },
+  {
+    "id": "q472",
+    "chapter": 2,
+    "question": "Đâu không phải là ngành luật trong HTPL Việt Nam:",
+    "options": {
+      "A": "Ngành luật đất đai",
+      "B": "Ngành luật dầu khí",
+      "C": "Ngành luật tài chính",
+      "D": "Ngành luật dân sự"
+    },
+    "answer": "B",
+    "explanation": "Hệ thống pháp luật Việt Nam không có ngành luật dầu khí độc lập; Luật Dầu khí chỉ là một đạo luật chuyên ngành."
+  },
+  {
+    "id": "q473",
+    "chapter": 5,
+    "question": "Chế định \"Quyền và nghĩa vụ cơ bản của công dân\" thuộc ngành luật nào:",
+    "options": {
+      "A": "Ngành luật hành chính",
+      "B": "Ngành luật hôn nhân và gia đình",
+      "C": "Ngành luật lao động",
+      "D": "Ngành luật nhà nước (ngành luật hiến pháp)"
+    },
+    "answer": "D",
+    "explanation": "Chế định \"Quyền và nghĩa vụ cơ bản của công dân\" là một chương quan trọng trong Hiến pháp nên thuộc ngành luật nhà nước (ngành luật hiến pháp)."
+  },
+  {
+    "id": "q474",
+    "chapter": 7,
+    "question": "Chế định \"Pháp nhân\" thuộc ngành luật nào:",
+    "options": {
+      "A": "Ngành luật dân sự",
+      "B": "Ngành luật tố tụng dân sự",
+      "C": "Ngành luật hôn nhân và gia đình",
+      "D": "Ngành luật lao động"
+    },
+    "answer": "A",
+    "explanation": "Chế định \"Pháp nhân\" (điều kiện công nhận, năng lực pháp luật dân sự, tổ chức lại, giải thể pháp nhân...) được quy định trong Bộ luật Dân sự, thuộc ngành luật dân sự."
+  },
+  {
+    "id": "q475",
+    "chapter": 8,
+    "question": "Chế định \"Khởi tố vụ án hình sự\" thuộc ngành luật nào:",
+    "options": {
+      "A": "Ngành luật hình sự",
+      "B": "Ngành luật tố tụng hình sự",
+      "C": "Ngành luật tố tụng dân sự",
+      "D": "Ngành luật nhà nước (ngành luật hiến pháp)"
+    },
+    "answer": "B",
+    "explanation": "Khởi tố vụ án hình sự là giai đoạn đầu tiên của quá trình giải quyết vụ án hình sự, được quy định trong Bộ luật Tố tụng hình sự nên thuộc ngành luật tố tụng hình sự."
+  },
+  {
+    "id": "q476",
+    "chapter": 8,
+    "question": "Chế định \"Xóa án tích\" thuộc ngành luật nào:",
+    "options": {
+      "A": "Ngành luật đất đai",
+      "B": "Ngành luật lao động",
+      "C": "Ngành luật quốc tế",
+      "D": "Ngành luật hình sự"
+    },
+    "answer": "D",
+    "explanation": "Chế định \"Xóa án tích\" (đương nhiên xóa án tích, xóa án tích theo quyết định của Tòa án) được quy định trong Bộ luật Hình sự, thuộc ngành luật hình sự."
+  },
+  {
+    "id": "q477",
+    "chapter": 7,
+    "question": "Chế định \"Thi hành bản án, quyết định dân sự của tòa án\" thuộc ngành luật nào:",
+    "options": {
+      "A": "Ngành luật kinh tế",
+      "B": "Ngành luật hành chính",
+      "C": "Ngành luật tố tụng dân sự",
+      "D": "Ngành luật quốc tế"
+    },
+    "answer": "C",
+    "explanation": "Chế định \"Thi hành bản án, quyết định dân sự của Tòa án\" gắn liền với trình tự giải quyết và bảo đảm hiệu lực phán quyết dân sự, thuộc ngành luật tố tụng dân sự."
+  },
+  {
+    "id": "q478",
+    "chapter": 8,
+    "question": "Chế định \"Xét xử sơ thẩm\" thuộc ngành luật nào:",
+    "options": {
+      "A": "Ngành luật tố tụng hình sự",
+      "B": "Ngành luật hình sự",
+      "C": "Ngành luật lao động",
+      "D": "Ngành luật đất đai"
+    },
+    "answer": "A",
+    "explanation": "Xét xử sơ thẩm là một giai đoạn tố tụng do Bộ luật Tố tụng hình sự quy định (cùng với tố tụng dân sự/hành chính), thuộc ngành luật tố tụng hình sự."
+  },
+  {
+    "id": "q479",
+    "chapter": 6,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Ở các tỉnh khác nhau số lượng các đơn vị hành chính cấp sở là như nhau",
+      "B": "Ở các tỉnh khác nhau tên gọi của các đơn vị hành chính cấp sở là hoàn toàn giống nhau",
+      "C": "",
+      "D": ""
+    },
+    "answer": "B",
+    "explanation": "Các cơ quan chuyên môn cấp Sở có tên gọi thống nhất theo khung quy định của Chính phủ, tuy nhiên số lượng Sở ở mỗi tỉnh không hoàn toàn giống nhau do có các Sở đặc thù tùy điều kiện từng địa phương."
+  },
+  {
+    "id": "q480",
+    "chapter": 6,
+    "question": "Khẳng định nào sau đây là đúng:",
+    "options": {
+      "A": "Ở các tỉnh khác nhau số lượng các đơn vị hành chính cấp sở không hoàn toàn như nhau",
+      "B": "Ở các tỉnh khác nhau tên gọi của các đơn vị hành chính cấp sở không hoàn toàn giống nhau",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "explanation": "Theo quy định về tổ chức các cơ quan chuyên môn thuộc UBND cấp tỉnh, ngoài các Sở tổ chức thống nhất còn có các Sở đặc thù tùy điều kiện từng địa phương nên số lượng (và một số tên gọi) cấp Sở ở các tỉnh không hoàn toàn giống nhau."
+  }
+]
